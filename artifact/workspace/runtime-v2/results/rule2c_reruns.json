@@ -1,0 +1,165 @@
+{
+ "e0_rerun": {
+  "arguments": "--lifecycle-double 10000 --chains 400 (as recorded in RESULTS.md)",
+  "compared": "at-hook kill trials (in-process and SIGKILL), violations per invariant, max taps per permit, the no-kill controls",
+  "identical": true,
+  "new": {
+   "control_dup": 19,
+   "control_false_completion": 0,
+   "control_status": {
+    "ABANDONED": 26,
+    "CONFIRMED": 96,
+    "UNRESOLVED": 22
+   },
+   "control_trials": 144,
+   "control_trials_with_violation": 0,
+   "kill_trials": 26148,
+   "kill_trials_by_kind": {
+    "at_hooks_in_process": 23466,
+    "at_hooks_sigkill": 1056,
+    "random_time_sigkill": 1626
+   },
+   "kill_trials_with_violation": 0,
+   "max_taps_per_permit": 1,
+   "per_invariant": {
+    "at_hooks": {
+     "EX": 0,
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "random_time": {
+     "EX": 0,
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  },
+  "not_compared": "the number of random-time SIGKILLs that landed (timing dependent)",
+  "old": {
+   "control_dup": 19,
+   "control_false_completion": 0,
+   "control_status": {
+    "ABANDONED": 26,
+    "CONFIRMED": 96,
+    "UNRESOLVED": 22
+   },
+   "control_trials": 144,
+   "control_trials_with_violation": 0,
+   "kill_trials": 26181,
+   "kill_trials_by_kind": {
+    "at_hooks_in_process": 23466,
+    "at_hooks_sigkill": 1056,
+    "random_time_sigkill": 1659
+   },
+   "kill_trials_with_violation": 0,
+   "max_taps_per_permit": 1,
+   "per_invariant": {
+    "at_hooks": {
+     "EX": 0,
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "random_time": {
+     "EX": 0,
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  }
+ },
+ "e0_rerun_default_arguments": {
+  "control_dup": 19,
+  "control_false_completion": 0,
+  "control_status": {
+   "ABANDONED": 26,
+   "CONFIRMED": 96,
+   "UNRESOLVED": 22
+  },
+  "control_trials": 144,
+  "control_trials_with_violation": 0,
+  "kill_trials": 21707,
+  "kill_trials_by_kind": {
+   "at_hooks_in_process": 19466,
+   "at_hooks_sigkill": 1056,
+   "random_time_sigkill": 1185
+  },
+  "kill_trials_with_violation": 0,
+  "max_taps_per_permit": 1,
+  "per_invariant": {
+   "at_hooks": {
+    "EX": 0,
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   },
+   "random_time": {
+    "EX": 0,
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "identity_json_regenerated_byte_identical": true,
+ "mutants_rerun": {
+  "control_new": {
+   "aborted": 0,
+   "executed": 0,
+   "flagged": 0,
+   "trials": 1376
+  },
+  "control_old": {
+   "aborted": 0,
+   "executed": 0,
+   "flagged": 0,
+   "trials": 1376
+  },
+  "differing": [],
+  "identical_counts": true,
+  "mutants_compared": 20,
+  "totals_new": {
+   "executed": 9133,
+   "flagged": 9075,
+   "missed": 58,
+   "mutants": 20,
+   "mutants_never_executed": [],
+   "mutants_with_a_miss": [
+    "I1_tap_on_consumed_permit",
+    "I5_pending_drops_expired"
+   ]
+  },
+  "totals_old": {
+   "executed": 9133,
+   "flagged": 9075,
+   "missed": 58,
+   "mutants": 20,
+   "mutants_never_executed": [],
+   "mutants_with_a_miss": [
+    "I1_tap_on_consumed_permit",
+    "I5_pending_drops_expired"
+   ]
+  }
+ }
+}

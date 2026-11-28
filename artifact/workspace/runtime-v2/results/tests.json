@@ -1,0 +1,25 @@
+{
+ "command": "python3 -m unittest discover -s tests -v",
+ "ok": true,
+ "ran": 166,
+ "returncode": 0,
+ "tail": "OK",
+ "tests_per_file": {
+  "test_api_example.py": 1,
+  "test_audit_v2.py": 17,
+  "test_certify.py": 13,
+  "test_e0.py": 13,
+  "test_gateway.py": 25,
+  "test_hooks_v2.py": 11,
+  "test_identity.py": 6,
+  "test_lifecycle.py": 20,
+  "test_policy.py": 26,
+  "test_scheduler.py": 10,
+  "test_simapp.py": 10,
+  "test_store.py": 14
+ },
+ "unittest_seconds": 11.986,
+ "v1_test_files": 10,
+ "v1_test_files_unchanged": 10,
+ "wall_seconds": 12.27
+}

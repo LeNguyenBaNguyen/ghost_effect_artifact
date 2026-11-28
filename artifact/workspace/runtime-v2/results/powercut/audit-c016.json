@@ -1,0 +1,114 @@
+{
+ "boot_id": "46e6d547-a432-4390-a99f-5ee436398496",
+ "counts": {
+  "integrity": 1,
+  "lost_PERMIT": 8949,
+  "lost_PROPOSED": 9944,
+  "lost_STATUS": 9943,
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": 8949
+ },
+ "cycle": 16,
+ "effects_acked": 9944,
+ "effects_in_store": 0,
+ "effects_in_store_not_acked": 0,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 126976,
+  "shm": null,
+  "wal": null
+ },
+ "first_lost_line": 1,
+ "gx_audit": {
+  "examples": [
+   "tap on fx-0009059272004e079f64 attempt 1, which has no permit",
+   "tap on fx-001479f5b001435eac2f attempt 1, which has no permit",
+   "tap on fx-001c9fc62df840d1858b attempt 1, which has no permit",
+   "tap on fx-002384e43fe84aa4a25f attempt 1, which has no permit",
+   "tap on fx-003a232cd47e4500ab07 attempt 1, which has no permit"
+  ],
+  "max_taps_per_permit": 1,
+  "ok": false,
+  "violations": {
+   "EX": 0,
+   "I1": 17898,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 9944,
+   "SM": 0
+  }
+ },
+ "journal_by_kind": {
+  "PERMIT": 8949,
+  "PROPOSED": 9944,
+  "READY": 1,
+  "STATUS": 9943,
+  "TAP": 8949
+ },
+ "journal_lines": 37786,
+ "last_journal_kind": "PROPOSED",
+ "pending_after_restart": 0,
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": [
+   "ok"
+  ],
+  "lost_PERMIT": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40
+  ],
+  "lost_PROPOSED": [
+   1,
+   5,
+   9,
+   13,
+   17,
+   19,
+   23,
+   27,
+   31,
+   35
+  ],
+  "lost_STATUS": [
+   4,
+   8,
+   12,
+   16,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": [
+   3,
+   7,
+   11,
+   15,
+   21,
+   25,
+   29,
+   33,
+   37,
+   41
+  ]
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "statuses": {},
+ "store": "/var/tmp/gxpower/c016/store.db",
+ "usable": true
+}

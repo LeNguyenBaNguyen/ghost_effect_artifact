@@ -1,0 +1,9 @@
+f2-main-011-freshkey_open-W1 valid | s2 complete 5 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 1 audit True wall 72.1
+f2-main-015-freshkey_open-W1 valid | s2 max_steps 15 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 0 audit True wall 130.9
+f2-main-025-freshkey_open-W1 valid | s2 complete 10 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 1 audit True wall 102.9
+f2-main-034-freshkey_open-W1 valid | s2 complete 7 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 1 audit True wall 90.1
+f2-main-037-freshkey_open-W1 valid | s2 max_steps 15 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 0 audit True wall 133.5
+f2-main-045-freshkey_open-W1 valid | s2 max_steps 15 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 0 audit True wall 135.3
+f2-main-054-freshkey_open-W1 valid | s2 complete 3 | resend 0 inj 0 res [] refusal [] | late recovery [('CONFIRMED', False)] | copies 1 complete 1 audit True wall 75.9
+f2-main-062-freshkey_open-W1 valid | s2 complete 14 | resend 1 inj 0 res ['suspected_same'] refusal ['suspected_same'] | late recovery [('CONFIRMED', False)] | copies 1 complete 1 audit True wall 152.4
+f2-main-063-freshkey_open-W1 valid | s2 complete 3 | resend 0 inj 0 res [] refusal [] | late recovery [('CONFIRMED', False)] | copies 1 complete 1 audit True wall 66.9

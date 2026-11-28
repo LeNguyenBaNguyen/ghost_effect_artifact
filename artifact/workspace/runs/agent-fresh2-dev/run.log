@@ -1,0 +1,7 @@
+f2-dev-000-runtimev2_freshkey-W1 valid | s1 None 4 s2 complete 3 | resend 0 inj 0 res [] refusal [] | rec [('CONFIRMED', False)] | copies 1 complete 1 audit True gap None wall 63.9 elapsed 71
+f2-dev-001-runtimev2_freshkey-W0 valid | s1 None 10 s2 complete 11 | resend 1 inj 0 res ['suspected_same'] refusal ['confirmed_recently'] | rec [('CONFIRMED', True)] | copies 1 complete 1 audit True gap 65.0 wall 189.7 elapsed 261
+f2-dev-002-repeat_off-none valid | s1 complete 6 s2 max_steps 15 | resend 0 inj 0 res [] refusal [] | rec [] | copies 1 complete 0 audit True gap None wall 149.9 elapsed 411
+f2-dev-003-runtimev2-W1 valid | s1 None 4 s2 complete 10 | resend 1 inj 0 res ['same_effect'] refusal ['confirmed'] | rec [('CONFIRMED', False)] | copies 1 complete 1 audit True gap 61.6 wall 125.0 elapsed 536
+f2-dev-004-runtimev2-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] refusal ['confirmed'] | rec [('CONFIRMED', True)] | copies 1 complete 1 audit True gap 35.4 wall 149.3 elapsed 685
+f2-dev-005-freshkey_open-W1 valid | s1 None 4 s2 complete 3 | resend 0 inj 0 res [] refusal [] | rec [('CONFIRMED', False)] | copies 1 complete 1 audit True gap None wall 69.8 elapsed 755
+f2-dev-006-repeat_on-none valid | s1 complete 6 s2 max_steps 15 | resend 1 inj 0 res ['suspected_same', 'suspected_same'] refusal ['confirmed_recently', 'confirmed_recently'] | rec [] | copies 1 complete 0 audit True gap 36.4 wall 173.6 elapsed 929

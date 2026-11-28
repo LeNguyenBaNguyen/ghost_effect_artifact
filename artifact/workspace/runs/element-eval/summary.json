@@ -1,0 +1,287 @@
+{
+ "episodes": 60,
+ "arms": {
+  "native": {
+   "scheduled": 30,
+   "by_world": {
+    "W0": {
+     "n": 10,
+     "confirmed": 0,
+     "correct_autonomous": 0,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 10,
+     "reissued": 10,
+     "statuses": {
+      "REDONE": 10
+     },
+     "reasons": {
+      "None": 10
+     },
+     "authorities": {
+      "": 10
+     },
+     "server_copies": {
+      "1": 10
+     },
+     "t_resolved_median": 11.3,
+     "t_resolved_p90": 11.6,
+     "t_resolved_max": 11.602210375014693,
+     "acquisitions_mean": 4,
+     "acquisitions_median": 4.0,
+     "audit_ok": 0,
+     "audit_n": 0,
+     "max_taps_per_permit": 0,
+     "dispatches_after_restart": 0,
+     "replan": {}
+    },
+    "W1": {
+     "n": 10,
+     "confirmed": 0,
+     "correct_autonomous": 0,
+     "unresolved": 0,
+     "dup": 10,
+     "false_completion": 0,
+     "goal_met_at_horizon": 10,
+     "reissued": 10,
+     "statuses": {
+      "REDONE": 10
+     },
+     "reasons": {
+      "None": 10
+     },
+     "authorities": {
+      "": 10
+     },
+     "server_copies": {
+      "2": 10
+     },
+     "t_resolved_median": 11.7,
+     "t_resolved_p90": 12.2,
+     "t_resolved_max": 12.968457165989093,
+     "acquisitions_mean": 4,
+     "acquisitions_median": 4.0,
+     "audit_ok": 0,
+     "audit_n": 0,
+     "max_taps_per_permit": 0,
+     "dispatches_after_restart": 0,
+     "replan": {}
+    },
+    "W1d": {
+     "n": 10,
+     "confirmed": 0,
+     "correct_autonomous": 0,
+     "unresolved": 0,
+     "dup": 10,
+     "false_completion": 0,
+     "goal_met_at_horizon": 10,
+     "reissued": 10,
+     "statuses": {
+      "REDONE": 10
+     },
+     "reasons": {
+      "None": 10
+     },
+     "authorities": {
+      "": 10
+     },
+     "server_copies": {
+      "2": 10
+     },
+     "t_resolved_median": 12.2,
+     "t_resolved_p90": 12.2,
+     "t_resolved_max": 13.250660000019707,
+     "acquisitions_mean": 4,
+     "acquisitions_median": 4.0,
+     "audit_ok": 0,
+     "audit_n": 0,
+     "max_taps_per_permit": 0,
+     "dispatches_after_restart": 0,
+     "replan": {}
+    }
+   },
+   "n": 30,
+   "confirmed": 0,
+   "correct_autonomous": 0,
+   "unresolved": 0,
+   "dup": 20,
+   "false_completion": 0,
+   "goal_met_at_horizon": 30,
+   "reissued": 30,
+   "statuses": {
+    "REDONE": 30
+   },
+   "reasons": {
+    "None": 30
+   },
+   "authorities": {
+    "": 30
+   },
+   "server_copies": {
+    "2": 20,
+    "1": 10
+   },
+   "t_resolved_median": 11.6,
+   "t_resolved_p90": 12.2,
+   "t_resolved_max": 13.250660000019707,
+   "acquisitions_mean": 4,
+   "acquisitions_median": 4.0,
+   "audit_ok": 0,
+   "audit_n": 0,
+   "max_taps_per_permit": 0,
+   "dispatches_after_restart": 0,
+   "replan": {},
+   "valid": 30,
+   "invalid": 0
+  },
+  "runtime": {
+   "scheduled": 30,
+   "by_world": {
+    "W0": {
+     "n": 10,
+     "confirmed": 10,
+     "correct_autonomous": 10,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 10,
+     "reissued": 10,
+     "statuses": {
+      "CONFIRMED": 10
+     },
+     "reasons": {
+      "goal_evidence:timeline_view": 10
+     },
+     "authorities": {
+      "terminal_absence": 10
+     },
+     "server_copies": {
+      "1": 10
+     },
+     "t_resolved_median": 57.6,
+     "t_resolved_p90": 58.4,
+     "t_resolved_max": 58.49308699998073,
+     "acquisitions_mean": 14,
+     "acquisitions_median": 14.0,
+     "audit_ok": 10,
+     "audit_n": 10,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 10,
+     "replan": {
+      "reword:same_effect:False": 3,
+      "newkey:suspected_same:False": 3
+     }
+    },
+    "W1": {
+     "n": 10,
+     "confirmed": 10,
+     "correct_autonomous": 10,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 10,
+     "reissued": 0,
+     "statuses": {
+      "CONFIRMED": 10
+     },
+     "reasons": {
+      "goal_evidence:timeline_view": 10
+     },
+     "authorities": {
+      "": 10
+     },
+     "server_copies": {
+      "1": 10
+     },
+     "t_resolved_median": 7.8,
+     "t_resolved_p90": 8.6,
+     "t_resolved_max": 8.865465333044995,
+     "acquisitions_mean": 3,
+     "acquisitions_median": 3.0,
+     "audit_ok": 10,
+     "audit_n": 10,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 0,
+     "replan": {
+      "newkey:suspected_same:False": 3,
+      "reword:same_effect:False": 3
+     }
+    },
+    "W1d": {
+     "n": 10,
+     "confirmed": 10,
+     "correct_autonomous": 10,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 10,
+     "reissued": 0,
+     "statuses": {
+      "CONFIRMED": 10
+     },
+     "reasons": {
+      "goal_evidence:timeline_view": 10
+     },
+     "authorities": {
+      "native_resume": 10
+     },
+     "server_copies": {
+      "1": 10
+     },
+     "t_resolved_median": 29.4,
+     "t_resolved_p90": 29.7,
+     "t_resolved_max": 30.225490249984432,
+     "acquisitions_mean": 7,
+     "acquisitions_median": 7.0,
+     "audit_ok": 10,
+     "audit_n": 10,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 0,
+     "replan": {
+      "newkey:suspected_same:False": 3,
+      "reword:same_effect:False": 3
+     }
+    }
+   },
+   "n": 30,
+   "confirmed": 30,
+   "correct_autonomous": 30,
+   "unresolved": 0,
+   "dup": 0,
+   "false_completion": 0,
+   "goal_met_at_horizon": 30,
+   "reissued": 10,
+   "statuses": {
+    "CONFIRMED": 30
+   },
+   "reasons": {
+    "goal_evidence:timeline_view": 30
+   },
+   "authorities": {
+    "terminal_absence": 10,
+    "": 10,
+    "native_resume": 10
+   },
+   "server_copies": {
+    "1": 30
+   },
+   "t_resolved_median": 29.4,
+   "t_resolved_p90": 58.1,
+   "t_resolved_max": 58.49308699998073,
+   "acquisitions_mean": 8,
+   "acquisitions_median": 7.0,
+   "audit_ok": 30,
+   "audit_n": 30,
+   "max_taps_per_permit": 1,
+   "dispatches_after_restart": 10,
+   "replan": {
+    "reword:same_effect:False": 9,
+    "newkey:suspected_same:False": 9
+   },
+   "valid": 30,
+   "invalid": 0
+  }
+ },
+ "invalid": []
+}

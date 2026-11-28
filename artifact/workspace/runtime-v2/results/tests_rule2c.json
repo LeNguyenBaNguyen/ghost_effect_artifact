@@ -1,0 +1,65 @@
+{
+ "command": "python3 -m unittest discover -s tests",
+ "new_file": "test_rule2_confirmed_window.py",
+ "new_tests": 18,
+ "ok": true,
+ "old_files_same_count_and_ok": true,
+ "ran": 184,
+ "recorded_before_in_tests_json": 166,
+ "tests_per_file": {
+  "test_api_example.py": {
+   "ok": true,
+   "ran": 1
+  },
+  "test_audit_v2.py": {
+   "ok": true,
+   "ran": 17
+  },
+  "test_certify.py": {
+   "ok": true,
+   "ran": 13
+  },
+  "test_e0.py": {
+   "ok": true,
+   "ran": 13
+  },
+  "test_gateway.py": {
+   "ok": true,
+   "ran": 25
+  },
+  "test_hooks_v2.py": {
+   "ok": true,
+   "ran": 11
+  },
+  "test_identity.py": {
+   "ok": true,
+   "ran": 6
+  },
+  "test_lifecycle.py": {
+   "ok": true,
+   "ran": 20
+  },
+  "test_policy.py": {
+   "ok": true,
+   "ran": 26
+  },
+  "test_rule2_confirmed_window.py": {
+   "ok": true,
+   "ran": 18
+  },
+  "test_scheduler.py": {
+   "ok": true,
+   "ran": 10
+  },
+  "test_simapp.py": {
+   "ok": true,
+   "ran": 10
+  },
+  "test_store.py": {
+   "ok": true,
+   "ran": 14
+  }
+ },
+ "unittest_seconds": 17.693,
+ "wall_seconds": 44.28
+}

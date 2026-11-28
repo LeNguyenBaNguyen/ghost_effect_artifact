@@ -1,0 +1,2 @@
+issue_p50_ms,issue_p95_ms,fullfsync_p50_ms,fullfsync_p95_ms,bytes_per_effect,kill_trials,taps_checked,invariant_violations,ghost_candidates,fullfsync_supported,kill_window_origin
+0.98,1.99,nan,nan,205,300,4874,0,112,False,first_observed_tap

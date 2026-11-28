@@ -1,0 +1,20 @@
+{
+ "at": "2026-11-27T11:30:16+0700",
+ "ollama": "http://127.0.0.1:11435",
+ "digests": {
+  "gpt-oss:20b": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+  "gemma3:27b": "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d",
+  "qwen2.5:32b": "9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368",
+  "qwen2.5:14b-instruct-q4_K_M": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6"
+ },
+ "models": [
+  "qwen2.5:14b-instruct-q4_K_M",
+  "qwen2.5:32b",
+  "gemma3:27b",
+  "gpt-oss:20b"
+ ],
+ "temperature": 0.7,
+ "prompt_p0": "ec4978f68f6e0a41806bf41ad8fabecb572f58a1056b655850d41e2f04447616",
+ "prompt_p1": "bb33476a812b96f45a374dcf698aa9da68c1ac2f5e64818f0090150817bd86c2",
+ "look_first": "- Before you type or send a message, read the conversation on the screen. If the message is already in the conversation, do not send it again: the goal is achieved.\n"
+}

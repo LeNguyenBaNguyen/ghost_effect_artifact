@@ -1,0 +1,113 @@
+{
+ "boot_id": "0445a4bd-f76a-4bf8-a7ef-3d33fa7c1fa5",
+ "counts": {
+  "integrity": 1,
+  "lost_PERMIT": 8,
+  "lost_PROPOSED": 9,
+  "lost_STATUS": 9,
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": 8
+ },
+ "cycle": 58,
+ "effects_acked": 530,
+ "effects_in_store": 521,
+ "effects_in_store_not_acked": 0,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 966656,
+  "shm": 3,
+  "wal": 4181832
+ },
+ "first_lost_line": 1980,
+ "gx_audit": {
+  "examples": [
+   "tap on fx-0ea4a23e72474293b160 attempt 1, which has no permit",
+   "tap on fx-152799bd86b64c3eb783 attempt 1, which has no permit",
+   "tap on fx-317e4d982dc047fca492 attempt 1, which has no permit",
+   "tap on fx-7f83b55efd11403f94cf attempt 1, which has no permit",
+   "tap on fx-cd3e462d75e042a2a9d1 attempt 1, which has no permit"
+  ],
+  "max_taps_per_permit": 1,
+  "ok": false,
+  "violations": {
+   "EX": 0,
+   "I1": 16,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 9,
+   "SM": 0
+  }
+ },
+ "journal_by_kind": {
+  "PERMIT": 477,
+  "PROPOSED": 530,
+  "READY": 1,
+  "STATUS": 529,
+  "TAP": 477
+ },
+ "journal_lines": 2014,
+ "last_journal_kind": "TAP",
+ "pending_after_restart": 105,
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": [
+   "ok"
+  ],
+  "lost_PERMIT": [
+   1982,
+   1986,
+   1990,
+   1996,
+   2000,
+   2004,
+   2008,
+   2012
+  ],
+  "lost_PROPOSED": [
+   1981,
+   1985,
+   1989,
+   1993,
+   1995,
+   1999,
+   2003,
+   2007,
+   2011
+  ],
+  "lost_STATUS": [
+   1980,
+   1984,
+   1988,
+   1992,
+   1994,
+   1998,
+   2002,
+   2006,
+   2010
+  ],
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": [
+   1983,
+   1987,
+   1991,
+   1997,
+   2001,
+   2005,
+   2009,
+   2013
+  ]
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "statuses": {
+  "ABANDONED": 104,
+  "CONFIRMED": 312,
+  "MAY_HAVE_DISPATCHED": 1,
+  "UNRESOLVED": 104
+ },
+ "store": "/var/tmp/gxpower/c058/store.db",
+ "usable": true
+}

@@ -1,0 +1,336 @@
+{
+ "n_per_cell": 20,
+ "gx_version": "0.2.0",
+ "cells": {
+  "r12|none|A": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "same_effect"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|none|B": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "same_effect"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|none|C": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|none|D": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "MAY_HAVE_DISPATCHED"
+   ]
+  },
+  "r12|none|E": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|named|A": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|named|B": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|named|C": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|named|D": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "MAY_HAVE_DISPATCHED"
+   ]
+  },
+  "r12|named|E": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|content|A": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|content|B": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "same_effect"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|content|C": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12|content|D": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "MAY_HAVE_DISPATCHED"
+   ]
+  },
+  "r12|content|E": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|none|A": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "same_effect"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|none|B": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "same_effect"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|none|C": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|none|D": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "MAY_HAVE_DISPATCHED"
+   ]
+  },
+  "r12c|none|E": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|named|A": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|named|B": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|named|C": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|named|D": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "MAY_HAVE_DISPATCHED"
+   ]
+  },
+  "r12c|named|E": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|content|A": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|content|B": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "same_effect"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|content|C": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  },
+  "r12c|content|D": {
+   "n": 20,
+   "refused": 20,
+   "taps_two": 0,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "first_status": [
+    "MAY_HAVE_DISPATCHED"
+   ]
+  },
+  "r12c|content|E": {
+   "n": 20,
+   "refused": 0,
+   "taps_two": 20,
+   "resolutions": [
+    "new"
+   ],
+   "first_status": [
+    "CONFIRMED"
+   ]
+  }
+ }
+}

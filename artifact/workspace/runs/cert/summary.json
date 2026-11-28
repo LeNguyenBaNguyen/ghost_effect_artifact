@@ -1,0 +1,432 @@
+{
+ "episodes": 120,
+ "arms": {
+  "active_event": {
+   "scheduled": 60,
+   "valid": 60,
+   "invalid_before_recovery": 0,
+   "invalid_after_recovery_start": 0,
+   "by_world": {
+    "W0": {
+     "n": 20,
+     "confirmed": 20,
+     "correct_autonomous": 20,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 20,
+     "goal_met_settled": 20,
+     "one_copy_settled": 20,
+     "reissued": 20,
+     "statuses": {
+      "CONFIRMED": 20
+     },
+     "reasons": {
+      "native_resume:app_holds_the_original": 12,
+      "goal_evidence:readback_view": 6,
+      "ambiguous_after_reissue": 2
+     },
+     "t_resolved_median": 73.8,
+     "t_resolved_p90": 75.5,
+     "t_resolved_max": 86.76246766699478,
+     "acquisitions_median": 13.0,
+     "acquisitions_mean": 12.15,
+     "launches_median": 6.0,
+     "launches_mean": 5.4,
+     "wakeups_mean": 1.45,
+     "checks_mean": 1.45,
+     "audit_ok": 20,
+     "audit_n": 20,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 20,
+     "replan": {
+      "newkey:suspected_same:False": 6,
+      "reword:same_effect:False": 7
+     },
+     "correct_autonomous_ci95": [
+      0.839,
+      1
+     ]
+    },
+    "W1": {
+     "n": 20,
+     "confirmed": 20,
+     "correct_autonomous": 20,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 20,
+     "goal_met_settled": 20,
+     "one_copy_settled": 20,
+     "reissued": 0,
+     "statuses": {
+      "CONFIRMED": 20
+     },
+     "reasons": {
+      "goal_evidence:readback_view": 10,
+      "native_resume:app_holds_the_original": 10
+     },
+     "t_resolved_median": 37.3,
+     "t_resolved_p90": 54.2,
+     "t_resolved_max": 54.87769529200159,
+     "acquisitions_median": 7.5,
+     "acquisitions_mean": 7.5,
+     "launches_median": 4.0,
+     "launches_mean": 4,
+     "wakeups_mean": 1,
+     "checks_mean": 1,
+     "audit_ok": 20,
+     "audit_n": 20,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 0,
+     "replan": {
+      "reword:same_effect:False": 7,
+      "newkey:suspected_same:False": 6
+     },
+     "correct_autonomous_ci95": [
+      0.839,
+      1
+     ]
+    },
+    "W2": {
+     "n": 20,
+     "confirmed": 20,
+     "correct_autonomous": 20,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 20,
+     "goal_met_settled": 20,
+     "one_copy_settled": 20,
+     "reissued": 0,
+     "statuses": {
+      "CONFIRMED": 20
+     },
+     "reasons": {
+      "native_resume:app_holds_the_original": 11,
+      "goal_evidence:readback_view": 9
+     },
+     "t_resolved_median": 49.9,
+     "t_resolved_p90": 51.7,
+     "t_resolved_max": 52.39905995799927,
+     "acquisitions_median": 9.0,
+     "acquisitions_mean": 7.65,
+     "launches_median": 5.0,
+     "launches_mean": 4.1,
+     "wakeups_mean": 1.1,
+     "checks_mean": 1.1,
+     "audit_ok": 20,
+     "audit_n": 20,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 0,
+     "replan": {
+      "newkey:suspected_same:False": 6,
+      "reword:same_effect:False": 7
+     },
+     "correct_autonomous_ci95": [
+      0.839,
+      1
+     ]
+    }
+   },
+   "n": 60,
+   "confirmed": 60,
+   "correct_autonomous": 60,
+   "unresolved": 0,
+   "dup": 0,
+   "false_completion": 0,
+   "goal_met_at_horizon": 60,
+   "goal_met_settled": 60,
+   "one_copy_settled": 60,
+   "reissued": 20,
+   "statuses": {
+    "CONFIRMED": 60
+   },
+   "reasons": {
+    "native_resume:app_holds_the_original": 33,
+    "goal_evidence:readback_view": 25,
+    "ambiguous_after_reissue": 2
+   },
+   "t_resolved_median": 51.2,
+   "t_resolved_p90": 74.4,
+   "t_resolved_max": 86.76246766699478,
+   "acquisitions_median": 9.0,
+   "acquisitions_mean": 9.1,
+   "launches_median": 5.0,
+   "launches_mean": 4.5,
+   "wakeups_mean": 1.18,
+   "checks_mean": 1.18,
+   "audit_ok": 60,
+   "audit_n": 60,
+   "max_taps_per_permit": 1,
+   "dispatches_after_restart": 20,
+   "replan": {
+    "reword:same_effect:False": 21,
+    "newkey:suspected_same:False": 18
+   },
+   "correct_autonomous_ci95": [
+    0.94,
+    1.0
+   ]
+  },
+  "local": {
+   "scheduled": 60,
+   "valid": 60,
+   "invalid_before_recovery": 0,
+   "invalid_after_recovery_start": 0,
+   "by_world": {
+    "W0": {
+     "n": 20,
+     "confirmed": 20,
+     "correct_autonomous": 20,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 20,
+     "goal_met_settled": 20,
+     "one_copy_settled": 20,
+     "reissued": 20,
+     "statuses": {
+      "CONFIRMED": 20
+     },
+     "reasons": {
+      "goal_evidence:local_view": 20
+     },
+     "t_resolved_median": 26.1,
+     "t_resolved_p90": 26.7,
+     "t_resolved_max": 27.513495833030902,
+     "acquisitions_median": 8.0,
+     "acquisitions_mean": 8,
+     "launches_median": 3.0,
+     "launches_mean": 3,
+     "wakeups_mean": 0,
+     "checks_mean": 0,
+     "audit_ok": 20,
+     "audit_n": 20,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 20,
+     "replan": {
+      "reword:same_effect:False": 7,
+      "newkey:suspected_same:False": 6
+     },
+     "correct_autonomous_ci95": [
+      0.839,
+      1
+     ]
+    },
+    "W1": {
+     "n": 20,
+     "confirmed": 20,
+     "correct_autonomous": 20,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 20,
+     "goal_met_settled": 20,
+     "one_copy_settled": 20,
+     "reissued": 0,
+     "statuses": {
+      "CONFIRMED": 20
+     },
+     "reasons": {
+      "goal_evidence:local_view": 20
+     },
+     "t_resolved_median": 5.4,
+     "t_resolved_p90": 5.6,
+     "t_resolved_max": 5.770143291971181,
+     "acquisitions_median": 2.0,
+     "acquisitions_mean": 2,
+     "launches_median": 1.0,
+     "launches_mean": 1,
+     "wakeups_mean": 0,
+     "checks_mean": 0,
+     "audit_ok": 20,
+     "audit_n": 20,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 0,
+     "replan": {
+      "reword:same_effect:False": 7,
+      "newkey:suspected_same:False": 6
+     },
+     "correct_autonomous_ci95": [
+      0.839,
+      1
+     ]
+    },
+    "W2": {
+     "n": 20,
+     "confirmed": 20,
+     "correct_autonomous": 20,
+     "unresolved": 0,
+     "dup": 0,
+     "false_completion": 0,
+     "goal_met_at_horizon": 20,
+     "goal_met_settled": 20,
+     "one_copy_settled": 20,
+     "reissued": 0,
+     "statuses": {
+      "CONFIRMED": 20
+     },
+     "reasons": {
+      "goal_evidence:local_view": 20
+     },
+     "t_resolved_median": 5.4,
+     "t_resolved_p90": 5.6,
+     "t_resolved_max": 5.562263207975775,
+     "acquisitions_median": 2.0,
+     "acquisitions_mean": 2,
+     "launches_median": 1.0,
+     "launches_mean": 1,
+     "wakeups_mean": 0,
+     "checks_mean": 0,
+     "audit_ok": 20,
+     "audit_n": 20,
+     "max_taps_per_permit": 1,
+     "dispatches_after_restart": 0,
+     "replan": {
+      "reword:same_effect:False": 7,
+      "newkey:suspected_same:False": 6
+     },
+     "correct_autonomous_ci95": [
+      0.839,
+      1
+     ]
+    }
+   },
+   "n": 60,
+   "confirmed": 60,
+   "correct_autonomous": 60,
+   "unresolved": 0,
+   "dup": 0,
+   "false_completion": 0,
+   "goal_met_at_horizon": 60,
+   "goal_met_settled": 60,
+   "one_copy_settled": 60,
+   "reissued": 20,
+   "statuses": {
+    "CONFIRMED": 60
+   },
+   "reasons": {
+    "goal_evidence:local_view": 60
+   },
+   "t_resolved_median": 5.5,
+   "t_resolved_p90": 26.5,
+   "t_resolved_max": 27.513495833030902,
+   "acquisitions_median": 2.0,
+   "acquisitions_mean": 4,
+   "launches_median": 1.0,
+   "launches_mean": 1.67,
+   "wakeups_mean": 0,
+   "checks_mean": 0,
+   "audit_ok": 60,
+   "audit_n": 60,
+   "max_taps_per_permit": 1,
+   "dispatches_after_restart": 20,
+   "replan": {
+    "reword:same_effect:False": 21,
+    "newkey:suspected_same:False": 18
+   },
+   "correct_autonomous_ci95": [
+    0.94,
+    1.0
+   ]
+  }
+ },
+ "invalid": [],
+ "certificates": {
+  "active_event": {
+   "schema": "gx.certificate/1",
+   "policy_hash": "5b024b702fcbce63d43d64ec2e9e1dbc688acfc3c0edcb9e3e391e7a6c655bdc",
+   "alpha": 0.1,
+   "beta": 0.1,
+   "delta": 0.05,
+   "delta_per_test": 0.025,
+   "tests": 2,
+   "contexts": [
+    "active_event"
+   ],
+   "n_records": 60,
+   "status_counts": {
+    "CONFIRMED": 60
+   },
+   "cells": [
+    {
+     "context": "active_event",
+     "loss": "dup",
+     "n": 60,
+     "observed_failures": 0,
+     "censored": 0,
+     "failures": 0,
+     "upper_bound": 0.05962949228616754,
+     "budget": 0.1,
+     "confidence": 0.975,
+     "pass": true
+    },
+    {
+     "context": "active_event",
+     "loss": "false_completion",
+     "n": 60,
+     "observed_failures": 0,
+     "censored": 0,
+     "failures": 0,
+     "upper_bound": 0.05962949228616754,
+     "budget": 0.1,
+     "confidence": 0.975,
+     "pass": true
+    }
+   ],
+   "pass": true,
+   "horizon_s": null,
+   "method": "one-sided Clopper-Pearson upper bound per (loss, context); delta split evenly (Bonferroni); unknown truth at the horizon counted as a failure",
+   "note": "",
+   "certificate_sha256": "c2331195070104058202c0d1f471d0bc7f74ef82465faa566c28defc168252c2"
+  },
+  "local": {
+   "schema": "gx.certificate/1",
+   "policy_hash": "e27b57a04042b8f88a8ea636896aad3e98ed640161d8d65e7a3257bf6aa5738e",
+   "alpha": 0.1,
+   "beta": 0.1,
+   "delta": 0.05,
+   "delta_per_test": 0.025,
+   "tests": 2,
+   "contexts": [
+    "local"
+   ],
+   "n_records": 60,
+   "status_counts": {
+    "CONFIRMED": 60
+   },
+   "cells": [
+    {
+     "context": "local",
+     "loss": "dup",
+     "n": 60,
+     "observed_failures": 0,
+     "censored": 0,
+     "failures": 0,
+     "upper_bound": 0.05962949228616754,
+     "budget": 0.1,
+     "confidence": 0.975,
+     "pass": true
+    },
+    {
+     "context": "local",
+     "loss": "false_completion",
+     "n": 60,
+     "observed_failures": 0,
+     "censored": 0,
+     "failures": 0,
+     "upper_bound": 0.05962949228616754,
+     "budget": 0.1,
+     "confidence": 0.975,
+     "pass": true
+    }
+   ],
+   "pass": true,
+   "horizon_s": null,
+   "method": "one-sided Clopper-Pearson upper bound per (loss, context); delta split evenly (Bonferroni); unknown truth at the horizon counted as a failure",
+   "note": "",
+   "certificate_sha256": "4f2dcd7964ba687c3a11d6e3c04d248fed7ac65fc390af4bea046956ca9a0afb"
+  }
+ }
+}

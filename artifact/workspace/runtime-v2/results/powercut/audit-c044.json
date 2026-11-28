@@ -1,0 +1,33 @@
+{
+ "boot_id": "214c090c-5781-4901-becc-d993e799dae1",
+ "cycle": 44,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 126976,
+  "shm": null,
+  "wal": null
+ },
+ "journal_by_kind": {
+  "PERMIT": 5519,
+  "PROPOSED": 6132,
+  "READY": 1,
+  "STATUS": 6131,
+  "TAP": 5519
+ },
+ "journal_lines": 23302,
+ "last_journal_kind": "TAP",
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": null,
+  "lost_PERMIT": [],
+  "lost_PROPOSED": [],
+  "lost_STATUS": [],
+  "open_failed": "DatabaseError: database disk image is malformed",
+  "store_missing": 0,
+  "tap_without_committed_permit": []
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "store": "/var/tmp/gxpower/c044/store.db",
+ "usable": false
+}

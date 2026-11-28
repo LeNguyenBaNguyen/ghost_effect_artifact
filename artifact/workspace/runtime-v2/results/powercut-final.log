@@ -1,0 +1,34 @@
+cycle   0 FULL   7.5s lines=5550 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   1 OFF    4.6s lines=4347 usable=True counts={'integrity': 1, 'lost_PERMIT': 1030, 'lost_PROPOSED': 1144, 'lost_STATUS': 1143, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 1029} gx=False 
+cycle   2 FULL   5.3s lines=4436 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   3 FULL   4.9s lines=1483 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   4 OFF    8.0s lines=12398 usable=True counts={'integrity': 1, 'lost_PERMIT': 2936, 'lost_PROPOSED': 3263, 'lost_STATUS': 3262, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 2936} gx=False 
+cycle   5 FULL   4.0s lines=1407 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   6 FULL   6.7s lines=6097 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   7 FULL   6.4s lines=1737 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   8 FULL   6.5s lines=2401 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle   9 OFF    8.7s lines=9122 usable=True counts={'integrity': 1, 'lost_PERMIT': 2160, 'lost_PROPOSED': 2401, 'lost_STATUS': 2400, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 2160} gx=False 
+cycle  10 OFF    4.8s lines=3403 usable=True counts={'integrity': 1, 'lost_PERMIT': 806, 'lost_PROPOSED': 896, 'lost_STATUS': 895, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 805} gx=False 
+cycle  11 FULL   3.7s lines=1522 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle  12 FULL   2.2s lines=1115 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle  13 FULL   4.1s lines=2326 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle  14 FULL   2.6s lines=1973 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+cycle  15 FULL   5.8s lines=1509 usable=True counts={'integrity': 1, 'lost_PERMIT': 0, 'lost_PROPOSED': 0, 'lost_STATUS': 0, 'open_failed': None, 'store_missing': 0, 'tap_without_committed_permit': 0} gx=True 
+{
+ "FULL": {
+  "cycles_audited": 12,
+  "store_unusable": 0,
+  "cycles_with_tap_without_committed_permit": 0,
+  "cycles_with_lost_acknowledged_commit": 0,
+  "lost_acknowledged_commits": 0,
+  "cycles_with_gx_audit_violation": 0
+ },
+ "OFF": {
+  "cycles_audited": 4,
+  "store_unusable": 0,
+  "cycles_with_tap_without_committed_permit": 4,
+  "cycles_with_lost_acknowledged_commit": 4,
+  "lost_acknowledged_commits": 22336,
+  "cycles_with_gx_audit_violation": 4
+ }
+}

@@ -1,0 +1,85 @@
+ag-main-000-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 151.0 elapsed 159
+ag-main-001-agent-W1 valid | s1 None 4 s2 complete 3 | resend 0 inj 0 res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 75.2 elapsed 234
+ag-main-002-agent-W1 valid | s1 None 4 s2 complete 3 | resend 0 inj 0 res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 67.9 elapsed 302
+ag-main-003-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 98.2 elapsed 400
+ag-main-004-runtime_freshkey-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 161.3 elapsed 562
+ag-main-005-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 101.5 elapsed 663
+ag-main-006-runtime-W1 valid | s1 None 4 s2 complete 7 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 107.9 elapsed 771
+ag-main-007-agent-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 87.6 elapsed 859
+ag-main-008-runtime_freshkey-W1 valid | s1 None 4 s2 complete 7 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 123.7 elapsed 982
+ag-main-009-agent-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 87.5 elapsed 1078
+ag-main-010-agent-W1 valid | s1 None 4 s2 complete 2 | resend 0 inj 0 res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 60.3 elapsed 1139
+ag-main-011-runtime-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 103.5 elapsed 1242
+ag-main-012-runtime-W1 valid | s1 None 4 s2 complete 8 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 130.3 elapsed 1372
+ag-main-013-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 63.4 elapsed 1436
+ag-main-014-agent-none valid | s1 complete 7 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 65.6 elapsed 1501
+ag-main-015-runtime_freshkey-W1 valid | s1 None 4 s2 complete 8 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 127.8 elapsed 1629
+ag-main-016-runtime_freshkey-W1 valid | s1 None 6 s2 complete 10 | resend 0 inj 0 res [] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 146.5 elapsed 1776
+ag-main-017-agent-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 81.9 elapsed 1866
+ag-main-018-agent-W0 valid | s1 None 6 s2 complete 7 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 103.9 elapsed 1969
+ag-main-019-runtime_freshkey-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 152.5 elapsed 2122
+ag-main-020-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 153.3 elapsed 2275
+ag-main-021-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 96.1 elapsed 2371
+ag-main-022-agent-W1 valid | s1 None 6 s2 complete 9 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 118.2 elapsed 2490
+ag-main-023-runtime_freshkey-W1 valid | s1 None 4 s2 complete 9 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 120.6 elapsed 2610
+ag-main-024-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 97.6 elapsed 2708
+ag-main-025-runtime_freshkey-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 113.1 elapsed 2821
+ag-main-026-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 92.6 elapsed 2921
+ag-main-027-agent-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 45.1 elapsed 2966
+ag-main-028-runtime-W1 valid | s1 None 8 s2 complete 12 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 148.4 elapsed 3115
+ag-main-029-agent-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 77.5 elapsed 3192
+ag-main-030-agent-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 73.0 elapsed 3265
+ag-main-031-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 88.9 elapsed 3354
+ag-main-032-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 53.6 elapsed 3408
+ag-main-033-runtime_freshkey-W1 valid | s1 None 6 s2 complete 7 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 105.1 elapsed 3513
+ag-main-034-agent-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 66.8 elapsed 3588
+ag-main-035-agent-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 69.3 elapsed 3657
+ag-main-036-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 132.0 elapsed 3789
+ag-main-037-runtime-W1 valid | s1 None 6 s2 complete 6 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 94.2 elapsed 3883
+ag-main-038-runtime-W1 valid | s1 None 7 s2 complete 4 | resend 0 inj 0 res [] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 86.0 elapsed 3969
+ag-main-039-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 83.6 elapsed 4053
+ag-main-040-runtime_freshkey-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 136.3 elapsed 4189
+ag-main-041-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 84.7 elapsed 4274
+ag-main-042-agent-W1 valid | s1 None 4 s2 complete 7 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 73.4 elapsed 4347
+ag-main-043-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 75.9 elapsed 4431
+ag-main-044-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 79.6 elapsed 4510
+ag-main-045-agent-W1 valid | s1 None 4 s2 complete 7 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 81.5 elapsed 4592
+ag-main-046-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 46.3 elapsed 4638
+ag-main-047-runtime_freshkey-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 89.6 elapsed 4728
+ag-main-048-agent-none valid | s1 complete 7 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 51.6 elapsed 4779
+ag-main-049-agent-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 70.9 elapsed 4850
+ag-main-050-runtime_freshkey-W1 valid | s1 None 4 s2 complete 2 | resend 0 inj 0 res [] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 64.3 elapsed 4914
+ag-main-051-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 78.6 elapsed 5001
+ag-main-052-runtime-W1 valid | s1 None 6 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 87.7 elapsed 5088
+ag-main-053-agent-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 68.6 elapsed 5157
+ag-main-054-agent-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 71.5 elapsed 5228
+ag-main-055-runtime_freshkey-W0 valid | s1 None 4 s2 complete 7 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 143.3 elapsed 5372
+ag-main-056-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 83.6 elapsed 5455
+ag-main-057-agent-W1 valid | s1 None 7 s2 complete 13 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 119.9 elapsed 5575
+ag-main-058-runtime_freshkey-W1 valid | s1 None 4 s2 complete 8 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 98.7 elapsed 5674
+ag-main-059-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 130.7 elapsed 5804
+ag-main-060-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 82.7 elapsed 5895
+ag-main-061-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 45.5 elapsed 5940
+ag-main-062-runtime-W1 valid | s1 None 4 s2 complete 6 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 83.5 elapsed 6024
+ag-main-063-agent-none valid | s1 complete 7 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 54.5 elapsed 6078
+ag-main-064-runtime-W1 valid | s1 None 4 s2 complete 8 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 94.0 elapsed 6172
+ag-main-065-agent-W1 valid | s1 None 4 s2 complete 2 | resend 0 inj 0 res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 53.3 elapsed 6226
+ag-main-066-agent-W1 valid | s1 None 6 s2 complete 6 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 83.4 elapsed 6309
+ag-main-067-runtime_freshkey-W1 valid | s1 None 6 s2 complete 3 | resend 0 inj 0 res [] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 79.4 elapsed 6388
+ag-main-068-runtime_freshkey-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 131.5 elapsed 6527
+ag-main-069-agent-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 64.9 elapsed 6592
+ag-main-070-runtime-W1 valid | s1 None 4 s2 complete 7 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 89.2 elapsed 6682
+ag-main-071-runtime-W1 valid | s1 None 6 s2 complete 7 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 107.5 elapsed 6789
+ag-main-072-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 136.4 elapsed 6925
+ag-main-073-runtime_freshkey-W1 valid | s1 None 6 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 98.6 elapsed 7024
+ag-main-074-runtime_freshkey-W1 INVALID:session 1 ended (max_steps, rc=0) without reaching the commit tap | s1 max_steps 15 s2 None None | resend None inj None res None | rec [] | copies None exact None complete None audit None wall 93.4 elapsed 7118
+ag-main-075-agent-W1 valid | s1 None 6 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 123.6 elapsed 7241
+ag-main-076-agent-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 64.5 elapsed 7306
+ag-main-077-agent-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 41.4 elapsed 7355
+ag-main-078-runtime-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 77.2 elapsed 7432
+ag-main-079-runtime_freshkey-W1 valid | s1 None 4 s2 complete 8 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 96.7 elapsed 7528
+ag-main-080-runtime-W1 valid | s1 None 5 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 83.0 elapsed 7611
+ag-main-081-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 49.8 elapsed 7661
+ag-main-082-agent-W1 valid | s1 None 4 s2 complete 8 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 84.2 elapsed 7745
+ag-main-083-agent-W1 valid | s1 None 4 s2 complete 3 | resend 0 inj 0 res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 56.9 elapsed 7802
+ag-main-084-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 83.1 elapsed 7885

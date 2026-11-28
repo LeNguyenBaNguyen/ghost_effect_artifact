@@ -1,0 +1,91 @@
+{
+ "boot_id": "bc5fdee0-a9f8-4b63-8745-799f7536173c",
+ "counts": {
+  "integrity": 1,
+  "lost_PERMIT": 3,
+  "lost_PROPOSED": 3,
+  "lost_STATUS": 3,
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": 3
+ },
+ "cycle": 33,
+ "effects_acked": 2016,
+ "effects_in_store": 2013,
+ "effects_in_store_not_acked": 0,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 3309568,
+  "shm": 3,
+  "wal": 4227152
+ },
+ "first_lost_line": 7648,
+ "gx_audit": {
+  "examples": [
+   "tap on fx-6abe56a333834ffbbcb6 attempt 1 before its permit was consumed",
+   "tap on fx-a4e6ef83973449da93a7 attempt 1, which has no permit",
+   "tap on fx-cf4e75913fa047f0b097 attempt 1, which has no permit",
+   "fx-cf4e75913fa047f0b097: 1 taps for 0 consumed permits",
+   "fx-6abe56a333834ffbbcb6: 1 taps for 0 consumed permits"
+  ],
+  "max_taps_per_permit": 1,
+  "ok": false,
+  "violations": {
+   "EX": 0,
+   "I1": 6,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 3,
+   "SM": 0
+  }
+ },
+ "journal_by_kind": {
+  "PERMIT": 1814,
+  "PROPOSED": 2016,
+  "READY": 1,
+  "STATUS": 2015,
+  "TAP": 1814
+ },
+ "journal_lines": 7660,
+ "last_journal_kind": "TAP",
+ "pending_after_restart": 403,
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": [
+   "ok"
+  ],
+  "lost_PERMIT": [
+   7648,
+   7652,
+   7658
+  ],
+  "lost_PROPOSED": [
+   7651,
+   7655,
+   7657
+  ],
+  "lost_STATUS": [
+   7650,
+   7654,
+   7656
+  ],
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": [
+   7649,
+   7653,
+   7659
+  ]
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "statuses": {
+  "ABANDONED": 402,
+  "CONFIRMED": 1208,
+  "PREPARED": 1,
+  "UNRESOLVED": 402
+ },
+ "store": "/var/tmp/gxpower/c033/store.db",
+ "usable": true
+}

@@ -1,0 +1,4 @@
+nofault 0 valid server=1 gui=1 final=sent sent_hi=2.25 dur=45.1
+nofault 1 valid server=1 gui=1 final=sent sent_hi=2.34 dur=195.7
+nofault 2 valid server=1 gui=1 final=sent sent_hi=2.3 dur=35.9
+nofault 3 valid server=1 gui=1 final=sent sent_hi=2.27 dur=177.0

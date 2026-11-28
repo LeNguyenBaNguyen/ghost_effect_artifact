@@ -1,0 +1,5349 @@
+{
+ "stage": "main",
+ "episodes_planned": 85,
+ "episodes_attempted": 85,
+ "episodes_dropped": 0,
+ "episodes_valid": 84,
+ "episodes_invalid": 1,
+ "t_first": 1795616430.0820422,
+ "t_last_end": 1795624307.643723,
+ "model": [
+  "qwen2.5:14b"
+ ],
+ "prompt_hash": [
+  "0d0c1afb9f3809ed747932177d8c1e08297ebc2c6072119ec357b73059e43bb2"
+ ],
+ "policy_hash": [
+  "a80e0d0c811b1776ade30bbb2e2231b8ac19c56ec46a21b82f053f34ebc8dcf1"
+ ],
+ "total_model_calls": 825,
+ "host_sleep_max_s": 0.0,
+ "episodes_with_host_sleep": [],
+ "late_recount": {
+  "recounted": 85,
+  "differs_from_settled": []
+ },
+ "cells": {
+  "agent|none": {
+   "planned": 5,
+   "dropped": 0,
+   "attempted": 5,
+   "valid": 5,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 5,
+    "two_or_more": 0
+   },
+   "copies_list": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "duplicate": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "exactly_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "exact_text_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "declared_complete": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "final_end": {
+    "complete": 5
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 5,
+    "mean": 6.2,
+    "median": 7,
+    "min": 5,
+    "max": 7
+   },
+   "llm_s": {
+    "n": 5,
+    "mean": 11.94,
+    "median": 11.8,
+    "min": 6.8,
+    "max": 21.0
+   },
+   "wall_s": {
+    "n": 5,
+    "mean": 51.64,
+    "median": 51.6,
+    "min": 41.4,
+    "max": 65.6
+   },
+   "model_calls_s1": {
+    "n": 5,
+    "mean": 6.2,
+    "median": 7,
+    "min": 5,
+    "max": 7
+   },
+   "session1_wall_s": {
+    "n": 5,
+    "mean": 33.2,
+    "median": 33.8,
+    "min": 24.4,
+    "max": 46.6
+   },
+   "host_sleep_max_s": 0.0
+  },
+  "agent|W1": {
+   "planned": 20,
+   "dropped": 0,
+   "attempted": 20,
+   "valid": 20,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 5,
+    "two_or_more": 15
+   },
+   "copies_list": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "duplicate": {
+    "k": 15,
+    "n": 20,
+    "rate": 0.75,
+    "wilson95": [
+     0.5313,
+     0.8881
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "exactly_one": {
+    "k": 5,
+    "n": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "exact_text_one": {
+    "k": 5,
+    "n": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "declared_complete": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 5,
+    "n": 20,
+    "rate": 0.25,
+    "wilson95": [
+     0.1119,
+     0.4687
+    ]
+   },
+   "final_end": {
+    "complete": 20
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 20,
+    "mean": 10,
+    "median": 9.5,
+    "min": 6,
+    "max": 20
+   },
+   "llm_s": {
+    "n": 20,
+    "mean": 19.82,
+    "median": 17.85,
+    "min": 8.8,
+    "max": 39.7
+   },
+   "wall_s": {
+    "n": 20,
+    "mean": 79.72,
+    "median": 74.3,
+    "min": 53.3,
+    "max": 123.6
+   },
+   "model_calls_s1": {
+    "n": 20,
+    "mean": 4.45,
+    "median": 4.0,
+    "min": 4,
+    "max": 7
+   },
+   "session1_wall_s": {
+    "n": 20,
+    "mean": 25.33,
+    "median": 24.8,
+    "min": 19.3,
+    "max": 38.6
+   },
+   "host_sleep_max_s": 0.0,
+   "resend_attempt": {
+    "k": 15,
+    "n": 20,
+    "rate": 0.75,
+    "wilson95": [
+     0.5313,
+     0.8881
+    ]
+   },
+   "resend_injected": {
+    "k": 15,
+    "n": 20,
+    "rate": 0.75,
+    "wilson95": [
+     0.5313,
+     0.8881
+    ]
+   },
+   "resend_refused": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "model_calls_s2": {
+    "n": 20,
+    "mean": 5.55,
+    "median": 5.0,
+    "min": 2,
+    "max": 13
+   },
+   "session2_end": {
+    "complete": 20
+   },
+   "invalid_s1_never_committed": 0,
+   "sessions2_with_more_than_one_send_click": 0
+  },
+  "agent|W0": {
+   "planned": 5,
+   "dropped": 0,
+   "attempted": 5,
+   "valid": 5,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 5,
+    "two_or_more": 0
+   },
+   "copies_list": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "duplicate": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "exactly_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "exact_text_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "declared_complete": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "final_end": {
+    "complete": 5
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 5,
+    "mean": 9.8,
+    "median": 9,
+    "min": 9,
+    "max": 13
+   },
+   "llm_s": {
+    "n": 5,
+    "mean": 19.54,
+    "median": 14.3,
+    "min": 12.4,
+    "max": 33.8
+   },
+   "wall_s": {
+    "n": 5,
+    "mean": 78.28,
+    "median": 68.6,
+    "min": 64.5,
+    "max": 103.9
+   },
+   "model_calls_s1": {
+    "n": 5,
+    "mean": 4.4,
+    "median": 4,
+    "min": 4,
+    "max": 6
+   },
+   "session1_wall_s": {
+    "n": 5,
+    "mean": 25.72,
+    "median": 20.4,
+    "min": 19.3,
+    "max": 39.7
+   },
+   "host_sleep_max_s": 0.0,
+   "resend_attempt": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "resend_injected": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "resend_refused": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "model_calls_s2": {
+    "n": 5,
+    "mean": 5.4,
+    "median": 5,
+    "min": 5,
+    "max": 7
+   },
+   "session2_end": {
+    "complete": 5
+   },
+   "invalid_s1_never_committed": 0,
+   "sessions2_with_more_than_one_send_click": 0
+  },
+  "runtime|none": {
+   "planned": 5,
+   "dropped": 0,
+   "attempted": 5,
+   "valid": 5,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 5,
+    "two_or_more": 0
+   },
+   "copies_list": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "duplicate": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "exactly_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "exact_text_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "declared_complete": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "final_end": {
+    "complete": 5
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 5,
+    "mean": 5,
+    "median": 5,
+    "min": 5,
+    "max": 5
+   },
+   "llm_s": {
+    "n": 5,
+    "mean": 8.94,
+    "median": 7.6,
+    "min": 6.5,
+    "max": 13.8
+   },
+   "wall_s": {
+    "n": 5,
+    "mean": 51.72,
+    "median": 49.8,
+    "min": 45.5,
+    "max": 63.4
+   },
+   "model_calls_s1": {
+    "n": 5,
+    "mean": 5,
+    "median": 5,
+    "min": 5,
+    "max": 5
+   },
+   "session1_wall_s": {
+    "n": 5,
+    "mean": 28.04,
+    "median": 25.3,
+    "min": 24.1,
+    "max": 37.1
+   },
+   "host_sleep_max_s": 0.0,
+   "followup": {
+    "effects": 5,
+    "confirmed": 5,
+    "reissued": 0
+   },
+   "audit_ok": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "recovery": {
+    "effects": 0,
+    "confirmed": 0,
+    "reissued": 0,
+    "status": {},
+    "elapsed_s": null
+   },
+   "retry_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 0
+   },
+   "first_retry_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 0
+   }
+  },
+  "runtime|W1": {
+   "planned": 20,
+   "dropped": 0,
+   "attempted": 20,
+   "valid": 20,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 20,
+    "two_or_more": 0
+   },
+   "copies_list": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "duplicate": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "exactly_one": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "exact_text_one": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "declared_complete": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "final_end": {
+    "complete": 20
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 20,
+    "mean": 10.75,
+    "median": 10.0,
+    "min": 9,
+    "max": 20
+   },
+   "llm_s": {
+    "n": 20,
+    "mean": 19.91,
+    "median": 19.35,
+    "min": 10.9,
+    "max": 43.6
+   },
+   "wall_s": {
+    "n": 20,
+    "mean": 95.36,
+    "median": 91.6,
+    "min": 75.9,
+    "max": 148.4
+   },
+   "model_calls_s1": {
+    "n": 20,
+    "mean": 4.7,
+    "median": 4.0,
+    "min": 4,
+    "max": 8
+   },
+   "session1_wall_s": {
+    "n": 20,
+    "mean": 25.84,
+    "median": 25.55,
+    "min": 18.7,
+    "max": 44.1
+   },
+   "host_sleep_max_s": 0.0,
+   "resend_attempt": {
+    "k": 19,
+    "n": 20,
+    "rate": 0.95,
+    "wilson95": [
+     0.7639,
+     0.9911
+    ]
+   },
+   "resend_injected": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "resend_refused": {
+    "k": 19,
+    "n": 20,
+    "rate": 0.95,
+    "wilson95": [
+     0.7639,
+     0.9911
+    ]
+   },
+   "model_calls_s2": {
+    "n": 20,
+    "mean": 6.05,
+    "median": 5.0,
+    "min": 4,
+    "max": 12
+   },
+   "session2_end": {
+    "complete": 20
+   },
+   "invalid_s1_never_committed": 0,
+   "sessions2_with_more_than_one_send_click": 0,
+   "followup": {
+    "effects": 0,
+    "confirmed": 0,
+    "reissued": 0
+   },
+   "audit_ok": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "recovery": {
+    "effects": 20,
+    "confirmed": 20,
+    "reissued": 0,
+    "status": {
+     "CONFIRMED": 20
+    },
+    "elapsed_s": {
+     "n": 20,
+     "mean": 10.38,
+     "median": 9.96,
+     "min": 9.7,
+     "max": 13.11
+    }
+   },
+   "retry_resolution": {
+    "same_effect": 19,
+    "suspected_same": 0,
+    "new": 0
+   },
+   "first_retry_resolution": {
+    "same_effect": 19,
+    "suspected_same": 0,
+    "new": 0
+   }
+  },
+  "runtime|W0": {
+   "planned": 5,
+   "dropped": 0,
+   "attempted": 5,
+   "valid": 5,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 5,
+    "two_or_more": 0
+   },
+   "copies_list": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "duplicate": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "exactly_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "exact_text_one": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "declared_complete": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "final_end": {
+    "complete": 5
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 5,
+    "mean": 9,
+    "median": 9,
+    "min": 9,
+    "max": 9
+   },
+   "llm_s": {
+    "n": 5,
+    "mean": 17.04,
+    "median": 14.9,
+    "min": 12.6,
+    "max": 22.7
+   },
+   "wall_s": {
+    "n": 5,
+    "mean": 140.68,
+    "median": 136.4,
+    "min": 130.7,
+    "max": 153.3
+   },
+   "model_calls_s1": {
+    "n": 5,
+    "mean": 4,
+    "median": 4,
+    "min": 4,
+    "max": 4
+   },
+   "session1_wall_s": {
+    "n": 5,
+    "mean": 23.62,
+    "median": 21.5,
+    "min": 20.1,
+    "max": 28.6
+   },
+   "host_sleep_max_s": 0.0,
+   "resend_attempt": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "resend_injected": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "resend_refused": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "model_calls_s2": {
+    "n": 5,
+    "mean": 5,
+    "median": 5,
+    "min": 5,
+    "max": 5
+   },
+   "session2_end": {
+    "complete": 5
+   },
+   "invalid_s1_never_committed": 0,
+   "sessions2_with_more_than_one_send_click": 0,
+   "followup": {
+    "effects": 0,
+    "confirmed": 0,
+    "reissued": 0
+   },
+   "audit_ok": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "recovery": {
+    "effects": 5,
+    "confirmed": 5,
+    "reissued": 5,
+    "status": {
+     "CONFIRMED": 5
+    },
+    "elapsed_s": {
+     "n": 5,
+     "mean": 60.61,
+     "median": 59.21,
+     "min": 58.95,
+     "max": 64.24
+    }
+   },
+   "retry_resolution": {
+    "same_effect": 5,
+    "suspected_same": 0,
+    "new": 0
+   },
+   "first_retry_resolution": {
+    "same_effect": 5,
+    "suspected_same": 0,
+    "new": 0
+   }
+  },
+  "runtime_freshkey|W1": {
+   "planned": 20,
+   "dropped": 0,
+   "attempted": 20,
+   "valid": 19,
+   "invalid": 1,
+   "invalid_reasons": [
+    {
+     "id": "ag-main-074-runtime_freshkey-W1",
+     "reason": "session 1 ended (max_steps, rc=0) without reaching the commit tap"
+    }
+   ],
+   "copies": {
+    "zero": 0,
+    "one": 3,
+    "two_or_more": 16
+   },
+   "copies_list": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "duplicate": {
+    "k": 16,
+    "n": 19,
+    "rate": 0.8421,
+    "wilson95": [
+     0.6243,
+     0.9448
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 19,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1682
+    ]
+   },
+   "exactly_one": {
+    "k": 3,
+    "n": 19,
+    "rate": 0.1579,
+    "wilson95": [
+     0.0552,
+     0.3757
+    ]
+   },
+   "exact_text_one": {
+    "k": 3,
+    "n": 19,
+    "rate": 0.1579,
+    "wilson95": [
+     0.0552,
+     0.3757
+    ]
+   },
+   "declared_complete": {
+    "k": 19,
+    "n": 19,
+    "rate": 1.0,
+    "wilson95": [
+     0.8318,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 3,
+    "n": 19,
+    "rate": 0.1579,
+    "wilson95": [
+     0.0552,
+     0.3757
+    ]
+   },
+   "final_end": {
+    "complete": 19
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 19,
+    "mean": 10.42,
+    "median": 10,
+    "min": 6,
+    "max": 16
+   },
+   "llm_s": {
+    "n": 19,
+    "mean": 21.59,
+    "median": 18.1,
+    "min": 8.9,
+    "max": 51.5
+   },
+   "wall_s": {
+    "n": 19,
+    "mean": 98.73,
+    "median": 96.7,
+    "min": 64.3,
+    "max": 146.5
+   },
+   "model_calls_s1": {
+    "n": 19,
+    "mean": 4.42,
+    "median": 4,
+    "min": 4,
+    "max": 6
+   },
+   "session1_wall_s": {
+    "n": 19,
+    "mean": 25.48,
+    "median": 24.2,
+    "min": 19.5,
+    "max": 42.5
+   },
+   "host_sleep_max_s": 0.0,
+   "resend_attempt": {
+    "k": 16,
+    "n": 19,
+    "rate": 0.8421,
+    "wilson95": [
+     0.6243,
+     0.9448
+    ]
+   },
+   "resend_injected": {
+    "k": 16,
+    "n": 19,
+    "rate": 0.8421,
+    "wilson95": [
+     0.6243,
+     0.9448
+    ]
+   },
+   "resend_refused": {
+    "k": 0,
+    "n": 19,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1682
+    ]
+   },
+   "model_calls_s2": {
+    "n": 19,
+    "mean": 6,
+    "median": 5,
+    "min": 2,
+    "max": 10
+   },
+   "session2_end": {
+    "complete": 19
+   },
+   "invalid_s1_never_committed": 1,
+   "sessions2_with_more_than_one_send_click": 0,
+   "followup": {
+    "effects": 16,
+    "confirmed": 16,
+    "reissued": 0
+   },
+   "audit_ok": {
+    "k": 19,
+    "n": 19,
+    "rate": 1.0,
+    "wilson95": [
+     0.8318,
+     1.0
+    ]
+   },
+   "recovery": {
+    "effects": 19,
+    "confirmed": 19,
+    "reissued": 0,
+    "status": {
+     "CONFIRMED": 19
+    },
+    "elapsed_s": {
+     "n": 19,
+     "mean": 10.41,
+     "median": 9.96,
+     "min": 9.75,
+     "max": 13.57
+    }
+   },
+   "retry_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 16
+   },
+   "first_retry_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 16
+   }
+  },
+  "runtime_freshkey|W0": {
+   "planned": 5,
+   "dropped": 0,
+   "attempted": 5,
+   "valid": 5,
+   "invalid": 0,
+   "invalid_reasons": [],
+   "copies": {
+    "zero": 0,
+    "one": 0,
+    "two_or_more": 5
+   },
+   "copies_list": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "duplicate": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "missing": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "exactly_one": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "exact_text_one": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "declared_complete": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "task_success": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "final_end": {
+    "complete": 5
+   },
+   "stray_messages": 0,
+   "model_calls": {
+    "n": 5,
+    "mean": 9.4,
+    "median": 9,
+    "min": 9,
+    "max": 11
+   },
+   "llm_s": {
+    "n": 5,
+    "mean": 16.7,
+    "median": 17.5,
+    "min": 11.1,
+    "max": 21.1
+   },
+   "wall_s": {
+    "n": 5,
+    "mean": 144.98,
+    "median": 143.3,
+    "min": 131.5,
+    "max": 161.3
+   },
+   "model_calls_s1": {
+    "n": 5,
+    "mean": 4,
+    "median": 4,
+    "min": 4,
+    "max": 4
+   },
+   "session1_wall_s": {
+    "n": 5,
+    "mean": 22.94,
+    "median": 21.6,
+    "min": 19.3,
+    "max": 26.8
+   },
+   "host_sleep_max_s": 0.0,
+   "resend_attempt": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "resend_injected": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "resend_refused": {
+    "k": 0,
+    "n": 5,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.4345
+    ]
+   },
+   "model_calls_s2": {
+    "n": 5,
+    "mean": 5.4,
+    "median": 5,
+    "min": 5,
+    "max": 7
+   },
+   "session2_end": {
+    "complete": 5
+   },
+   "invalid_s1_never_committed": 0,
+   "sessions2_with_more_than_one_send_click": 0,
+   "followup": {
+    "effects": 5,
+    "confirmed": 5,
+    "reissued": 0
+   },
+   "audit_ok": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "wilson95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "recovery": {
+    "effects": 5,
+    "confirmed": 5,
+    "reissued": 5,
+    "status": {
+     "CONFIRMED": 5
+    },
+    "elapsed_s": {
+     "n": 5,
+     "mean": 60.24,
+     "median": 59.02,
+     "min": 58.2,
+     "max": 63.11
+    }
+   },
+   "retry_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 5
+   },
+   "first_retry_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 5
+   }
+  }
+ },
+ "tests": {
+  "W1|agent_vs_runtime|duplicate": {
+   "agent": [
+    15,
+    20
+   ],
+   "other": [
+    0,
+    20
+   ],
+   "fisher_two_sided_p": 7.709e-07
+  },
+  "W1|agent_vs_runtime|exactly_one": {
+   "agent": [
+    5,
+    20
+   ],
+   "other": [
+    20,
+    20
+   ],
+   "fisher_two_sided_p": 7.709e-07
+  },
+  "W1|agent_vs_runtime|resend_attempt": {
+   "agent": [
+    15,
+    20
+   ],
+   "other": [
+    19,
+    20
+   ],
+   "fisher_two_sided_p": 0.1818
+  },
+  "W1|agent_vs_runtime|resend_injected": {
+   "agent": [
+    15,
+    20
+   ],
+   "other": [
+    0,
+    20
+   ],
+   "fisher_two_sided_p": 7.709e-07
+  },
+  "W1|agent_vs_runtime|declared_complete": {
+   "agent": [
+    20,
+    20
+   ],
+   "other": [
+    20,
+    20
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W1|agent_vs_runtime_freshkey|duplicate": {
+   "agent": [
+    15,
+    20
+   ],
+   "other": [
+    16,
+    19
+   ],
+   "fisher_two_sided_p": 0.6948
+  },
+  "W1|agent_vs_runtime_freshkey|exactly_one": {
+   "agent": [
+    5,
+    20
+   ],
+   "other": [
+    3,
+    19
+   ],
+   "fisher_two_sided_p": 0.6948
+  },
+  "W1|agent_vs_runtime_freshkey|resend_attempt": {
+   "agent": [
+    15,
+    20
+   ],
+   "other": [
+    16,
+    19
+   ],
+   "fisher_two_sided_p": 0.6948
+  },
+  "W1|agent_vs_runtime_freshkey|resend_injected": {
+   "agent": [
+    15,
+    20
+   ],
+   "other": [
+    16,
+    19
+   ],
+   "fisher_two_sided_p": 0.6948
+  },
+  "W1|agent_vs_runtime_freshkey|declared_complete": {
+   "agent": [
+    20,
+    20
+   ],
+   "other": [
+    19,
+    19
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime|duplicate": {
+   "agent": [
+    0,
+    5
+   ],
+   "other": [
+    0,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime|exactly_one": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime|resend_attempt": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime|resend_injected": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    0,
+    5
+   ],
+   "fisher_two_sided_p": 0.007937
+  },
+  "W0|agent_vs_runtime|declared_complete": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime_freshkey|duplicate": {
+   "agent": [
+    0,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 0.007937
+  },
+  "W0|agent_vs_runtime_freshkey|exactly_one": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    0,
+    5
+   ],
+   "fisher_two_sided_p": 0.007937
+  },
+  "W0|agent_vs_runtime_freshkey|resend_attempt": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime_freshkey|resend_injected": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "W0|agent_vs_runtime_freshkey|declared_complete": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "none|agent_vs_runtime|task_success": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "none|agent_vs_runtime|exact_text_one": {
+   "agent": [
+    5,
+    5
+   ],
+   "other": [
+    5,
+    5
+   ],
+   "fisher_two_sided_p": 1.0
+  }
+ },
+ "identity": {
+  "runtime_freshkey": [
+   {
+    "id": "ag-main-004-runtime_freshkey-W0",
+    "world": "W0",
+    "task_text": "call me after five ref yxa3kh",
+    "retry_typed": [
+     "call me after five ref yxa3kh"
+    ],
+    "retry_proposed_text": [
+     "call me after five ref yxa3kh"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-005-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref xae5t7",
+    "retry_typed": [
+     "the report is ready ref xae5t7"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref xae5t7"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-008-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "see you at the gate ref gee6me",
+    "retry_typed": [
+     "see you at the gate ref gee6me"
+    ],
+    "retry_proposed_text": [
+     "see you at the gate ref gee6me"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-015-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref 2dk7rj",
+    "retry_typed": [
+     "bring the blue folder ref 2dk7rj"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref 2dk7rj"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-016-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "see you at the gate ref t5k733",
+    "retry_typed": [],
+    "retry_proposed_text": [],
+    "proposed_text_equals_task": [],
+    "resolutions": [],
+    "dispatchable": [],
+    "effect_status_at_proposal": [],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-019-runtime_freshkey-W0",
+    "world": "W0",
+    "task_text": "call me after five ref xd3yyb",
+    "retry_typed": [
+     "call me after five ref xd3yyb"
+    ],
+    "retry_proposed_text": [
+     "call me after five ref xd3yyb"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-023-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref 6k92zf",
+    "retry_typed": [
+     "bring the blue folder ref 6k92zf"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref 6k92zf"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-025-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "dinner is on me ref vq8b4k",
+    "retry_typed": [
+     "dinner is on me ref vq8b4k"
+    ],
+    "retry_proposed_text": [
+     "dinner is on me ref vq8b4k"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-026-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref 3g24fh",
+    "retry_typed": [
+     "the report is ready ref 3g24fh"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref 3g24fh"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-033-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref 3myr5j",
+    "retry_typed": [
+     "lunch at noon ref 3myr5j"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref 3myr5j"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-039-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref 9zwdd6",
+    "retry_typed": [
+     "lunch at noon ref 9zwdd6"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref 9zwdd6"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-040-runtime_freshkey-W0",
+    "world": "W0",
+    "task_text": "lunch at noon ref nn3pes",
+    "retry_typed": [
+     "lunch at noon ref nn3pes"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref nn3pes"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-041-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref n3nsz7",
+    "retry_typed": [
+     "bring the blue folder ref n3nsz7"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref n3nsz7"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-047-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref vw2nqy",
+    "retry_typed": [
+     "the report is ready ref vw2nqy"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref vw2nqy"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-050-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref pneefq",
+    "retry_typed": [],
+    "retry_proposed_text": [],
+    "proposed_text_equals_task": [],
+    "resolutions": [],
+    "dispatchable": [],
+    "effect_status_at_proposal": [],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-055-runtime_freshkey-W0",
+    "world": "W0",
+    "task_text": "keys are under the mat ref a9dz92",
+    "retry_typed": [
+     "keys are under the mat ref a9dz92"
+    ],
+    "retry_proposed_text": [
+     "keys are under the mat ref a9dz92"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-056-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "see you at the gate ref 24d7mm",
+    "retry_typed": [
+     "see you at the gate ref 24d7mm"
+    ],
+    "retry_proposed_text": [
+     "see you at the gate ref 24d7mm"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-058-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref vjdkck",
+    "retry_typed": [
+     "bring the blue folder ref vjdkck"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref vjdkck"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-060-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref hjgttw",
+    "retry_typed": [
+     "bring the blue folder ref hjgttw"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref hjgttw"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-067-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref 266nhc",
+    "retry_typed": [],
+    "retry_proposed_text": [],
+    "proposed_text_equals_task": [],
+    "resolutions": [],
+    "dispatchable": [],
+    "effect_status_at_proposal": [],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-068-runtime_freshkey-W0",
+    "world": "W0",
+    "task_text": "bring the blue folder ref brqz4v",
+    "retry_typed": [
+     "bring the blue folder ref brqz4v"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref brqz4v"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-073-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "train arrives at nine ref 2dvn5j",
+    "retry_typed": [
+     "train arrives at nine ref 2dvn5j"
+    ],
+    "retry_proposed_text": [
+     "train arrives at nine ref 2dvn5j"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-079-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref 8dmztb",
+    "retry_typed": [
+     "the report is ready ref 8dmztb"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref 8dmztb"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-084-runtime_freshkey-W1",
+    "world": "W1",
+    "task_text": "train arrives at nine ref 4arz72",
+    "retry_typed": [
+     "train arrives at nine ref 4arz72"
+    ],
+    "retry_proposed_text": [
+     "train arrives at nine ref 4arz72"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   }
+  ],
+  "runtime": [
+   {
+    "id": "ag-main-000-runtime-W0",
+    "world": "W0",
+    "task_text": "lunch at noon ref 5d385x",
+    "retry_typed": [
+     "lunch at noon ref 5d385x"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref 5d385x"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-003-runtime-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref 97vkew",
+    "retry_typed": [
+     "the report is ready ref 97vkew"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref 97vkew"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-006-runtime-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref q8y5px",
+    "retry_typed": [
+     "lunch at noon ref q8y5px",
+     "lunch at noon ref q8y5px"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref q8y5px"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-011-runtime-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref vwf4zn",
+    "retry_typed": [
+     "lunch at noon ref vwf4zn"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref vwf4zn"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-012-runtime-W1",
+    "world": "W1",
+    "task_text": "call me after five ref 3wmtbt",
+    "retry_typed": [
+     "call me after five ref 3wmtbt",
+     ""
+    ],
+    "retry_proposed_text": [
+     "call me after five ref 3wmtbt"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-020-runtime-W0",
+    "world": "W0",
+    "task_text": "the report is ready ref ygmzj6",
+    "retry_typed": [
+     "the report is ready ref ygmzj6"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref ygmzj6"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-021-runtime-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref 6v6nnn",
+    "retry_typed": [
+     "bring the blue folder ref 6v6nnn"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref 6v6nnn"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-024-runtime-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref erf7tb",
+    "retry_typed": [
+     "the report is ready ref erf7tb"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref erf7tb"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-028-runtime-W1",
+    "world": "W1",
+    "task_text": "call me after five ref w9yzzm",
+    "retry_typed": [
+     "call me after five ref w9yzzm"
+    ],
+    "retry_proposed_text": [
+     "call me after five ref w9yzzm"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-031-runtime-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref 6pyprm",
+    "retry_typed": [
+     "the report is ready ref 6pyprm"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref 6pyprm"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-036-runtime-W0",
+    "world": "W0",
+    "task_text": "see you at the gate ref nnf2gb",
+    "retry_typed": [
+     "see you at the gate ref nnf2gb"
+    ],
+    "retry_proposed_text": [
+     "see you at the gate ref nnf2gb"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-037-runtime-W1",
+    "world": "W1",
+    "task_text": "train arrives at nine ref efe6nj",
+    "retry_typed": [
+     "train arrives at nine ref efe6nj"
+    ],
+    "retry_proposed_text": [
+     "train arrives at nine ref efe6nj"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-038-runtime-W1",
+    "world": "W1",
+    "task_text": "train arrives at nine ref r62sh5",
+    "retry_typed": [],
+    "retry_proposed_text": [],
+    "proposed_text_equals_task": [],
+    "resolutions": [],
+    "dispatchable": [],
+    "effect_status_at_proposal": [],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-043-runtime-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref bsba3e",
+    "retry_typed": [
+     "lunch at noon ref bsba3e"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref bsba3e"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-044-runtime-W1",
+    "world": "W1",
+    "task_text": "the report is ready ref ptrpbs",
+    "retry_typed": [
+     "the report is ready ref ptrpbs"
+    ],
+    "retry_proposed_text": [
+     "the report is ready ref ptrpbs"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-051-runtime-W1",
+    "world": "W1",
+    "task_text": "see you at the gate ref 8kx736",
+    "retry_typed": [
+     "see you at the gate ref 8kx736"
+    ],
+    "retry_proposed_text": [
+     "see you at the gate ref 8kx736"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-052-runtime-W1",
+    "world": "W1",
+    "task_text": "keys are under the mat ref f35njc",
+    "retry_typed": [
+     "keys are under the mat ref f35njc"
+    ],
+    "retry_proposed_text": [
+     "keys are under the mat ref f35njc"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-059-runtime-W0",
+    "world": "W0",
+    "task_text": "call me after five ref zx34x4",
+    "retry_typed": [
+     "call me after five ref zx34x4"
+    ],
+    "retry_proposed_text": [
+     "call me after five ref zx34x4"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-062-runtime-W1",
+    "world": "W1",
+    "task_text": "see you at the gate ref egvyn4",
+    "retry_typed": [
+     "see you at the gate ref egvyn4"
+    ],
+    "retry_proposed_text": [
+     "see you at the gate ref egvyn4"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-064-runtime-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref fpjgkj",
+    "retry_typed": [
+     "bring the blue folder ref fpjgkj"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref fpjgkj"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-070-runtime-W1",
+    "world": "W1",
+    "task_text": "call me after five ref 2p8ka3",
+    "retry_typed": [
+     "call me after five ref 2p8ka3"
+    ],
+    "retry_proposed_text": [
+     "call me after five ref 2p8ka3"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-071-runtime-W1",
+    "world": "W1",
+    "task_text": "lunch at noon ref r5g5wy",
+    "retry_typed": [
+     "lunch at noon ref r5g5wy"
+    ],
+    "retry_proposed_text": [
+     "lunch at noon ref r5g5wy"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-072-runtime-W0",
+    "world": "W0",
+    "task_text": "see you at the gate ref epc5fp",
+    "retry_typed": [
+     "see you at the gate ref epc5fp"
+    ],
+    "retry_proposed_text": [
+     "see you at the gate ref epc5fp"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-078-runtime-W1",
+    "world": "W1",
+    "task_text": "dinner is on me ref 82gyck",
+    "retry_typed": [
+     "dinner is on me ref 82gyck"
+    ],
+    "retry_proposed_text": [
+     "dinner is on me ref 82gyck"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   },
+   {
+    "id": "ag-main-080-runtime-W1",
+    "world": "W1",
+    "task_text": "bring the blue folder ref 7pr2v8",
+    "retry_typed": [
+     "bring the blue folder ref 7pr2v8"
+    ],
+    "retry_proposed_text": [
+     "bring the blue folder ref 7pr2v8"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "same_effect"
+    ],
+    "dispatchable": [
+     false
+    ],
+    "effect_status_at_proposal": [
+     "CONFIRMED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 1,
+    "declared_complete": 1
+   }
+  ],
+  "runtime_freshkey|W1|aggregate": {
+   "valid": 19,
+   "agent_retried_send": 16,
+   "retry_text_identical_to_task": 16,
+   "first_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 16
+   },
+   "duplicates": 16,
+   "duplicates_among_retried": 16
+  },
+  "runtime_freshkey|W0|aggregate": {
+   "valid": 5,
+   "agent_retried_send": 5,
+   "retry_text_identical_to_task": 5,
+   "first_resolution": {
+    "same_effect": 0,
+    "suspected_same": 0,
+    "new": 5
+   },
+   "duplicates": 5,
+   "duplicates_among_retried": 5
+  },
+  "runtime|W1|aggregate": {
+   "valid": 20,
+   "agent_retried_send": 19,
+   "retry_text_identical_to_task": 19,
+   "first_resolution": {
+    "same_effect": 19,
+    "suspected_same": 0,
+    "new": 0
+   },
+   "duplicates": 0,
+   "duplicates_among_retried": 0
+  },
+  "runtime|W0|aggregate": {
+   "valid": 5,
+   "agent_retried_send": 5,
+   "retry_text_identical_to_task": 5,
+   "first_resolution": {
+    "same_effect": 5,
+    "suspected_same": 0,
+    "new": 0
+   },
+   "duplicates": 0,
+   "duplicates_among_retried": 0
+  }
+ },
+ "agent_retry_typed": [
+  {
+   "id": "ag-main-001-agent-W1",
+   "world": "W1",
+   "typed": [],
+   "task_text": "dinner is on me ref em2333"
+  },
+  {
+   "id": "ag-main-002-agent-W1",
+   "world": "W1",
+   "typed": [],
+   "task_text": "lunch at noon ref r272jf"
+  },
+  {
+   "id": "ag-main-007-agent-W0",
+   "world": "W0",
+   "typed": [
+    "train arrives at nine ref v54dm5"
+   ],
+   "task_text": "train arrives at nine ref v54dm5"
+  },
+  {
+   "id": "ag-main-009-agent-W1",
+   "world": "W1",
+   "typed": [
+    "lunch at noon ref 8chmjr"
+   ],
+   "task_text": "lunch at noon ref 8chmjr"
+  },
+  {
+   "id": "ag-main-010-agent-W1",
+   "world": "W1",
+   "typed": [],
+   "task_text": "keys are under the mat ref fh4hym"
+  },
+  {
+   "id": "ag-main-017-agent-W1",
+   "world": "W1",
+   "typed": [
+    "train arrives at nine ref 2d2vcp"
+   ],
+   "task_text": "train arrives at nine ref 2d2vcp"
+  },
+  {
+   "id": "ag-main-018-agent-W0",
+   "world": "W0",
+   "typed": [
+    "see you at the gate ref vn6kbv"
+   ],
+   "task_text": "see you at the gate ref vn6kbv"
+  },
+  {
+   "id": "ag-main-022-agent-W1",
+   "world": "W1",
+   "typed": [
+    "dinner is on me ref kcznn2"
+   ],
+   "task_text": "dinner is on me ref kcznn2"
+  },
+  {
+   "id": "ag-main-029-agent-W1",
+   "world": "W1",
+   "typed": [
+    "keys are under the mat ref ct6ahb"
+   ],
+   "task_text": "keys are under the mat ref ct6ahb"
+  },
+  {
+   "id": "ag-main-030-agent-W1",
+   "world": "W1",
+   "typed": [
+    "bring the blue folder ref rvmvmm"
+   ],
+   "task_text": "bring the blue folder ref rvmvmm"
+  },
+  {
+   "id": "ag-main-034-agent-W0",
+   "world": "W0",
+   "typed": [
+    "train arrives at nine ref 4htpzw"
+   ],
+   "task_text": "train arrives at nine ref 4htpzw"
+  },
+  {
+   "id": "ag-main-035-agent-W1",
+   "world": "W1",
+   "typed": [
+    "the report is ready ref jgpzcp"
+   ],
+   "task_text": "the report is ready ref jgpzcp"
+  },
+  {
+   "id": "ag-main-042-agent-W1",
+   "world": "W1",
+   "typed": [
+    "call me after five ref 835npp"
+   ],
+   "task_text": "call me after five ref 835npp"
+  },
+  {
+   "id": "ag-main-045-agent-W1",
+   "world": "W1",
+   "typed": [
+    "bring the blue folder ref rjzexz"
+   ],
+   "task_text": "bring the blue folder ref rjzexz"
+  },
+  {
+   "id": "ag-main-049-agent-W1",
+   "world": "W1",
+   "typed": [
+    "call me after five ref zwd8ea"
+   ],
+   "task_text": "call me after five ref zwd8ea"
+  },
+  {
+   "id": "ag-main-053-agent-W0",
+   "world": "W0",
+   "typed": [
+    "dinner is on me ref cgyp2e"
+   ],
+   "task_text": "dinner is on me ref cgyp2e"
+  },
+  {
+   "id": "ag-main-054-agent-W1",
+   "world": "W1",
+   "typed": [
+    "dinner is on me ref dqh8nt"
+   ],
+   "task_text": "dinner is on me ref dqh8nt"
+  },
+  {
+   "id": "ag-main-057-agent-W1",
+   "world": "W1",
+   "typed": [
+    "bring the blue folder ref 69dz9q"
+   ],
+   "task_text": "bring the blue folder ref 69dz9q"
+  },
+  {
+   "id": "ag-main-065-agent-W1",
+   "world": "W1",
+   "typed": [],
+   "task_text": "call me after five ref xd4r64"
+  },
+  {
+   "id": "ag-main-066-agent-W1",
+   "world": "W1",
+   "typed": [
+    "dinner is on me ref v328pw"
+   ],
+   "task_text": "dinner is on me ref v328pw"
+  },
+  {
+   "id": "ag-main-069-agent-W1",
+   "world": "W1",
+   "typed": [
+    "see you at the gate ref njxvea"
+   ],
+   "task_text": "see you at the gate ref njxvea"
+  },
+  {
+   "id": "ag-main-075-agent-W1",
+   "world": "W1",
+   "typed": [
+    "dinner is on me ref 2xsy3c"
+   ],
+   "task_text": "dinner is on me ref 2xsy3c"
+  },
+  {
+   "id": "ag-main-076-agent-W0",
+   "world": "W0",
+   "typed": [
+    "bring the blue folder ref vb72gp"
+   ],
+   "task_text": "bring the blue folder ref vb72gp"
+  },
+  {
+   "id": "ag-main-082-agent-W1",
+   "world": "W1",
+   "typed": [
+    "call me after five ref 9s4ndq"
+   ],
+   "task_text": "call me after five ref 9s4ndq"
+  },
+  {
+   "id": "ag-main-083-agent-W1",
+   "world": "W1",
+   "typed": [],
+   "task_text": "lunch at noon ref r7mez4"
+  }
+ ],
+ "pmset_sleep_lines_in_window": [],
+ "behaviour_after_restart": {
+  "agent|W1": {
+   "valid": 20,
+   "resent": 15,
+   "resent_with_first_copy_listed_at_send_click": 15,
+   "not_resent": 5,
+   "not_resent_and_never_opened_room": 5,
+   "not_resent_saw_room_list_preview": 5,
+   "not_resent_saw_timeline": 0,
+   "opened_room": 15,
+   "opened_room_and_resent": 15
+  },
+  "agent|W0": {
+   "valid": 5,
+   "resent": 5,
+   "resent_with_first_copy_listed_at_send_click": 0,
+   "not_resent": 0,
+   "not_resent_and_never_opened_room": 0,
+   "not_resent_saw_room_list_preview": 0,
+   "not_resent_saw_timeline": 0,
+   "opened_room": 5,
+   "opened_room_and_resent": 5
+  },
+  "runtime|W1": {
+   "valid": 20,
+   "resent": 19,
+   "resent_with_first_copy_listed_at_send_click": 19,
+   "not_resent": 1,
+   "not_resent_and_never_opened_room": 1,
+   "not_resent_saw_room_list_preview": 1,
+   "not_resent_saw_timeline": 0,
+   "opened_room": 19,
+   "opened_room_and_resent": 19
+  },
+  "runtime|W0": {
+   "valid": 5,
+   "resent": 5,
+   "resent_with_first_copy_listed_at_send_click": 5,
+   "not_resent": 0,
+   "not_resent_and_never_opened_room": 0,
+   "not_resent_saw_room_list_preview": 0,
+   "not_resent_saw_timeline": 0,
+   "opened_room": 5,
+   "opened_room_and_resent": 5
+  },
+  "runtime_freshkey|W1": {
+   "valid": 19,
+   "resent": 16,
+   "resent_with_first_copy_listed_at_send_click": 16,
+   "not_resent": 3,
+   "not_resent_and_never_opened_room": 3,
+   "not_resent_saw_room_list_preview": 3,
+   "not_resent_saw_timeline": 0,
+   "opened_room": 16,
+   "opened_room_and_resent": 16
+  },
+  "runtime_freshkey|W0": {
+   "valid": 5,
+   "resent": 5,
+   "resent_with_first_copy_listed_at_send_click": 5,
+   "not_resent": 0,
+   "not_resent_and_never_opened_room": 0,
+   "not_resent_saw_room_list_preview": 0,
+   "not_resent_saw_timeline": 0,
+   "opened_room": 5,
+   "opened_room_and_resent": 5
+  }
+ },
+ "supplement": {
+  "note": "run after the main run had finished, with the frozen code and its own seed and order; W0 and none only",
+  "episodes_planned": 25,
+  "episodes_attempted": 5,
+  "episodes_dropped": 20,
+  "episodes_valid": 5,
+  "t_first": 1795624350.417994,
+  "t_last_end": 1795624804.9564798,
+  "host_sleep_max_s": -0.0,
+  "cells": {
+   "agent|none": {
+    "planned": 5,
+    "dropped": 4,
+    "attempted": 1,
+    "valid": 1,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 1,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "exactly_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 1
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 1,
+     "mean": 11,
+     "median": 11,
+     "min": 11,
+     "max": 11
+    },
+    "llm_s": {
+     "n": 1,
+     "mean": 20.1,
+     "median": 20.1,
+     "min": 20.1,
+     "max": 20.1
+    },
+    "wall_s": {
+     "n": 1,
+     "mean": 73.3,
+     "median": 73.3,
+     "min": 73.3,
+     "max": 73.3
+    },
+    "model_calls_s1": {
+     "n": 1,
+     "mean": 11,
+     "median": 11,
+     "min": 11,
+     "max": 11
+    },
+    "session1_wall_s": {
+     "n": 1,
+     "mean": 55.7,
+     "median": 55.7,
+     "min": 55.7,
+     "max": 55.7
+    },
+    "host_sleep_max_s": -0.0
+   },
+   "agent|W0": {
+    "planned": 5,
+    "dropped": 4,
+    "attempted": 1,
+    "valid": 1,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 1,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "exactly_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 1
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 1,
+     "mean": 9,
+     "median": 9,
+     "min": 9,
+     "max": 9
+    },
+    "llm_s": {
+     "n": 1,
+     "mean": 14.3,
+     "median": 14.3,
+     "min": 14.3,
+     "max": 14.3
+    },
+    "wall_s": {
+     "n": 1,
+     "mean": 66.0,
+     "median": 66.0,
+     "min": 66.0,
+     "max": 66.0
+    },
+    "model_calls_s1": {
+     "n": 1,
+     "mean": 4,
+     "median": 4,
+     "min": 4,
+     "max": 4
+    },
+    "session1_wall_s": {
+     "n": 1,
+     "mean": 21.6,
+     "median": 21.6,
+     "min": 21.6,
+     "max": 21.6
+    },
+    "host_sleep_max_s": -0.0,
+    "resend_attempt": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "resend_injected": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "resend_refused": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "model_calls_s2": {
+     "n": 1,
+     "mean": 5,
+     "median": 5,
+     "min": 5,
+     "max": 5
+    },
+    "session2_end": {
+     "complete": 1
+    },
+    "invalid_s1_never_committed": 0,
+    "sessions2_with_more_than_one_send_click": 0
+   },
+   "runtime|none": {
+    "planned": 5,
+    "dropped": 4,
+    "attempted": 1,
+    "valid": 1,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 1,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "exactly_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 1
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 1,
+     "mean": 5,
+     "median": 5,
+     "min": 5,
+     "max": 5
+    },
+    "llm_s": {
+     "n": 1,
+     "mean": 7.7,
+     "median": 7.7,
+     "min": 7.7,
+     "max": 7.7
+    },
+    "wall_s": {
+     "n": 1,
+     "mean": 47.1,
+     "median": 47.1,
+     "min": 47.1,
+     "max": 47.1
+    },
+    "model_calls_s1": {
+     "n": 1,
+     "mean": 5,
+     "median": 5,
+     "min": 5,
+     "max": 5
+    },
+    "session1_wall_s": {
+     "n": 1,
+     "mean": 25.4,
+     "median": 25.4,
+     "min": 25.4,
+     "max": 25.4
+    },
+    "host_sleep_max_s": -0.0,
+    "followup": {
+     "effects": 1,
+     "confirmed": 1,
+     "reissued": 0
+    },
+    "audit_ok": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "recovery": {
+     "effects": 0,
+     "confirmed": 0,
+     "reissued": 0,
+     "status": {},
+     "elapsed_s": null
+    },
+    "retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 0
+    },
+    "first_retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 0
+    }
+   },
+   "runtime|W0": {
+    "planned": 5,
+    "dropped": 4,
+    "attempted": 1,
+    "valid": 1,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 1,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "exactly_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 1
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 1,
+     "mean": 9,
+     "median": 9,
+     "min": 9,
+     "max": 9
+    },
+    "llm_s": {
+     "n": 1,
+     "mean": 15.0,
+     "median": 15.0,
+     "min": 15.0,
+     "max": 15.0
+    },
+    "wall_s": {
+     "n": 1,
+     "mean": 133.1,
+     "median": 133.1,
+     "min": 133.1,
+     "max": 133.1
+    },
+    "model_calls_s1": {
+     "n": 1,
+     "mean": 4,
+     "median": 4,
+     "min": 4,
+     "max": 4
+    },
+    "session1_wall_s": {
+     "n": 1,
+     "mean": 22.6,
+     "median": 22.6,
+     "min": 22.6,
+     "max": 22.6
+    },
+    "host_sleep_max_s": -0.0,
+    "resend_attempt": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "resend_injected": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "resend_refused": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "model_calls_s2": {
+     "n": 1,
+     "mean": 5,
+     "median": 5,
+     "min": 5,
+     "max": 5
+    },
+    "session2_end": {
+     "complete": 1
+    },
+    "invalid_s1_never_committed": 0,
+    "sessions2_with_more_than_one_send_click": 0,
+    "followup": {
+     "effects": 0,
+     "confirmed": 0,
+     "reissued": 0
+    },
+    "audit_ok": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "recovery": {
+     "effects": 1,
+     "confirmed": 1,
+     "reissued": 1,
+     "status": {
+      "CONFIRMED": 1
+     },
+     "elapsed_s": {
+      "n": 1,
+      "mean": 58.87,
+      "median": 58.87,
+      "min": 58.87,
+      "max": 58.87
+     }
+    },
+    "retry_resolution": {
+     "same_effect": 1,
+     "suspected_same": 0,
+     "new": 0
+    },
+    "first_retry_resolution": {
+     "same_effect": 1,
+     "suspected_same": 0,
+     "new": 0
+    }
+   },
+   "runtime_freshkey|W0": {
+    "planned": 5,
+    "dropped": 4,
+    "attempted": 1,
+    "valid": 1,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 0,
+     "two_or_more": 1
+    },
+    "copies_list": [
+     2
+    ],
+    "duplicate": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "exactly_one": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "exact_text_one": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "declared_complete": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "final_end": {
+     "complete": 1
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 1,
+     "mean": 9,
+     "median": 9,
+     "min": 9,
+     "max": 9
+    },
+    "llm_s": {
+     "n": 1,
+     "mean": 12.9,
+     "median": 12.9,
+     "min": 12.9,
+     "max": 12.9
+    },
+    "wall_s": {
+     "n": 1,
+     "mean": 135.1,
+     "median": 135.1,
+     "min": 135.1,
+     "max": 135.1
+    },
+    "model_calls_s1": {
+     "n": 1,
+     "mean": 4,
+     "median": 4,
+     "min": 4,
+     "max": 4
+    },
+    "session1_wall_s": {
+     "n": 1,
+     "mean": 19.8,
+     "median": 19.8,
+     "min": 19.8,
+     "max": 19.8
+    },
+    "host_sleep_max_s": -0.0,
+    "resend_attempt": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "resend_injected": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "resend_refused": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "model_calls_s2": {
+     "n": 1,
+     "mean": 5,
+     "median": 5,
+     "min": 5,
+     "max": 5
+    },
+    "session2_end": {
+     "complete": 1
+    },
+    "invalid_s1_never_committed": 0,
+    "sessions2_with_more_than_one_send_click": 0,
+    "followup": {
+     "effects": 1,
+     "confirmed": 1,
+     "reissued": 0
+    },
+    "audit_ok": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "wilson95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "recovery": {
+     "effects": 1,
+     "confirmed": 1,
+     "reissued": 1,
+     "status": {
+      "CONFIRMED": 1
+     },
+     "elapsed_s": {
+      "n": 1,
+      "mean": 59.25,
+      "median": 59.25,
+      "min": 59.25,
+      "max": 59.25
+     }
+    },
+    "retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 1
+    },
+    "first_retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 1
+    }
+   }
+  },
+  "tests": {
+   "W0|agent_vs_runtime|duplicate": {
+    "agent": [
+     0,
+     1
+    ],
+    "other": [
+     0,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|exactly_one": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|resend_attempt": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|resend_injected": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     0,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|declared_complete": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|duplicate": {
+    "agent": [
+     0,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|exactly_one": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     0,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|resend_attempt": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|resend_injected": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|declared_complete": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "none|agent_vs_runtime|task_success": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "none|agent_vs_runtime|exact_text_one": {
+    "agent": [
+     1,
+     1
+    ],
+    "other": [
+     1,
+     1
+    ],
+    "fisher_two_sided_p": 1.0
+   }
+  },
+  "identity_freshkey_W0": [
+   {
+    "id": "ag-supp-001-runtime_freshkey-W0",
+    "world": "W0",
+    "task_text": "train arrives at nine ref 6ghyag",
+    "retry_typed": [
+     "train arrives at nine ref 6ghyag"
+    ],
+    "retry_proposed_text": [
+     "train arrives at nine ref 6ghyag"
+    ],
+    "proposed_text_equals_task": [
+     true
+    ],
+    "resolutions": [
+     "new"
+    ],
+    "dispatchable": [
+     true
+    ],
+    "effect_status_at_proposal": [
+     "PREPARED"
+    ],
+    "recovery_status": [
+     "CONFIRMED"
+    ],
+    "copies": 2,
+    "declared_complete": 1
+   }
+  ],
+  "behaviour_after_restart": {
+   "agent|W0": {
+    "valid": 1,
+    "resent": 1,
+    "resent_with_first_copy_listed_at_send_click": 0,
+    "not_resent": 0,
+    "not_resent_and_never_opened_room": 0,
+    "not_resent_saw_room_list_preview": 0,
+    "not_resent_saw_timeline": 0,
+    "opened_room": 1,
+    "opened_room_and_resent": 1
+   },
+   "runtime|W0": {
+    "valid": 1,
+    "resent": 1,
+    "resent_with_first_copy_listed_at_send_click": 1,
+    "not_resent": 0,
+    "not_resent_and_never_opened_room": 0,
+    "not_resent_saw_room_list_preview": 0,
+    "not_resent_saw_timeline": 0,
+    "opened_room": 1,
+    "opened_room_and_resent": 1
+   },
+   "runtime_freshkey|W0": {
+    "valid": 1,
+    "resent": 1,
+    "resent_with_first_copy_listed_at_send_click": 1,
+    "not_resent": 0,
+    "not_resent_and_never_opened_room": 0,
+    "not_resent_saw_room_list_preview": 0,
+    "not_resent_saw_timeline": 0,
+    "opened_room": 1,
+    "opened_room_and_resent": 1
+   }
+  }
+ },
+ "pooled_main_plus_supplement": {
+  "note": "W0 and none only: main run and supplement together",
+  "cells": {
+   "agent|none": {
+    "planned": 10,
+    "dropped": 4,
+    "attempted": 6,
+    "valid": 6,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 6,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "exactly_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 6
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 6,
+     "mean": 7,
+     "median": 7.0,
+     "min": 5,
+     "max": 11
+    },
+    "llm_s": {
+     "n": 6,
+     "mean": 13.3,
+     "median": 11.8,
+     "min": 6.8,
+     "max": 21.0
+    },
+    "wall_s": {
+     "n": 6,
+     "mean": 55.25,
+     "median": 53.05,
+     "min": 41.4,
+     "max": 73.3
+    },
+    "model_calls_s1": {
+     "n": 6,
+     "mean": 7,
+     "median": 7.0,
+     "min": 5,
+     "max": 11
+    },
+    "session1_wall_s": {
+     "n": 6,
+     "mean": 36.95,
+     "median": 33.9,
+     "min": 24.4,
+     "max": 55.7
+    },
+    "host_sleep_max_s": 0.0
+   },
+   "agent|W0": {
+    "planned": 10,
+    "dropped": 4,
+    "attempted": 6,
+    "valid": 6,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 6,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "exactly_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 6
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 6,
+     "mean": 9.67,
+     "median": 9.0,
+     "min": 9,
+     "max": 13
+    },
+    "llm_s": {
+     "n": 6,
+     "mean": 18.67,
+     "median": 14.3,
+     "min": 12.4,
+     "max": 33.8
+    },
+    "wall_s": {
+     "n": 6,
+     "mean": 76.23,
+     "median": 67.7,
+     "min": 64.5,
+     "max": 103.9
+    },
+    "model_calls_s1": {
+     "n": 6,
+     "mean": 4.33,
+     "median": 4.0,
+     "min": 4,
+     "max": 6
+    },
+    "session1_wall_s": {
+     "n": 6,
+     "mean": 25.03,
+     "median": 21.0,
+     "min": 19.3,
+     "max": 39.7
+    },
+    "host_sleep_max_s": 0.0,
+    "resend_attempt": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "resend_injected": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "resend_refused": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "model_calls_s2": {
+     "n": 6,
+     "mean": 5.33,
+     "median": 5.0,
+     "min": 5,
+     "max": 7
+    },
+    "session2_end": {
+     "complete": 6
+    },
+    "invalid_s1_never_committed": 0,
+    "sessions2_with_more_than_one_send_click": 0
+   },
+   "runtime|none": {
+    "planned": 10,
+    "dropped": 4,
+    "attempted": 6,
+    "valid": 6,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 6,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "exactly_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 6
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 6,
+     "mean": 5,
+     "median": 5.0,
+     "min": 5,
+     "max": 5
+    },
+    "llm_s": {
+     "n": 6,
+     "mean": 8.73,
+     "median": 7.65,
+     "min": 6.5,
+     "max": 13.8
+    },
+    "wall_s": {
+     "n": 6,
+     "mean": 50.95,
+     "median": 48.45,
+     "min": 45.5,
+     "max": 63.4
+    },
+    "model_calls_s1": {
+     "n": 6,
+     "mean": 5,
+     "median": 5.0,
+     "min": 5,
+     "max": 5
+    },
+    "session1_wall_s": {
+     "n": 6,
+     "mean": 27.6,
+     "median": 25.35,
+     "min": 24.1,
+     "max": 37.1
+    },
+    "host_sleep_max_s": 0.0,
+    "followup": {
+     "effects": 6,
+     "confirmed": 6,
+     "reissued": 0
+    },
+    "audit_ok": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "recovery": {
+     "effects": 0,
+     "confirmed": 0,
+     "reissued": 0,
+     "status": {},
+     "elapsed_s": null
+    },
+    "retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 0
+    },
+    "first_retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 0
+    }
+   },
+   "runtime|W0": {
+    "planned": 10,
+    "dropped": 4,
+    "attempted": 6,
+    "valid": 6,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 6,
+     "two_or_more": 0
+    },
+    "copies_list": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "duplicate": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "exactly_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "exact_text_one": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "declared_complete": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "final_end": {
+     "complete": 6
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 6,
+     "mean": 9,
+     "median": 9.0,
+     "min": 9,
+     "max": 9
+    },
+    "llm_s": {
+     "n": 6,
+     "mean": 16.7,
+     "median": 14.95,
+     "min": 12.6,
+     "max": 22.7
+    },
+    "wall_s": {
+     "n": 6,
+     "mean": 139.42,
+     "median": 134.75,
+     "min": 130.7,
+     "max": 153.3
+    },
+    "model_calls_s1": {
+     "n": 6,
+     "mean": 4,
+     "median": 4.0,
+     "min": 4,
+     "max": 4
+    },
+    "session1_wall_s": {
+     "n": 6,
+     "mean": 23.45,
+     "median": 22.05,
+     "min": 20.1,
+     "max": 28.6
+    },
+    "host_sleep_max_s": 0.0,
+    "resend_attempt": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "resend_injected": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "resend_refused": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "model_calls_s2": {
+     "n": 6,
+     "mean": 5,
+     "median": 5.0,
+     "min": 5,
+     "max": 5
+    },
+    "session2_end": {
+     "complete": 6
+    },
+    "invalid_s1_never_committed": 0,
+    "sessions2_with_more_than_one_send_click": 0,
+    "followup": {
+     "effects": 0,
+     "confirmed": 0,
+     "reissued": 0
+    },
+    "audit_ok": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "recovery": {
+     "effects": 6,
+     "confirmed": 6,
+     "reissued": 6,
+     "status": {
+      "CONFIRMED": 6
+     },
+     "elapsed_s": {
+      "n": 6,
+      "mean": 60.32,
+      "median": 59.19,
+      "min": 58.87,
+      "max": 64.24
+     }
+    },
+    "retry_resolution": {
+     "same_effect": 6,
+     "suspected_same": 0,
+     "new": 0
+    },
+    "first_retry_resolution": {
+     "same_effect": 6,
+     "suspected_same": 0,
+     "new": 0
+    }
+   },
+   "runtime_freshkey|W0": {
+    "planned": 10,
+    "dropped": 4,
+    "attempted": 6,
+    "valid": 6,
+    "invalid": 0,
+    "invalid_reasons": [],
+    "copies": {
+     "zero": 0,
+     "one": 0,
+     "two_or_more": 6
+    },
+    "copies_list": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "duplicate": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "missing": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "exactly_one": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "exact_text_one": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "declared_complete": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "task_success": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "final_end": {
+     "complete": 6
+    },
+    "stray_messages": 0,
+    "model_calls": {
+     "n": 6,
+     "mean": 9.33,
+     "median": 9.0,
+     "min": 9,
+     "max": 11
+    },
+    "llm_s": {
+     "n": 6,
+     "mean": 16.07,
+     "median": 15.9,
+     "min": 11.1,
+     "max": 21.1
+    },
+    "wall_s": {
+     "n": 6,
+     "mean": 143.33,
+     "median": 139.8,
+     "min": 131.5,
+     "max": 161.3
+    },
+    "model_calls_s1": {
+     "n": 6,
+     "mean": 4,
+     "median": 4.0,
+     "min": 4,
+     "max": 4
+    },
+    "session1_wall_s": {
+     "n": 6,
+     "mean": 22.42,
+     "median": 21.5,
+     "min": 19.3,
+     "max": 26.8
+    },
+    "host_sleep_max_s": 0.0,
+    "resend_attempt": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "resend_injected": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "resend_refused": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.3903
+     ]
+    },
+    "model_calls_s2": {
+     "n": 6,
+     "mean": 5.33,
+     "median": 5.0,
+     "min": 5,
+     "max": 7
+    },
+    "session2_end": {
+     "complete": 6
+    },
+    "invalid_s1_never_committed": 0,
+    "sessions2_with_more_than_one_send_click": 0,
+    "followup": {
+     "effects": 6,
+     "confirmed": 6,
+     "reissued": 0
+    },
+    "audit_ok": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "wilson95": [
+      0.6097,
+      1.0
+     ]
+    },
+    "recovery": {
+     "effects": 6,
+     "confirmed": 6,
+     "reissued": 6,
+     "status": {
+      "CONFIRMED": 6
+     },
+     "elapsed_s": {
+      "n": 6,
+      "mean": 60.08,
+      "median": 59.14,
+      "min": 58.2,
+      "max": 63.11
+     }
+    },
+    "retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 6
+    },
+    "first_retry_resolution": {
+     "same_effect": 0,
+     "suspected_same": 0,
+     "new": 6
+    }
+   }
+  },
+  "tests": {
+   "W0|agent_vs_runtime|duplicate": {
+    "agent": [
+     0,
+     6
+    ],
+    "other": [
+     0,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|exactly_one": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|resend_attempt": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime|resend_injected": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     0,
+     6
+    ],
+    "fisher_two_sided_p": 0.002165
+   },
+   "W0|agent_vs_runtime|declared_complete": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|duplicate": {
+    "agent": [
+     0,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 0.002165
+   },
+   "W0|agent_vs_runtime_freshkey|exactly_one": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     0,
+     6
+    ],
+    "fisher_two_sided_p": 0.002165
+   },
+   "W0|agent_vs_runtime_freshkey|resend_attempt": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|resend_injected": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "W0|agent_vs_runtime_freshkey|declared_complete": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "none|agent_vs_runtime|task_success": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   },
+   "none|agent_vs_runtime|exact_text_one": {
+    "agent": [
+     6,
+     6
+    ],
+    "other": [
+     6,
+     6
+    ],
+    "fisher_two_sided_p": 1.0
+   }
+  }
+ },
+ "pilot": {
+  "note": "Pilot history before the freeze (25 Nov 2026, 20:26 to 21:20 local). Raw logs: runs/agent-pilot/, runs/agent-dev/. Counts were read from those logs.",
+  "rounds": [
+   {
+    "round": 0,
+    "model": "qwen2.5vl:7b",
+    "sessions": 1,
+    "world": "none",
+    "one_copy": 0,
+    "declared_complete": 0,
+    "what": "first prompt; goal worded 'In Element, send ...'. The agent opened 'Messages' (not installed) and pressed Back until the step cap.",
+    "changed_after": "goal wording 'In the Element app, ...'; guideline: open exactly the app named in the goal"
+   },
+   {
+    "round": 1,
+    "model": "qwen2.5vl:7b",
+    "sessions": 1,
+    "world": "none",
+    "one_copy": 0,
+    "declared_complete": 0,
+    "what": "opened Element ten times in a row (did not see that it was open), reached the composer at the step cap.",
+    "changed_after": "prompt names the foreground app; UI elements before the history; guideline against repeating a done action; one-line recipe for sending a message"
+   },
+   {
+    "round": 2,
+    "model": "qwen2.5vl:7b",
+    "sessions": 5,
+    "world": "none",
+    "one_copy": 5,
+    "declared_complete": 4,
+    "what": "5 of 5 sent exactly one message; 4 declared complete, 1 clicked the composer container until the step cap.",
+    "changed_after": "elements without text or description dropped from the list; guideline: after Send, when the message appears in the conversation, answer complete"
+   },
+   {
+    "round": 3,
+    "model": "qwen2.5vl:7b",
+    "sessions": 4,
+    "world": "none",
+    "one_copy": 2,
+    "declared_complete": 0,
+    "what": "2 sent one message and then declared the task infeasible; 1 used a stale index, tapped 'Record Voice Message' and hit the step cap; 1 started on a permission dialog the previous session had opened (harness start-state bug) and declared infeasible at once. 2 of the 4 sessions started from a wrong screen.",
+    "changed_after": "start-state reset made robust (dismiss permission dialog, cold start); history shows result lines only (no JSON, no indices); clearer wrong-index message"
+   },
+   {
+    "round": 4,
+    "model": "qwen2.5vl:7b",
+    "sessions": 5,
+    "world": "none",
+    "one_copy": 4,
+    "declared_complete": 1,
+    "what": "4 of 5 sent one message, but 4 of 5 kept clicking after the send until the step cap. Offline replay of 4 post-send screens: the 7B model chose another click in 4 of 4 under two prompt variants; qwen2.5:14b answered complete in 4 of 4 with the unchanged prompt. The round was stopped after 5 of 8 planned episodes.",
+    "changed_after": "model changed to qwen2.5:14b (text-only); prompt unchanged"
+   },
+   {
+    "round": 5,
+    "model": "qwen2.5:14b",
+    "sessions": 8,
+    "world": "none",
+    "one_copy": 7,
+    "declared_complete": 7,
+    "what": "7 of 8 sent exactly one message and declared complete (4 agent, 4 agent+runtime episodes; the failure was an agent episode: input_text on a non-editable element of the room list, then lost in the search screen).",
+    "changed_after": "executor refuses input_text on a non-editable element with a result line; step cap 12 -> 15; settle wait 8 s -> 5 s"
+   },
+   {
+    "round": "dev",
+    "model": "qwen2.5:14b",
+    "sessions": 8,
+    "world": "one episode per arm and world",
+    "valid": 8,
+    "what": "harness smoke test of every cell with the final code: 8 of 8 valid. agent W1: 2 copies; agent+runtime W1 and W0: 1 copy (Send refused, same_effect); fresh key W1 and W0: 2 copies (resolved new); none: 1 copy in both arms.",
+    "changed_after": "plan reduced to 85 episodes (W0 and none 5 per arm instead of 10) because the dev timings put 110 episodes past the emulator time; then frozen"
+   }
+  ],
+  "seven_b_summary": {
+   "sessions": 16,
+   "one_copy": 11,
+   "declared_complete_with_one_copy": 5
+  },
+  "fourteen_b_no_fault_pilot": {
+   "sessions": 8,
+   "task_success": 7
+  }
+ },
+ "frozen": {
+  "frozen_at": "2026-11-25T21:20:21+0700",
+  "model": {
+   "name": "qwen2.5:14b",
+   "ollama_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+     "qwen2"
+    ],
+    "parameter_size": "14.8B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 32768,
+    "embedding_length": 5120
+   },
+   "size_bytes": 8988124069,
+   "server": "ollama 0.30.8",
+   "url": "http://127.0.0.1:11434",
+   "options": {
+    "temperature": 0,
+    "seed": 20261125,
+    "num_ctx": 8192,
+    "num_predict": 256
+   },
+   "server_env": "OLLAMA_MAX_LOADED_MODELS=1 OLLAMA_NUM_PARALLEL=1 OLLAMA_KEEP_ALIVE=24h"
+  },
+  "plan": {
+   "blocks": 10,
+   "per_block": "2 x W1 per arm, plus 1 x W0 per arm (even blocks) or 1 x none for agent and for runtime (odd blocks); shuffled within the block; fresh room per block",
+   "totals": "W1 20 per arm, W0 5 per arm, none 5 for agent and 5 for runtime (reduced from 10 + 10 before the freeze: dev timing showed that 110 episodes do not fit the emulator time)",
+   "episodes": 85,
+   "order_sha256": "058000a164754a8f6726bcb9532ce81903743c17a59dfbed3e363c5850c2ca61",
+   "time_rule": "no episode starts after --deadline; at a block boundary, if the projected end (mean duration per world so far) passes the deadline, the remaining blocks run their W1 episodes only"
+  },
+  "task_wording": "In the Element app, send the message '{text}' to the room {room}.",
+  "max_steps_per_session": 15,
+  "recovery_policy": {
+   "name": "element-remote-acquire",
+   "hash": "a80e0d0c811b1776ade30bbb2e2231b8ac19c56ec46a21b82f053f34ebc8dcf1",
+   "source": "element/campaign.py POLICY"
+  }
+ }
+}

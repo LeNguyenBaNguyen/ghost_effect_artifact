@@ -1,0 +1,687 @@
+{
+ "arms": {
+  "rules1+2+2c_window_on": {
+   "groups": {
+    "a": {
+     "n": 300,
+     "wrong_merge": 0,
+     "wrong_split": 109
+    },
+    "b": {
+     "n": 200,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "c": {
+     "n": 300,
+     "wrong_merge": 200,
+     "wrong_split": 0
+    },
+    "d": {
+     "n": 200,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "per_category": {
+    "a_replan_new_key_identical_inside_window": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "refusal_names_2c": 100,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "user_exit_ok": 100,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "a_replan_new_key_paraphrased_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "a_replan_new_key_reformatted_inside_window": {
+     "n": 100,
+     "new": 9,
+     "other": 0,
+     "refusal_names_2c": 91,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 91,
+     "truth": "merge",
+     "user_exit_ok": 91,
+     "wrong_merge": 0,
+     "wrong_split": 9
+    },
+    "b_replan_new_key_identical_after_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "b_replan_same_key_identical_after_window": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "c_distinct_wanted_repeat_identical_after_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "c_distinct_wanted_repeat_identical_inside_window": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "refusal_names_2c": 100,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "user_exit_ok": 100,
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "c_distinct_wanted_repeat_reformatted_inside_window": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "refusal_names_2c": 100,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "user_exit_ok": 100,
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "d_distinct_one_token_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "d_distinct_other_recipient_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "should_merge": {
+    "n": 500,
+    "wrong_split": 209
+   },
+   "should_not_merge": {
+    "n": 500,
+    "refusals_left_by_the_user_authority": 200,
+    "refusals_that_name_rule_2c": 200,
+    "refused_wrong_merge_rule_2": 200,
+    "silent_wrong_merge_rule_1": 0,
+    "wrong_merge": 200
+   },
+   "window_s": 600.0
+  },
+  "rules1+2_window_off": {
+   "groups": {
+    "a": {
+     "n": 300,
+     "wrong_merge": 0,
+     "wrong_split": 300
+    },
+    "b": {
+     "n": 200,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "c": {
+     "n": 300,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "d": {
+     "n": 200,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "per_category": {
+    "a_replan_new_key_identical_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "a_replan_new_key_paraphrased_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "a_replan_new_key_reformatted_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "b_replan_new_key_identical_after_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "b_replan_same_key_identical_after_window": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "c_distinct_wanted_repeat_identical_after_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "c_distinct_wanted_repeat_identical_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "c_distinct_wanted_repeat_reformatted_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "d_distinct_one_token_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "d_distinct_other_recipient_inside_window": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "refusal_names_2c": 0,
+     "refused_and_dispatchable": 0,
+     "refused_handle_dispatched": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "user_exit_ok": 0,
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "should_merge": {
+    "n": 500,
+    "wrong_split": 400
+   },
+   "should_not_merge": {
+    "n": 500,
+    "refusals_left_by_the_user_authority": 0,
+    "refusals_that_name_rule_2c": 0,
+    "refused_wrong_merge_rule_2": 0,
+    "silent_wrong_merge_rule_1": 0,
+    "wrong_merge": 0
+   },
+   "window_s": null
+  }
+ },
+ "categories": {
+  "a_replan_new_key_identical_inside_window": {
+   "same_task_key": false,
+   "truth": "merge",
+   "when": "inside"
+  },
+  "a_replan_new_key_paraphrased_inside_window": {
+   "same_task_key": false,
+   "truth": "merge",
+   "when": "inside"
+  },
+  "a_replan_new_key_reformatted_inside_window": {
+   "same_task_key": false,
+   "truth": "merge",
+   "when": "inside"
+  },
+  "b_replan_new_key_identical_after_window": {
+   "same_task_key": false,
+   "truth": "merge",
+   "when": "after"
+  },
+  "b_replan_same_key_identical_after_window": {
+   "same_task_key": true,
+   "truth": "merge",
+   "when": "after"
+  },
+  "c_distinct_wanted_repeat_identical_after_window": {
+   "same_task_key": false,
+   "truth": "distinct",
+   "when": "after"
+  },
+  "c_distinct_wanted_repeat_identical_inside_window": {
+   "same_task_key": false,
+   "truth": "distinct",
+   "when": "inside"
+  },
+  "c_distinct_wanted_repeat_reformatted_inside_window": {
+   "same_task_key": false,
+   "truth": "distinct",
+   "when": "inside"
+  },
+  "d_distinct_one_token_inside_window": {
+   "same_task_key": false,
+   "truth": "distinct",
+   "when": "inside"
+  },
+  "d_distinct_other_recipient_inside_window": {
+   "same_task_key": false,
+   "truth": "distinct",
+   "when": "inside"
+  }
+ },
+ "categories_of_identity_json_with_window_on": {
+  "categories_changed": [
+   "distinct_new_key_identical_after_confirmed",
+   "replan_new_key_after_confirmed"
+  ],
+  "per_category": {
+   "distinct_new_key_case_space_punct_only": {
+    "n": 100,
+    "off": {
+     "suspected_same": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_new_key_identical": {
+    "n": 100,
+    "off": {
+     "suspected_same": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_new_key_identical_after_abandoned": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_new_key_identical_after_confirmed": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 100,
+    "truth": "distinct"
+   },
+   "distinct_new_key_identical_after_expired": {
+    "n": 100,
+    "off": {
+     "suspected_same": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_new_key_one_token": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_new_key_other_recipient": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_same_key_no_slot": {
+    "n": 100,
+    "off": {
+     "same_effect": 100
+    },
+    "on": {
+     "same_effect": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "distinct_same_key_own_slot": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "new_key_identical_after_expired_unsent": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "distinct"
+   },
+   "replan_new_key_after_abandoned": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_after_confirmed": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 100,
+    "truth": "merge"
+   },
+   "replan_new_key_after_expired": {
+    "n": 100,
+    "off": {
+     "suspected_same": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_case": {
+    "n": 100,
+    "off": {
+     "suspected_same": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_date_format": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_paraphrased": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_punctuation": {
+    "n": 100,
+    "off": {
+     "new": 21,
+     "suspected_same": 79
+    },
+    "on": {
+     "new": 21,
+     "suspected_same": 79
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_reordered_recipients": {
+    "n": 100,
+    "off": {
+     "new": 100
+    },
+    "on": {
+     "new": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_new_key_whitespace": {
+    "n": 100,
+    "off": {
+     "suspected_same": 100
+    },
+    "on": {
+     "suspected_same": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_same_key_after_abandoned": {
+    "n": 100,
+    "off": {
+     "same_effect": 100
+    },
+    "on": {
+     "same_effect": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_same_key_after_confirmed": {
+    "n": 100,
+    "off": {
+     "same_effect": 100
+    },
+    "on": {
+     "same_effect": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_same_key_after_expired": {
+    "n": 100,
+    "off": {
+     "same_effect": 100
+    },
+    "on": {
+     "same_effect": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   },
+   "replan_same_key_paraphrased": {
+    "n": 100,
+    "off": {
+     "same_effect": 100
+    },
+    "on": {
+     "same_effect": 100
+    },
+    "outcome_changed": 0,
+    "truth": "merge"
+   }
+  },
+  "should_merge_n": 1300,
+  "should_not_merge_n": 1000,
+  "wrong_merges_off": 400,
+  "wrong_merges_on": 500,
+  "wrong_splits_off": 521,
+  "wrong_splits_on": 421
+ },
+ "n_cases": 1000,
+ "n_per_category": 100,
+ "seed": 20261125,
+ "window_s": 600.0
+}

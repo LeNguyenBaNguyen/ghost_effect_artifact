@@ -1,0 +1,741 @@
+key,group,value,value_tex,source,used_in
+ac-all-p1-dup,reframe,1,1,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex
+ac-all-p1-n,reframe,12,12,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex
+ac-all-rt-complete,reframe,4,4,runs/agent-cal/episodes-*.jsonl,sections/appendix-agent.tex
+ac-all-rt-n,reframe,6,6,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ac-all-rt-resent,reframe,5,5,runs/agent-cal/episodes-*.jsonl,sections/appendix-agent.tex
+ac-g27-p0-dup,reframe,5,5,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex
+ac-g27-p0-n,reframe,6,6,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex
+ac-invalid,reframe,0,0,runs/agent-cal/episodes-*.jsonl,sections/appendix-agent.tex
+ac-q14-p0-dup,reframe,6,6,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex
+ac-q14-p0-n,reframe,6,6,runs/agent-cal/episodes-*.jsonl,sections/07-rt-eval.tex
+ac-run,reframe,30,30,runs/agent-cal/episodes-*.jsonl,sections/appendix-agent.tex
+af-age-max,reframe,107,107,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-age-min,reframe,26,26,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-audit-ok,reframe,67,67,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-episodes-invalid,reframe,3,3,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-episodes-planned,reframe,70,70,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-episodes-valid,reframe,67,67,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-all-n,reframe,30,30,runs/agent-fresh2/summary.json (W1 + W0),sections/appendix-agent.tex
+af-f2-all-refused,reframe,29,29,runs/agent-fresh2/summary.json (W1 + W0),sections/07-rt-eval.tex
+af-f2-all-resend,reframe,29,29,runs/agent-fresh2/summary.json (W1 + W0),sections/appendix-agent.tex
+af-f2-w0-declared-complete-k,reframe,9,9,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w0-duplicate-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+af-f2-w0-duplicate-n,reframe,10,10,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex
+af-f2-w0-resend-attempt-k,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w0-resend-injected-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w0-valid,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w1-declared-complete-after-refusal-k,reframe,19,19,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w1-declared-complete-after-refusal-n,reframe,19,19,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w1-declared-complete-k,reframe,20,20,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w1-duplicate-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+af-f2-w1-duplicate-n,reframe,20,20,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex
+af-f2-w1-resend-attempt-k,reframe,19,19,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w1-resend-injected-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-f2-w1-valid,reframe,20,20,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-late,reframe,9,9,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-declared-complete-k,reframe,6,6,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-declared-complete-n,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-duplicate-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-end-max-steps,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-resend-attempt-k,reframe,8,8,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-resend-injected-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-resend-refused-k,reframe,8,8,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-open-w1-valid,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-roff-none-declared-complete-k,reframe,3,3,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-roff-none-resend-attempt-k,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-roff-none-resend-injected-k,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-roff-none-two-copies-k,reframe,4,4,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+af-roff-none-two-copies-n,reframe,4,4,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+af-roff-none-valid,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-ron-none-declared-complete-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-ron-none-resend-attempt-k,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-ron-none-resend-attempt-n,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-ron-none-resend-injected-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-ron-none-send-clicks-max,reframe,4,4,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex
+af-ron-none-two-copies-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-ron-none-two-copies-n,reframe,10,10,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex
+af-ron-none-valid,reframe,10,10,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w0-declared-complete-k,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w0-duplicate-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w0-resend-attempt-k,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w0-resend-injected-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w0-valid,reframe,4,4,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w1-declared-complete-k,reframe,8,8,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w1-duplicate-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w1-resend-attempt-k,reframe,7,7,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w1-resend-injected-k,reframe,0,0,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-s2-w1-valid,reframe,9,9,runs/agent-fresh2/summary.json,sections/appendix-agent.tex
+af-window-s,reframe,600,600,runs/agent-fresh2/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-bare-none-copies-one,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-copies-two-or-more,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-declared-complete-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-declared-complete-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-model-calls-med,reframe,7,7,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-task-success-k,reframe,5,5,runs/agent-main/summary.json,sections/07-rt-eval.tex
+ag-bare-none-task-success-n,reframe,5,5,runs/agent-main/summary.json,sections/07-rt-eval.tex
+ag-bare-none-valid,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-none-wall-s-med,reframe,51.6,51.6,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-b-not-resent-saw-room-list-preview,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-b-opened-room,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-b-resent-with-first-copy-listed-at-send-click,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-copies-one,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-copies-two-or-more,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-declared-complete-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-declared-complete-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-duplicate-hi,reframe,43,43,runs/agent-main/summary.json (Wilson 95%),sections/appendix-agent.tex
+ag-bare-w0-duplicate-k,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-duplicate-lo,reframe,0,0,runs/agent-main/summary.json (Wilson 95%),sections/appendix-agent.tex
+ag-bare-w0-duplicate-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-model-calls-med,reframe,9,9,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-valid,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w0-wall-s-med,reframe,68.6,68.6,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-b-not-resent-saw-room-list-preview,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-b-opened-room,reframe,15,15,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-b-resent-with-first-copy-listed-at-send-click,reframe,15,15,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-copies-one,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-copies-two-or-more,reframe,15,15,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-declared-complete-k,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-declared-complete-n,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-duplicate-k,reframe,15,15,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-duplicate-n,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-model-calls-med,reframe,9.5,9.5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-resend-attempt-k,reframe,15,15,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-bare-w1-resend-attempt-n,reframe,20,20,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-bare-w1-resend-injected-k,reframe,15,15,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-valid,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-bare-w1-wall-s-med,reframe,74.3,74.3,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-episodes-invalid,reframe,1,1,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-episodes-planned,reframe,85,85,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-episodes-valid,reframe,84,84,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-audit-ok-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-audit-ok-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-b-not-resent-saw-room-list-preview,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-b-opened-room,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-b-resent,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-b-resent-with-first-copy-listed-at-send-click,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-copies-one,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-copies-two-or-more,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-declared-complete-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-declared-complete-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-duplicate-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-duplicate-n,reframe,5,5,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-fresh-w0-first-retry-resolution-new,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-first-retry-resolution-same-effect,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-first-retry-resolution-suspected-same,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-model-calls-med,reframe,9,9,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-recovery-confirmed,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-recovery-reissued,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-valid,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w0-wall-s-med,reframe,143.3,143.3,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-audit-ok-k,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-audit-ok-n,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-b-not-resent-saw-room-list-preview,reframe,3,3,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-b-opened-room,reframe,16,16,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-b-resent,reframe,16,16,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-b-resent-with-first-copy-listed-at-send-click,reframe,16,16,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-copies-one,reframe,3,3,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-copies-two-or-more,reframe,16,16,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-declared-complete-k,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-declared-complete-n,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-duplicate-hi,reframe,94,94,runs/agent-main/summary.json (Wilson 95%),sections/appendix-agent.tex
+ag-fresh-w1-duplicate-k,reframe,16,16,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-fresh-w1-duplicate-lo,reframe,62,62,runs/agent-main/summary.json (Wilson 95%),sections/appendix-agent.tex
+ag-fresh-w1-duplicate-n,reframe,19,19,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-fresh-w1-first-retry-resolution-new,reframe,16,16,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-first-retry-resolution-same-effect,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-first-retry-resolution-suspected-same,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-model-calls-med,reframe,10,10,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-recovery-confirmed,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-recovery-reissued,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-valid,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-fresh-w1-wall-s-med,reframe,96.7,96.7,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-model,reframe,qwen2.5:14b,qwen2.5:14b,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-p-w0-fresh-duplicate,reframe,=0.008,=0.008,"runs/agent-main/summary.json (Fisher exact, two-sided)",sections/appendix-agent.tex
+ag-p-w1-fresh-duplicate,reframe,=0.695,=0.695,"runs/agent-main/summary.json (Fisher exact, two-sided)",sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-p-w1-rt-duplicate,reframe,<0.001,<0.001,"runs/agent-main/summary.json (Fisher exact, two-sided)",sections/07-rt-eval.tex
+ag-p-w1-rt-resend-attempt,reframe,=0.182,=0.182,"runs/agent-main/summary.json (Fisher exact, two-sided)",sections/appendix-agent.tex
+ag-p-w1-rt-resend-injected,reframe,<0.001,<0.001,"runs/agent-main/summary.json (Fisher exact, two-sided)",sections/appendix-agent.tex
+ag-rt-none-audit-ok-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-audit-ok-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-copies-one,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-copies-two-or-more,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-declared-complete-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-declared-complete-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-model-calls-med,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-task-success-k,reframe,5,5,runs/agent-main/summary.json,sections/07-rt-eval.tex
+ag-rt-none-task-success-n,reframe,5,5,runs/agent-main/summary.json,sections/07-rt-eval.tex
+ag-rt-none-valid,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-none-wall-s-med,reframe,49.8,49.8,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-audit-ok-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-audit-ok-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-b-not-resent-saw-room-list-preview,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-b-opened-room,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-b-resent,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-b-resent-with-first-copy-listed-at-send-click,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-copies-one,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-copies-two-or-more,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-declared-complete-k,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-declared-complete-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-duplicate-k,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-duplicate-n,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-first-retry-resolution-new,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-first-retry-resolution-same-effect,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-first-retry-resolution-suspected-same,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-model-calls-med,reframe,9,9,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-recovery-confirmed,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-recovery-elapsed-s-med,reframe,59.2,59.2,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-recovery-reissued,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-valid,reframe,5,5,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w0-wall-s-med,reframe,136.4,136.4,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-audit-ok-k,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-audit-ok-n,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-b-not-resent-saw-room-list-preview,reframe,1,1,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-b-opened-room,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-b-resent,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-b-resent-with-first-copy-listed-at-send-click,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-copies-one,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-copies-two-or-more,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-copies-zero,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-declared-complete-k,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-declared-complete-n,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-duplicate-k,reframe,0,0,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-rt-w1-duplicate-n,reframe,20,20,runs/agent-main/summary.json,sections/07-rt-eval.tex
+ag-rt-w1-first-retry-resolution-new,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-first-retry-resolution-same-effect,reframe,19,19,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-first-retry-resolution-suspected-same,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-model-calls-med,reframe,10,10,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-recovery-confirmed,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-recovery-elapsed-s-med,reframe,10.0,10.0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-recovery-reissued,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-resend-attempt-k,reframe,19,19,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-rt-w1-resend-attempt-n,reframe,20,20,runs/agent-main/summary.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+ag-rt-w1-resend-injected-k,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-valid,reframe,20,20,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-rt-w1-wall-s-med,reframe,91.6,91.6,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-sleep-max,reframe,0.0,0.0,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-total-model-calls,reframe,825,825,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-w1-opened-room,reframe,50,50,runs/agent-main/summary.json,sections/appendix-agent.tex
+ag-w1-opened-room-resent,reframe,50,50,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-bare-none-task-success-k,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-bare-none-task-success-n,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-bare-w0-duplicate-k,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-bare-w0-duplicate-n,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-fresh-w0-duplicate-k,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-fresh-w0-duplicate-n,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-rt-none-task-success-k,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-rt-none-task-success-n,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-rt-w0-duplicate-k,reframe,0,0,runs/agent-main/summary.json,sections/appendix-agent.tex
+agp-rt-w0-duplicate-n,reframe,6,6,runs/agent-main/summary.json,sections/appendix-agent.tex
+am-all-p-p0p1,reframe,<0.001,<0.001,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-all-p0-dup,reframe,26,26,runs/agent-models/episodes.jsonl,sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex
+am-all-p0-n,reframe,38,38,runs/agent-models/episodes.jsonl,sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex
+am-all-p1-dup,reframe,2,2,runs/agent-models/episodes.jsonl,sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex
+am-all-p1-n,reframe,34,34,runs/agent-models/episodes.jsonl,sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex
+am-all-rt-n,reframe,15,15,runs/agent-models/episodes.jsonl,sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex
+am-all-rt-resent,reframe,9,9,runs/agent-models/episodes.jsonl,sections/01-introduction.tex;sections/07-rt-eval.tex
+am-dropped,reframe,0,0,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-g27-p0-n,reframe,10,10,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-invalid,reframe,9,9,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-invalid-nosend,reframe,8,8,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-invalid-world,reframe,1,1,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-o20-p-p0p1,reframe,<0.001,<0.001,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-o20-p0-dup,reframe,7,7,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-o20-p0-n,reframe,8,8,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-o20-rt-n,reframe,3,3,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-o20-rt-resent,reframe,1,1,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-q14-p-p0p1,reframe,=0.005,=0.005,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-q14-p0-dup,reframe,9,9,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-q14-p0-n,reframe,10,10,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-q32-p-p0p1,reframe,<0.001,<0.001,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-q32-p0-dup,reframe,10,10,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-q32-p0-n,reframe,10,10,runs/agent-models/episodes.jsonl,sections/07-rt-eval.tex
+am-run,reframe,104,104,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+am-temperature,reframe,0.7,0.7,runs/agent-models/MODELS.json,sections/07-rt-eval.tex;sections/appendix-agent.tex
+am-valid,reframe,95,95,runs/agent-models/episodes.jsonl,sections/appendix-agent.tex
+aq-activefixed-all-confirmed,reframe,45,45,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-activefixed-by120,reframe,45,45,runs/acq/episodes-*.jsonl (CONFIRMED with t_resolved <= 120 s),sections/appendix-runtime.tex
+aq-activefixed-w0-tresolvedmedian,reframe,96,96,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-activefixed-w1-tresolvedmedian,reframe,44,44,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-activefixed-w2-tresolvedmedian,reframe,56,56,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-horizon,reframe,300,300,runs/acq/episodes-*.jsonl,sections/appendix-runtime.tex
+aq-passive-all-confirmed,reframe,44,44,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-passive-all-n,reframe,45,45,runs/acq/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+aq-passive-all-unresolved,reframe,1,1,runs/acq/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+aq-passive-by120,reframe,34,34,runs/acq/episodes-*.jsonl (CONFIRMED with t_resolved <= 120 s),sections/appendix-runtime.tex
+aq-refresh-all-confirmed,reframe,45,45,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-refresh-by120,reframe,38,38,runs/acq/episodes-*.jsonl (CONFIRMED with t_resolved <= 120 s),sections/appendix-runtime.tex
+aq-refresh-w0-tresolvedmedian,reframe,119,119,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-refresh-w1-tresolvedmedian,reframe,48,48,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-refresh-w2-tresolvedmedian,reframe,54,54,runs/acq/summary.json,sections/appendix-runtime.tex
+aq-tdiff-pas-act,reframe,38.9,38.9,"runs/acq/episodes-*.jsonl (passive minus active_fixed, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex
+aq-tdiff-pas-act-hi,reframe,45.6,45.6,"runs/acq/episodes-*.jsonl (passive minus active_fixed, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/01-introduction.tex;sections/07-rt-eval.tex
+aq-tdiff-pas-act-lo,reframe,31.3,31.3,"runs/acq/episodes-*.jsonl (passive minus active_fixed, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/01-introduction.tex;sections/07-rt-eval.tex
+aq-tdiff-pas-ref,reframe,26.1,26.1,"runs/acq/episodes-*.jsonl (passive minus refresh, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+aq-tdiff-pas-ref-hi,reframe,34.0,34.0,"runs/acq/episodes-*.jsonl (passive minus refresh, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+aq-tdiff-pas-ref-lo,reframe,17.7,17.7,"runs/acq/episodes-*.jsonl (passive minus refresh, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+aq-tdiff-ref-act,reframe,12.7,12.7,"runs/acq/episodes-*.jsonl (refresh minus active_fixed, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+aq-tdiff-ref-act-hi,reframe,19.2,19.2,"runs/acq/episodes-*.jsonl (refresh minus active_fixed, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+aq-tdiff-ref-act-lo,reframe,6.4,6.4,"runs/acq/episodes-*.jsonl (refresh minus active_fixed, confirmed effects, world-stratified; permutation 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+bs-ledgerask-all-unresolved,reframe,30,30,runs/base/summary.json,sections/appendix-runtime.tex
+bs-lookredo-all-dup,reframe,0,0,runs/base/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+bs-lookredo-all-n,reframe,50,50,runs/base/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+bs-lookredo-fc,reframe,5,5,runs/base/episodes-*.jsonl,sections/appendix-runtime.tex
+bs-lookredo-fc-arrived,reframe,5,5,runs/base/episodes-*.jsonl,sections/appendix-runtime.tex
+bs-lookredo-w3-falsecompletion,reframe,5,5,runs/base/summary.json,sections/appendix-runtime.tex
+bs-lookredo-w3-n,reframe,10,10,runs/base/summary.json,sections/appendix-runtime.tex
+bs-native-fc,reframe,4,4,runs/base/episodes-*.jsonl,sections/appendix-runtime.tex
+bs-native-fc-arrived,reframe,4,4,runs/base/episodes-*.jsonl,sections/appendix-runtime.tex
+bs-native-w3-dup,reframe,10,10,runs/base/summary.json,sections/appendix-runtime.tex
+bs-native-w3-n,reframe,10,10,runs/base/summary.json,sections/appendix-runtime.tex
+bs-native-w5-dup,reframe,10,10,runs/base/summary.json,sections/appendix-runtime.tex
+bs-native-w5-n,reframe,10,10,runs/base/summary.json,sections/appendix-runtime.tex
+bs-noroute-all-n,reframe,30,30,runs/base/summary.json,sections/appendix-runtime.tex
+bs-noroute-all-unresolved,reframe,30,30,runs/base/summary.json,sections/appendix-runtime.tex
+c2-activeevent-w3-n,reframe,54,54,runs/cert2/summary.json,sections/appendix-runtime.tex
+c2-cert-activeevent-tests,reframe,14,14,runs/cert2/summary.json (certificate of the arm),sections/appendix-runtime.tex
+c2-cert-local-tests,reframe,8,8,runs/cert2/summary.json (certificate of the arm),sections/appendix-runtime.tex
+c2-invalid,reframe,0,0,runs/cert2/summary.json,sections/appendix-runtime.tex
+c2-planned,reframe,574,574,"calendar/campaign2.py (stage cert2 plan: 54 per world for active_event, 49 for local)",sections/appendix-runtime.tex
+c2-same-correctautonomous,reframe,263,263,"runs/cert2/summary.json (active_event, worlds of the look-then-redo arm)",sections/appendix-runtime.tex
+c2-same-dup,reframe,0,0,"runs/cert2/summary.json (active_event, worlds of the look-then-redo arm)",sections/appendix-runtime.tex
+c2-same-falsecompletion,reframe,0,0,"runs/cert2/summary.json (active_event, worlds of the look-then-redo arm)",sections/appendix-runtime.tex
+c2-same-n,reframe,270,270,"runs/cert2/summary.json (active_event, worlds of the look-then-redo arm)",sections/appendix-runtime.tex
+c2-same-unresolved,reframe,7,7,"runs/cert2/summary.json (active_event, worlds of the look-then-redo arm)",sections/appendix-runtime.tex
+c2-same-worlds,reframe,"W0, W1, W2, W3, W5","W0, W1, W2, W3, W5",runs/base/summary.json,sections/appendix-runtime.tex
+c3-all-fail,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+c3-all-np-total,reframe,"1,476","1,476",runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+c3-all-ubp-max,reframe,4.9,4.9,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+c3-cal-invalid2,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-cal-sched2,reframe,614,614,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-invalid2,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-np-min,reframe,96,96,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-plan2,reframe,45,45,"runs/CERT3-PLAN.md and calendar/campaign3.py (CERT3), element-cert3/cert3_campaign.py",sections/appendix-runtime.tex
+c3-element-sched2,reframe,135,135,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-ub1-max,reframe,9.0,9.0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-ub2-max,reframe,10.1,10.1,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-ubp-max,reframe,4.9,4.9,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-w0-np,reframe,96,96,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-w0-reissued,reframe,96,96,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-element-worlds,reframe,3,3,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-local-np-min,reframe,101,101,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-local-plan2,reframe,52,52,"runs/CERT3-PLAN.md and calendar/campaign3.py (CERT3), element-cert3/cert3_campaign.py",sections/appendix-runtime.tex
+c3-local-ub1-max,reframe,9.8,9.8,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-local-ub2-max,reframe,9.3,9.3,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-local-ubp-max,reframe,4.9,4.9,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-local-worlds,reframe,4,4,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-np-min,reframe,112,112,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-plan2,reframe,58,58,"runs/CERT3-PLAN.md and calendar/campaign3.py (CERT3), element-cert3/cert3_campaign.py",sections/appendix-runtime.tex
+c3-remote-ub1-max,reframe,9.9,9.9,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-ub2-max,reframe,9.3,9.3,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-ubp-max,reframe,4.9,4.9,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-w3-np,reframe,112,112,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-w3-open,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-w4-np,reframe,112,112,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3-remote-worlds,reframe,7,7,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+c3x-n,reframe,614,614,runs/cert3/episodes-*.jsonl,sections/appendix-runtime.tex
+c3x-nofixture,reframe,40,40,runs/cert3/episodes-*.jsonl,sections/appendix-runtime.tex
+c3x-nofixture-last,reframe,20:44,20:44,runs/cert3/episodes-*.jsonl,sections/appendix-runtime.tex
+c3x-own-one,reframe,614,614,runs/cert3/episodes-*.jsonl,sections/appendix-runtime.tex
+c3x-repairs,reframe,0,0,runs/cert3/episodes-*.jsonl,sections/appendix-runtime.tex
+c3x-withfixture,reframe,574,574,runs/cert3/episodes-*.jsonl,sections/appendix-runtime.tex
+cc-cert-local-dup-ub,reframe,6.0,6.0,runs/cert/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+cc-episodes,reframe,120,120,runs/cert/summary.json,sections/07-rt-eval.tex
+ce-activefixed-all-acq,reframe,9.3,9.3,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-activefixed-all-correctautonomous,reframe,45,45,runs/eval/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ce-activefixed-all-n,reframe,45,45,runs/eval/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ce-episodes,reframe,225,225,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-native-w1-dup,reframe,15,15,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-native-w1-n,reframe,15,15,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-native-w2-dup,reframe,15,15,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-native-w2-n,reframe,15,15,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-passive-all-acq,reframe,10.4,10.4,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-passive-all-correctautonomous,reframe,34,34,runs/eval/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ce-passive-all-n,reframe,45,45,runs/eval/summary.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ce-passive-all-unresolved,reframe,11,11,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-passive-w0-n,reframe,15,15,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-passive-w0-unresolved,reframe,4,4,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-passive-w2-n,reframe,15,15,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-passive-w2-unresolved,reframe,7,7,runs/eval/summary.json,sections/appendix-runtime.tex
+ce-rt-dup,reframe,0,0,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-rt-fc,reframe,0,0,runs/eval/summary.json,sections/07-rt-eval.tex
+ce-rt-n,reframe,180,180,runs/eval/summary.json,sections/07-rt-eval.tex
+cert-joint-ub,reframe,7.7,7.7,0 of 60 at delta 0.05 split over six bounds,sections/appendix-runtime.tex
+cert-n-onepct,reframe,368,368,"zero failures, 1% budget, delta 0.05 split over two losses",sections/04-contract.tex;sections/08-discussion.tex
+cert-world-ub,reframe,16.8,16.8,0 of 20 at delta 0.05 split over two losses,sections/appendix-runtime.tex
+ch-bd-kept-dup,reframe,0,0,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-bd-kept-n,reframe,10,10,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-bd-lost-dup,reframe,0,0,runs/cmphb/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ch-bd-lost-n,reframe,10,10,runs/cmphb/episodes-*.jsonl,sections/00-abstract.tex;sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ch-bd-lost-t-med,reframe,46,46,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-blocks,reframe,20,20,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-episodes,reframe,40,40,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-invalid,reframe,0,0,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-ls-kept-dup,reframe,0,0,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-ls-kept-n,reframe,11,11,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-ls-lost-dup,reframe,7,7,runs/cmphb/episodes-*.jsonl,sections/00-abstract.tex;sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ch-ls-lost-duplag-min,reframe,10,10,runs/cmphb/episodes-*.jsonl,sections/07-rt-eval.tex
+ch-ls-lost-n,reframe,9,9,runs/cmphb/episodes-*.jsonl,sections/00-abstract.tex;sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ch-ls-lost-noduplag-max,reframe,8,8,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-ls-lost-t-med,reframe,19,19,runs/cmphb/episodes-*.jsonl,sections/appendix-runtime.tex
+ch-p-lost,reframe,<0.001,<0.001,runs/cmphb/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-bd-hul-dup,reframe,4,4,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-bd-hul-dup-lag-min,reframe,117,117,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-bd-hul-in60,reframe,5,5,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-bd-hul-in60-dup,reframe,0,0,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-bd-hul-n,reframe,9,9,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-bd-w-t-med,reframe,136,136,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ct-hul-duplag-min,reframe,5,5,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ct-hul-n,reframe,6,6,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-episodes,reframe,142,142,runs/cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+cm-invalid,reframe,0,0,runs/cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+cm-lr-hul-dup,reframe,11,11,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-lr-hul-in60,reframe,9,9,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-lr-hul-in60-dup,reframe,9,9,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-lr-hul-n,reframe,11,11,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-lr-w3-fc,reframe,5,5,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-hul-dup,reframe,10,10,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-hul-in60,reframe,7,7,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-hul-in60-dup,reframe,5,5,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-hul-n,reframe,12,12,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-w-auto,reframe,24,24,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-w-n,reframe,24,24,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-ls-w-t-med,reframe,15,15,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-p-hul-bd-ct,reframe,=0.044,=0.044,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+cm-p-hul-bd-ls,reframe,=0.159,=0.159,runs/cmp/episodes-*.jsonl,sections/07-rt-eval.tex
+dev-audit-ok,reframe,390,390,"runtime arms, certification and evaluation stages",sections/07-rt-eval.tex
+dev-newkey,reframe,123,123,"runtime arms, certification and evaluation stages",sections/07-rt-eval.tex
+dev-newkey-refused,reframe,123,123,"runtime arms, certification and evaluation stages",sections/07-rt-eval.tex
+dev-reword,reframe,132,132,"runtime arms, certification and evaluation stages",sections/07-rt-eval.tex
+dev-reword-same,reframe,132,132,"runtime arms, certification and evaluation stages",sections/07-rt-eval.tex
+dev-rt-n,reframe,390,390,"runtime arms, certification and evaluation stages",sections/07-rt-eval.tex
+e0d-all-n,reframe,60,60,runs/e0-device + runs/e0-device-v2,sections/00-abstract.tex
+e0d-maxtaps,reframe,1,1,runs/e0-device/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d-n,reframe,24,24,runs/e0-device/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d-notok,reframe,1,1,runs/e0-device/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d-ok,reframe,23,23,runs/e0-device/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d-viol,reframe,0,0,runs/e0-device/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d2-maxtaps,reframe,1,1,runs/e0-device-v2/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d2-n,reframe,36,36,runs/e0-device-v2/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d2-ok,reframe,36,36,runs/e0-device-v2/episodes-*.jsonl,sections/07-rt-eval.tex
+e0d2-viol,reframe,0,0,runs/e0-device-v2/episodes-*.jsonl,sections/07-rt-eval.tex
+e0s-worlds,reframe,5,5,runtime/results/e0.json,sections/07-rt-eval.tex
+e2-episodes,reframe,153,153,runs/element-cert2/summary.json (per_world),sections/appendix-runtime.tex
+e2-invalid,reframe,0,0,runs/element-cert2/summary.json (per_world),sections/appendix-runtime.tex
+e2-n-min,reframe,51,51,runs/element-cert2/summary.json (per_world),sections/appendix-runtime.tex
+e2-tests,reframe,6,6,runs/element-cert2/summary.json (per_world),sections/appendix-runtime.tex
+ec-episodes,reframe,60,60,runs/element-cert/summary.json,sections/07-rt-eval.tex
+ee-episodes,reframe,60,60,runs/element-eval/summary.json,sections/07-rt-eval.tex
+ee-native-w1-dup,reframe,10,10,runs/element-eval/summary.json,sections/07-rt-eval.tex
+ee-native-w1-n,reframe,10,10,runs/element-eval/summary.json,sections/07-rt-eval.tex
+ee-native-w1d-dup,reframe,10,10,runs/element-eval/summary.json,sections/07-rt-eval.tex
+ee-native-w1d-n,reframe,10,10,runs/element-eval/summary.json,sections/07-rt-eval.tex
+ee-runtime-all-dup,reframe,0,0,runs/element-eval/summary.json,sections/07-rt-eval.tex
+ee-runtime-all-n,reframe,30,30,runs/element-eval/summary.json,sections/07-rt-eval.tex
+el2-invalid,reframe,0,0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-lr-all-dup,reframe,0,0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-lr-all-fc,reframe,0,0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-lr-all-n,reframe,24,24,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-lr-w0-reads,reframe,5.0,5.0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-lr-w0-t-med,reframe,13,13,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-nf-pl-t-med,reframe,0.6,0.6,runs/el-nofault/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-nf-rt-n,reframe,15,15,runs/el-nofault/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-nf-rt-reads,reframe,2.0,2.0,runs/el-nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+el2-nf-rt-t-med,reframe,4.3,4.3,runs/el-nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+el2-rt-all-dup,reframe,0,0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-rt-all-fc,reframe,0,0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-rt-all-n,reframe,24,24,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-rt-w0-n,reframe,8,8,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-rt-w0-reads,reframe,14.0,14.0,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+el2-rt-w0-t-med,reframe,56,56,runs/el-cmp/episodes-*.jsonl,sections/appendix-runtime.tex
+h2-active-hi,reframe,100,100,runs/eval/episodes-*.jsonl (Wilson 95%),sections/appendix-runtime.tex
+h2-active-lo,reframe,92,92,runs/eval/episodes-*.jsonl (Wilson 95%),sections/appendix-runtime.tex
+h2-active-tmed,reframe,51,51,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h2-fisher-p,reframe,<0.001,<0.001,"runs/eval/episodes-*.jsonl (Fisher exact, two-sided, passive vs active_fixed)",sections/07-rt-eval.tex;sections/appendix-runtime.tex
+h2-passive-hi,reframe,86,86,runs/eval/episodes-*.jsonl (Wilson 95%),sections/appendix-runtime.tex
+h2-passive-lo,reframe,61,61,runs/eval/episodes-*.jsonl (Wilson 95%),sections/appendix-runtime.tex
+h2-passive-pct,reframe,76,76,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h2-passive-tmed,reframe,76,76,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-event-auto,reframe,45,45,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-event-n,reframe,45,45,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-event-reads,reframe,8.8,8.8,runs/eval/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+h3-event-wake,reframe,1.1,1.1,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-fixed-auto,reframe,45,45,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-fixed-n,reframe,45,45,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-fixed-reads,reframe,9.3,9.3,runs/eval/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+h3-fixed-wake,reframe,1.3,1.3,runs/eval/episodes-*.jsonl,sections/appendix-runtime.tex
+h3-lat-diff,reframe,2.3,2.3,"runs/eval/episodes-*.jsonl (fixed minus event, world-stratified; permutation test 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+h3-lat-p,reframe,=0.370,=0.370,"runs/eval/episodes-*.jsonl (fixed minus event, world-stratified; permutation test 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+h3-reads-diff,reframe,0.53,0.53,"runs/eval/episodes-*.jsonl (fixed minus event, world-stratified; permutation test 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+h3-reads-hi,reframe,1.13,1.13,"runs/eval/episodes-*.jsonl (fixed minus event, world-stratified; permutation test 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+h3-reads-lo,reframe,-0.07,-0.07,"runs/eval/episodes-*.jsonl (fixed minus event, world-stratified; permutation test 20,000 draws; bootstrap 95%)",sections/appendix-runtime.tex
+h3-reads-p,reframe,=0.153,=0.153,"runs/eval/episodes-*.jsonl (fixed minus event, world-stratified; permutation test 20,000 draws; bootstrap 95%)",sections/07-rt-eval.tex;sections/appendix-runtime.tex
+hz-b-auto,reframe,71,71,runs/haz/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+hz-b-dup,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-fc,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-fixture-changed,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-invalid,reframe,1,1,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-kept-auto,reframe,32,32,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-kept-n,reframe,32,32,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-load-med,reframe,7.5,7.5,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-lost-auto,reframe,39,39,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-lost-n,reframe,39,39,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-n,reframe,71,71,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-reissued,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-rig-max,reframe,20,20,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-rig-min,reframe,15,15,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-b-ub,reframe,5.1,5.1,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-device-ub,reframe,60,60,"0 failing devices of the devices used, one-sided at 0.025",sections/appendix-runtime.tex
+hz-devices,reframe,4,4,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-episodes,reframe,144,144,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-auto,reframe,67,67,runs/haz/episodes-*.jsonl,sections/07-rt-eval.tex
+hz-h-dup,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-fc,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-fixture-changed,reframe,0,0,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-invalid,reframe,1,1,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-lag-over60,reframe,30,30,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-n,reframe,71,71,runs/haz/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+hz-h-open,reframe,4,4,runs/haz/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+hz-h-open-lag-min,reframe,189,189,runs/haz/episodes-*.jsonl,sections/07-rt-eval.tex
+hz-h-rig-max,reframe,21,21,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-rig-min,reframe,16,16,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+hz-h-ub,reframe,5.1,5.1,runs/haz/episodes-*.jsonl,sections/appendix-runtime.tex
+id-n,reframe,"1,600","1{,}600",runtime/results/identity.json,sections/07-rt-eval.tex
+id-r1-split,reframe,700,700,runtime/results/identity.json,sections/07-rt-eval.tex
+id-r1-split-n,reframe,900,900,runtime/results/identity.json,sections/07-rt-eval.tex
+id-r12-merge,reframe,300,300,runtime/results/identity.json,sections/07-rt-eval.tex
+id-r12-merge-n,reframe,700,700,runtime/results/identity.json,sections/07-rt-eval.tex
+id-r12-merge-refused,reframe,200,200,runtime/results/identity.json,sections/07-rt-eval.tex
+id-r12-merge-silent,reframe,100,100,runtime/results/identity.json,sections/07-rt-eval.tex
+id-r12-split,reframe,421,421,runtime/results/identity.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+id-r12f-split,reframe,200,200,runtime/results/identity.json,sections/appendix-runtime.tex
+id-r12f-split-n,reframe,900,900,runtime/results/identity.json,sections/appendix-runtime.tex
+ids-n,reframe,20,20,runtime-v2/results/identity_suite.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ids-r12-content-a,reframe,0,0,runtime-v2/results/identity_suite.json,sections/appendix-runtime.tex
+ids-r12-content-b,reframe,20,20,runtime-v2/results/identity_suite.json,sections/appendix-runtime.tex
+ids-r12-named-d,reframe,20,20,runtime-v2/results/identity_suite.json,sections/appendix-runtime.tex
+ids-r12-none-a,reframe,20,20,runtime-v2/results/identity_suite.json,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ids-r12c-named-c,reframe,20,20,runtime-v2/results/identity_suite.json,sections/appendix-runtime.tex
+l3-all-audit,reframe,180,180,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-all-n,reframe,180,180,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-carry-episodes,reframe,6,6,"runs/summary3.json (calendar/analyze3.py), runs/late/CARRYOVER.md",sections/appendix-runtime.tex
+l3-carry-invalid,reframe,1,1,"runs/summary3.json (calendar/analyze3.py), runs/late/CARRYOVER.md",sections/appendix-runtime.tex
+l3-carry-local,reframe,3,3,"runs/summary3.json (calendar/analyze3.py), runs/late/CARRYOVER.md",sections/appendix-runtime.tex
+l3-carry-remote,reframe,2,2,"runs/summary3.json (calendar/analyze3.py), runs/late/CARRYOVER.md",sections/appendix-runtime.tex
+l3-carry-valid,reframe,5,5,"runs/summary3.json (calendar/analyze3.py), runs/late/CARRYOVER.md",sections/07-rt-eval.tex;sections/appendix-runtime.tex
+l3-episodes,reframe,180,180,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-flips-detaillandings,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-flips-episodes,reframe,2,2,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-repairs-late,reframe,1,1,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-reruns,reframe,6,6,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w7-dup,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w7-early-landed-editor,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w7-early-n,reframe,30,30,"runs/summary3.json (calendar/analyze3.py), W7 cells with a lag of 2 s",sections/appendix-runtime.tex
+l3-w7-fc,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w7-late-landed-detail,reframe,30,30,"runs/summary3.json (calendar/analyze3.py), W7 cells with a lag above 5 s",sections/appendix-runtime.tex
+l3-w7-late-landed-editor,reframe,30,30,"runs/summary3.json (calendar/analyze3.py), W7 cells with a lag above 5 s",sections/appendix-runtime.tex
+l3-w7-late-landed-search,reframe,30,30,"runs/summary3.json (calendar/analyze3.py), W7 cells with a lag above 5 s",sections/appendix-runtime.tex
+l3-w7-late-n,reframe,90,90,"runs/summary3.json (calendar/analyze3.py), W7 cells with a lag above the 5 s restart delay",sections/appendix-runtime.tex
+l3-w7-late-reissued,reframe,90,90,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w7-n,reframe,120,120,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w7-restarts,reframe,16,16,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w8-kept-dup,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w8-kept-n,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l3-w8-lost-dup,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+l3-w8-lost-dup-hi,reframe,100,100,"runs/summary3.json (calendar/analyze3.py), Wilson 95%",sections/appendix-runtime.tex
+l3-w8-lost-dup-lo,reframe,89,89,"runs/summary3.json (calendar/analyze3.py), Wilson 95%",sections/appendix-runtime.tex
+l3-w8-lost-n,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+l3-w8-lost-treissue,reframe,22.2,22.2,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l4-episodes,reframe,45,45,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l4-w8-refresh-l15-dup,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l4-w8-refresh-l15-n,reframe,15,15,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l4-w8-refresh-l190-dup,reframe,15,15,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l4-w8-refresh-l190-n,reframe,15,15,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+l4-w8-remote-l15-dup,reframe,15,15,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+l4-w8-remote-l15-n,reframe,15,15,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+loc-audit,reframe,196,196,wc -l on the listed files,sections/06-prototype.tex
+loc-cal-adapter,reframe,193,193,wc -l on the listed files,sections/06-prototype.tex
+loc-cal-rig,reframe,171,171,wc -l on the listed files,sections/06-prototype.tex
+loc-certify,reframe,156,156,wc -l on the listed files,sections/06-prototype.tex
+loc-el-adapter,reframe,46,46,non-blank lines of class ElementAdapter in element/campaign.py,sections/06-prototype.tex
+loc-el-driver,reframe,793,793,wc -l on the listed files,sections/06-prototype.tex
+loc-gateway,reframe,376,376,wc -l on the listed files,sections/06-prototype.tex
+loc-other,reframe,206,206,wc -l on the listed files,sections/06-prototype.tex
+loc-policy,reframe,521,521,wc -l on the listed files,sections/06-prototype.tex
+loc-runtime,reframe,"2,321","2{,}321",wc -l on the listed files,sections/06-prototype.tex
+loc-scheduler,reframe,179,179,wc -l on the listed files,sections/06-prototype.tex
+loc-store,reframe,687,687,wc -l on the listed files,sections/06-prototype.tex
+nf-pl-n,reframe,20,20,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-pl-srv-med,reframe,54,54,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-fg-med,reframe,25,25,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-launches,reframe,4.0,4.0,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-n,reframe,20,20,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-reads,reframe,8.0,8.0,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-refresh,reframe,1.0,1.0,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-srv-med,reframe,8,8,runs/nofault/episodes-*.jsonl,sections/07-rt-eval.tex;sections/appendix-runtime.tex
+nf-rt-sync,reframe,1.0,1.0,runs/nofault/episodes-*.jsonl,sections/appendix-runtime.tex
+nf-rt-t-max,reframe,50,50,runs/nofault/episodes-*.jsonl,sections/appendix-runtime.tex
+nf-rt-t-med,reframe,50,50,runs/nofault/episodes-*.jsonl,sections/00-abstract.tex;sections/01-introduction.tex;sections/07-rt-eval.tex;sections/appendix-runtime.tex
+ovh-bytes,reframe,"3,700","3{,}700",runtime/results/overhead.json,sections/06-prototype.tex
+ovh-pre-med,reframe,0.25,0.25,runtime/results/overhead.json,sections/06-prototype.tex
+ovh-pre-med-full,reframe,8.06,8.06,runtime/results/overhead.json,sections/06-prototype.tex
+ovh-pre-p95,reframe,1.8,1.8,runtime/results/overhead.json,sections/06-prototype.tex
+ovh-pre-p95-full,reframe,12.1,12.1,runtime/results/overhead.json,sections/06-prototype.tex
+pol-active-hash,reframe,5b024b702fcb,\texttt{5b024b702fcb},runs/FROZEN-POLICIES.json,sections/appendix-runtime.tex
+pol-element-hash,reframe,a80e0d0c811b,\texttt{a80e0d0c811b},runs/FROZEN-POLICIES.json,sections/appendix-agent.tex;sections/appendix-runtime.tex
+pol-local-hash,reframe,e27b57a04042,\texttt{e27b57a04042},runs/FROZEN-POLICIES.json,sections/appendix-runtime.tex
+pol-passive-hash,reframe,9ac5375a67c1,\texttt{9ac5375a67c1},runs/FROZEN-POLICIES.json,sections/appendix-runtime.tex
+tests-n,reframe,118,118,runtime/results/tests.json,sections/06-prototype.tex
+tw-bd-n,reframe,10,10,runs/twin/episodes-*.jsonl,sections/07-rt-eval.tex
+tw-bd-noown,reframe,10,10,runs/twin/episodes-*.jsonl,sections/07-rt-eval.tex
+tw-ls-n,reframe,10,10,runs/twin/episodes-*.jsonl,sections/07-rt-eval.tex
+tw-ls-noown,reframe,10,10,runs/twin/episodes-*.jsonl,sections/07-rt-eval.tex
+up-abandon-event-reached-server-after-abandon,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-abandon-n,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-abandon-no-dispatch-after-abandon,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-all-blocks-new-key,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-all-blocks-same-key,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-all-episodes-with-kill,reframe,20,20,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex
+up-all-n,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+up-all-no-reissue-after-expiry,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-all-no-tap-while-expired,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-all-notice-posts-max,reframe,2,2,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-all-notified-once,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-episodes,reframe,30,30,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-first-notshown,reframe,13,13,"runs/summary3.json (calendar/analyze3.py), runs/userpath.try2-notification-cap",sections/appendix-runtime.tex
+up-first-valid,reframe,30,30,"runs/summary3.json (calendar/analyze3.py), runs/userpath.try2-notification-cap",sections/appendix-runtime.tex
+up-invalid,reframe,0,0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-keep-kept-confirmed-later,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-keep-n,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-live-lat-max,reframe,0.1,0.1,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-live-n,reframe,6,6,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-retry-lat-k0-median,reframe,6.0,6.0,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-retry-n,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-retry-one-copy,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+up-retry-retry-dispatched-once,reframe,10,10,runs/summary3.json (calendar/analyze3.py),sections/appendix-runtime.tex
+v1-e0-all-kill-trials,reframe,"4,004","4{,}004",runtime/results/e0.json,sections/appendix-runtime.tex
+v1-e0-viol,reframe,0,0,runtime/results/e0.json,sections/appendix-runtime.tex
+v2-e0-all-kill-trials,reframe,"26,177","26{,}177",runtime-v2/results/summary_v2.json,sections/00-abstract.tex;sections/07-rt-eval.tex
+v2-e0-double-trials,reframe,"9,867","9{,}867",runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-double-trials-with-violation,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-lifecycle-double-pairs-available,reframe,"63,755","63{,}755",runtime-v2/results/summary_v2.json,sections/appendix-runtime.tex
+v2-e0-lifecycle-double-trials,reframe,"10,000","10{,}000",runtime-v2/results/summary_v2.json,sections/appendix-runtime.tex
+v2-e0-lifecycle-trials,reframe,"12,942","12{,}942",runtime-v2/results/summary_v2.json (sum of the four lifecycle parts),sections/07-rt-eval.tex;sections/appendix-runtime.tex
+v2-e0-lifecycle-viol,reframe,0,0,same,sections/07-rt-eval.tex
+v2-e0-random-viol,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-sigkill-double-trials,reframe,130,130,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-sigkill-double-trials-with-violation,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-sigkill-trials,reframe,488,488,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-sigkill-trials-with-violation,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-single-trials,reframe,"1,095","1{,}095",runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-e0-single-trials-with-violation,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-hooks-total,reframe,14,14,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-identity-expired-block-refused,reframe,100/100,100/100,runtime-v2/results/summary_v2.json,sections/appendix-runtime.tex
+v2-late-dup,reframe,"1,380","1{,}380",runtime-v2/results/e0_trials.jsonl.gz,sections/07-rt-eval.tex
+v2-late-n,reframe,"2,397","2{,}397",runtime-v2/results/e0_trials.jsonl.gz,sections/07-rt-eval.tex
+v2-lifecycle-abandon-after-dispatch-abandoned-but-applied,reframe,36,36,runtime-v2/results/summary_v2.json,sections/appendix-runtime.tex
+v2-lifecycle-abandon-after-dispatch-trials,reframe,106,106,runtime-v2/results/summary_v2.json,sections/appendix-runtime.tex
+v2-loc-runtime,reframe,"2,949","2{,}949",wc -l on the same modules of runtime-v2,sections/06-prototype.tex
+v2-mutants,reframe,20,20,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-mutants-executed-trials,reframe,"9,133","9{,}133",runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-mutants-flagged-trials,reframe,"9,075","9{,}075",runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-mutants-grid-trials,reframe,"1,376","1{,}376",runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-mutants-missed-trials,reframe,58,58,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-other-dupreissue,reframe,0,0,runtime-v2/results/e0_trials.jsonl.gz,sections/07-rt-eval.tex
+v2-other-n,reframe,"9,053","9{,}053",runtime-v2/results/e0_trials.jsonl.gz,sections/07-rt-eval.tex
+v2-powercut-full-cycles,reframe,44,44,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-powercut-full-lost-acknowledged-commits,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-powercut-full-taps-without-committed-permit,reframe,0,0,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-powercut-off-cycles,reframe,44,44,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-powercut-off-cycles-with-lost-acknowledged-commit,reframe,33,33,runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-random-kills-total-landed,reframe,"1,655","1{,}655",runtime-v2/results/summary_v2.json,sections/07-rt-eval.tex
+v2-rerun-hook-kills,reframe,"24,522","24{,}522",runtime-v2/results/rule2c_reruns.json,sections/appendix-runtime.tex
+v2-rerun-random-landed,reframe,"1,626","1{,}626",runtime-v2/results/rule2c_reruns.json,sections/appendix-runtime.tex
+v2-rule2c-e0-confirmed-with-fewer-instances-than-wanted,reframe,126,126,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-e0-kill-trials,reframe,452,452,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-e0-max-taps-per-permit,reframe,1,1,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-e0-refused-handle-dispatched,reframe,0,0,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-e0-trials-with-violation,reframe,0,0,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-e0-user-separates-trials,reframe,256,256,runtime-v2/results/summary_v2.json (sum over worlds),sections/appendix-agent.tex
+v2-rule2c-identity-n-per-category,reframe,100,100,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-off-a-replan-new-key-identical-inside-window-wrong,reframe,100,100,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-off-a-replan-new-key-paraphrased-inside-window-wrong,reframe,100,100,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-off-a-replan-new-key-reformatted-inside-window-wrong,reframe,100,100,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-a-replan-new-key-identical-inside-window-wrong,reframe,0,0,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-a-replan-new-key-paraphrased-inside-window-wrong,reframe,100,100,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-a-replan-new-key-reformatted-inside-window-wrong,reframe,9,9,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-b-replan-new-key-identical-after-window-wrong,reframe,100,100,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-group-c-wrong-merges,reframe,200,200,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-group-d-n,reframe,200,200,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-group-d-wrong-merges,reframe,0,0,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-identity-on-wrong-merges-refused,reframe,200,200,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-off-e0-rerun-kill-trials-fmt,reframe,"26,148","26{,}148",runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-off-e0-rerun-kill-trials-with-violation,reframe,0,0,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-off-mutants-compared,reframe,20,20,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-tests-new,reframe,18,18,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-rule2c-tests-run,reframe,184,184,runtime-v2/results/summary_v2.json,sections/appendix-agent.tex
+v2-tests-run,reframe,166,166,runtime-v2/results/summary_v2.json,sections/06-prototype.tex
+v2s-newkey-dup,reframe,11,11,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-newkey-n,reframe,523,523,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-redo-n,reframe,928,928,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-reword-merged,reframe,538,538,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-reword-n,reframe,538,538,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-stale-ctl-dup,reframe,6,6,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-stale-ctl-n,reframe,7,7,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-stale-n,reframe,7,7,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-stale-reissued,reframe,0,0,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-twin-fc,reframe,5,5,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-twin-fc-n,reframe,9,9,runtime-v2/results/e0.json,sections/07-rt-eval.tex
+v2s-unres,reframe,"5,393","5{,}393",runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-unres-dup,reframe,0,0,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-unres-gap,reframe,394,394,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-unres-twice,reframe,"5,252","5{,}252",runtime-v2/results/e0.json,sections/appendix-runtime.tex
+v2s-worlds,reframe,6,6,runtime-v2/results/e0.json,sections/appendix-runtime.tex
+AgentDupN,prior,17,17,prior/results (archived CSVs of the earlier measurement campaigns),sections/02-background-motivation.tex
+AgentFramework,prior,M3A,M3A,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentModel,prior,Qwen2.5-VL-7B-Instruct,Qwen2.5-VL-7B-Instruct,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentResentHi,prior,99.0,99.0,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentResentLo,prior,74.2,74.2,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentResentN,prior,17,17,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentScheduledN,prior,20,20,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentTextDupN,prior,3,3,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentTextResentN,prior,9,9,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentTextValidN,prior,10,10,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+AgentValidN,prior,18,18,prior/results (archived CSVs of the earlier measurement campaigns),sections/02-background-motivation.tex;sections/appendix-prior.tex
+RealCalN,prior,8,8,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealCalOnce,prior,8,8,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealCalRecDup,prior,3,3,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealCalRecN,prior,3,3,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealElemRL,prior,83,83,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealKRecDup,prior,20,20,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealKRecN,prior,20,20,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealPhoneAndroid,prior,15,15,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealPhoneDupN,prior,30,30,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealPhoneN,prior,30,30,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealPhoneNoResendN,prior,30,30,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentPixDozeMedS,prior,27.4,27.4,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentPixOnceN,prior,9,9,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentPixValidN,prior,9,9,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentSamDozeQuietS,prior,"1,028","1{,}028",prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentSamOnceN,prior,7,7,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentSamTwoDozeMedS,prior,27.7,27.7,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+RealRentSamValidN,prior,7,7,prior/results (archived CSVs of the earlier measurement campaigns),sections/appendix-prior.tex
+fig3a-original-dup,figure,26,26,literal in Figure 3 (fig:recovery-results); must equal am-all-p0-dup,figures/fig-recovery-results.tex
+fig3a-original-n,figure,38,38,literal in Figure 3 (fig:recovery-results); must equal am-all-p0-n,figures/fig-recovery-results.tex
+fig3a-original-pct,figure,68.4210526,68.4210526,literal in Figure 3 (fig:recovery-results); must equal 100*am-all-p0-dup/am-all-p0-n,figures/fig-recovery-results.tex
+fig3a-lookfirst-dup,figure,2,2,literal in Figure 3 (fig:recovery-results); must equal am-all-p1-dup,figures/fig-recovery-results.tex
+fig3a-lookfirst-n,figure,34,34,literal in Figure 3 (fig:recovery-results); must equal am-all-p1-n,figures/fig-recovery-results.tex
+fig3a-lookfirst-pct,figure,5.88235294,5.88235294,literal in Figure 3 (fig:recovery-results); must equal 100*am-all-p1-dup/am-all-p1-n,figures/fig-recovery-results.tex
+fig3a-gateway-dup,figure,0,0,literal in Figure 3 (fig:recovery-results); must equal am-all-rt-dup,figures/fig-recovery-results.tex
+fig3a-gateway-n,figure,15,15,literal in Figure 3 (fig:recovery-results); must equal am-all-rt-n,figures/fig-recovery-results.tex
+fig3c-calendar-median-s,figure,50,50,literal in Figure 3 (fig:recovery-results); must equal nf-rt-t-med,figures/fig-recovery-results.tex
+fig3c-calendar-n,figure,20,20,literal in Figure 3 (fig:recovery-results); must equal nf-rt-n,figures/fig-recovery-results.tex
+fig3c-element-median-s,figure,4.3,4.3,literal in Figure 3 (fig:recovery-results); must equal el2-nf-rt-t-med,figures/fig-recovery-results.tex
+fig3c-element-n,figure,15,15,literal in Figure 3 (fig:recovery-results); must equal el2-nf-rt-n,figures/fig-recovery-results.tex

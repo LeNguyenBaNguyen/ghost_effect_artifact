@@ -1,0 +1,70 @@
+{
+ "boot_id": "4e00f6cc-a908-4f35-be71-2c633fbd8117",
+ "counts": {
+  "integrity": 1,
+  "lost_PERMIT": 0,
+  "lost_PROPOSED": 0,
+  "lost_STATUS": 0,
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": 0
+ },
+ "cycle": 13,
+ "effects_acked": 612,
+ "effects_in_store": 612,
+ "effects_in_store_not_acked": 0,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 1077248,
+  "shm": 3,
+  "wal": 4194192
+ },
+ "first_lost_line": null,
+ "gx_audit": {
+  "examples": [],
+  "max_taps_per_permit": 1,
+  "ok": true,
+  "store_clock_went_backwards": 0,
+  "violations": {
+   "EX": 0,
+   "I1": 0,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 0,
+   "SM": 0
+  }
+ },
+ "journal_by_kind": {
+  "PERMIT": 551,
+  "PROPOSED": 612,
+  "READY": 1,
+  "STATUS": 611,
+  "TAP": 551
+ },
+ "journal_lines": 2326,
+ "last_journal_kind": "TAP",
+ "pending_after_restart": 123,
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": [
+   "ok"
+  ],
+  "lost_PERMIT": [],
+  "lost_PROPOSED": [],
+  "lost_STATUS": [],
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": []
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "statuses": {
+  "ABANDONED": 122,
+  "CONFIRMED": 367,
+  "MAY_HAVE_DISPATCHED": 1,
+  "UNRESOLVED": 122
+ },
+ "store": "/var/tmp/gxpower/c013/store.db",
+ "usable": true
+}

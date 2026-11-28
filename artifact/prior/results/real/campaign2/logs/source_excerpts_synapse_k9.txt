@@ -1,0 +1,377 @@
+# Source excerpts (campaign 2, 2026-11-06). Installed matrix-synapse 1.164.2 (venv-backends, pip METADATA Version: 1.164.2)
+## sha256
+f4d6e736e39221b69a4bbb1a1812cc5a64c98cdac57e01e1bc4e5613c78acf9a  rest/client/transactions.py
+9d9e1b6dad5f3bf1fa112695d7283342a1a74a4afa08a90375b4822f558e0871  storage/databases/main/events_worker.py
+bab15b6d5490196e172e21eedcccd68ed14de61122dbfa35e250ceb42cfdaaef  handlers/message.py
+
+## synapse/rest/client/transactions.py (lines 1-160, comments stripped of license header)
+CLEANUP_PERIOD = Duration(minutes=30)
+
+
+P = ParamSpec("P")
+    def __init__(self, hs: "HomeServer"):
+        self.hs = hs
+        self.clock = self.hs.get_clock()
+        # $txn_key: (ObservableDeferred<(res_code, res_json_body)>, timestamp)
+        self.transactions: dict[
+            Hashable, tuple[ObservableDeferred[tuple[int, JsonDict]], int]
+        ] = {}
+        # Try to clean entries every 30 mins. This means entries will exist
+        # for at *LEAST* 30 mins, and at *MOST* 60 mins.
+        self.clock.looping_call(self._cleanup, CLEANUP_PERIOD)
+
+    def _get_transaction_key(self, request: IRequest, requester: Requester) -> Hashable:
+        """A helper function which returns a transaction key that can be used
+        with TransactionCache for idempotent requests.
+
+        Idempotency is based on the returned key being the same for separate
+        requests to the same endpoint. The key is formed from the HTTP request
+        path and attributes from the requester: the access_token_id for regular users,
+        the user ID for guest users, and the appservice ID for appservice users.
+        With MSC3970, for regular users, the key is based on the user ID and device ID.
+
+        Args:
+            request: The incoming request.
+            requester: The requester doing the request.
+        Returns:
+            A transaction key
+        """
+        assert request.path is not None
+        path: str = request.path.decode("utf8")
+
+        if requester.is_guest:
+            assert requester.user is not None, "Guest requester must have a user ID set"
+            return (path, "guest", requester.user)
+
+        elif requester.app_service_id is not None:
+            return (path, "appservice", requester.app_service_id)
+
+        # Use the user ID and device ID as the transaction key.
+        elif requester.device_id:
+            assert requester.user, "Requester must have a user"
+            assert requester.device_id, "Requester must have a device_id"
+            return (path, "user", requester.user, requester.device_id)
+
+        # Some requsters don't have device IDs, these are mostly handled above
+        # (appservice and guest users), but does not cover access tokens minted
+        # by the admin API. Use the access token ID instead.
+        else:
+            assert requester.access_token_id is not None, (
+                "Requester must have an access_token_id"
+            )
+            return (path, "user_admin", requester.access_token_id)
+
+    def fetch_or_execute_request(
+    def _cleanup(self) -> None:
+        now = self.clock.time_msec()
+        for key in list(self.transactions):
+            ts = self.transactions[key][1]
+            if now > (ts + CLEANUP_PERIOD.as_millis()):  # after cleanup period
+                del self.transactions[key]
+
+## synapse/storage/databases/main/events_worker.py: cleanup schedule
+
+        if hs.config.worker.run_background_tasks:
+            # We periodically clean out old transaction ID mappings
+            self.clock.looping_call(
+                self._cleanup_old_transaction_ids,
+                Duration(minutes=5),
+            )
+
+    async def get_event_id_from_transaction_id_and_device_id(
+        self, room_id: str, user_id: str, device_id: str, txn_id: str
+    ) -> str | None:
+        """Look up if we have already persisted an event for the transaction ID,
+        returning the event ID if so.
+        """
+        return await self.db_pool.simple_select_one_onecol(
+            table="event_txn_id_device_id",
+            keyvalues={
+                "room_id": room_id,
+                "user_id": user_id,
+                "device_id": device_id,
+                "txn_id": txn_id,
+            },
+            retcol="event_id",
+            allow_none=True,
+            desc="get_event_id_from_transaction_id_and_device_id",
+        )
+
+    @wrap_as_background_process("_cleanup_old_transaction_ids")
+    async def _cleanup_old_transaction_ids(self) -> None:
+        """Cleans out transaction id mappings older than 24hrs."""
+
+        def _cleanup_old_transaction_ids_txn(txn: LoggingTransaction) -> None:
+            one_day_ago = self.clock.time_msec() - 24 * 60 * 60 * 1000
+            sql = """
+                DELETE FROM event_txn_id_device_id
+                WHERE inserted_ts < ?
+            """
+            txn.execute(sql, (one_day_ago,))
+
+        return await self.db_pool.runInteraction(
+            "_cleanup_old_transaction_ids",
+            _cleanup_old_transaction_ids_txn,
+        )
+
+## synapse/handlers/message.py: device-scoped lookup
+        existing_event_id = None
+
+        # According to the spec, transactions are scoped to a user's device ID.
+        if requester.device_id:
+            existing_event_id = (
+                await self.store.get_event_id_from_transaction_id_and_device_id(
+                    room_id,
+                    requester.user.to_string(),
+                    requester.device_id,
+                    txn_id,
+                )
+            )
+            if existing_event_id:
+                return existing_event_id
+
+        return existing_event_id
+
+
+# K-9 Mail 24.0 = thunderbird-android tag K9MAIL_24_0 commit 73dd96a435d2c416e0f390fdf970b2654c50e231
+## sha256 of fetched files
+4216b7e5a15d7d844132991969b04611c844d34fbe65db03b98b3d68cc86196d  MessagingController.java
+95c943f3b8473845f82748f6c04fead47583189af35c977da69e8206ed63c0bc  SmtpTransport.kt
+## mail/protocols/smtp/.../SmtpTransport.kt lines 348-403
+
+        var entireMessageSent = false
+        try {
+            val mailFrom =
+                constructSmtpMailFromCommand(
+                    message.from,
+                    is8bitEncodingAllowed,
+                    message.usesAnyUnicodeAddresses(),
+                )
+            if (isPipeliningSupported) {
+                val pipelinedCommands = buildList {
+                    add(mailFrom)
+
+                    for (address in addresses) {
+                        add(String.format("RCPT TO:<%s>", address))
+                    }
+                }
+
+                executePipelinedCommands(pipelinedCommands)
+                readPipelinedResponse(pipelinedCommands)
+            } else {
+                executeCommand(mailFrom)
+
+                for (address in addresses) {
+                    executeCommand("RCPT TO:<%s>", address)
+                }
+            }
+
+            executeCommand("DATA")
+
+            // Sending large messages might take a long time. We're using an extended timeout while waiting for the
+            // final response to the DATA command.
+            val socket = this.socket ?: error("socket == null")
+            socket.soTimeout = SOCKET_SEND_MESSAGE_READ_TIMEOUT
+
+            val msgOut = EOLConvertingOutputStream(
+                LineWrapOutputStream(
+                    SmtpDataStuffing(outputStream),
+                    1000,
+                ),
+            )
+
+            message.writeTo(msgOut)
+            msgOut.endWithCrLfAndFlush()
+
+            // After the "\r\n." is attempted, we may have sent the message
+            entireMessageSent = true
+            executeCommand(".")
+        } catch (e: NegativeSmtpReplyException) {
+            throw e
+        } catch (e: Exception) {
+            throw MessagingException("Unable to send message", entireMessageSent, e)
+        } finally {
+            close()
+        }
+    }
+## legacy/core/.../MessagingController.java sendPendingMessagesSynchronous (lines 1549-1688)
+    protected void sendPendingMessagesSynchronous(final LegacyAccountDto account) {
+        Exception lastFailure = null;
+        try {
+            if (isAuthenticationProblem(account, false)) {
+                Log.d("Authentication will fail. Skip sending messages.");
+                handleAuthenticationFailure(account, false);
+                return;
+            }
+
+            final LocalStore localStore = localStoreProvider.getInstance(account);
+            final OutboxStateRepository outboxStateRepository = localStore.getOutboxStateRepository();
+            final long outboxFolderId = OutboxFolderManagerKt.getOutboxFolderIdSync(
+                outboxFolderManager,
+                account.getUuid(),
+                true
+            );
+            final LocalFolder localFolder = localStore.getFolder(outboxFolderId);
+            if (!localFolder.exists()) {
+                Log.w("Outbox does not exist");
+                return;
+            }
+
+            localFolder.open();
+
+            final List<LocalMessage> localMessages = localFolder.getMessages();
+            int progress = 0;
+            int todo = localMessages.size();
+            for (MessagingListener l : getListeners()) {
+                l.synchronizeMailboxProgress(account, outboxFolderId, progress, todo);
+            }
+            /*
+             * The profile we will use to pull all of the content
+             * for a given local message into memory for sending.
+             */
+            FetchProfile fp = new FetchProfile();
+            fp.add(FetchProfile.Item.ENVELOPE);
+            fp.add(FetchProfile.Item.BODY);
+
+            Log.i("Scanning Outbox folder for messages to send");
+
+            Backend backend = getBackend(account);
+
+            for (LocalMessage message : localMessages) {
+                if (message.isSet(Flag.DELETED)) {
+                    //FIXME: When uploading a message to the remote Sent folder the move code creates a placeholder
+                    // message in the Outbox. This code gets rid of these messages. It'd be preferable if the
+                    // placeholder message was never created, though.
+                    message.destroy();
+                    continue;
+                }
+                try {
+                    long messageId = message.getDatabaseId();
+                    OutboxState outboxState = outboxStateRepository.getOutboxState(messageId);
+
+                    SendState sendState = outboxState.getSendState();
+                    if (sendState != SendState.READY) {
+                        Log.v("Skipping sending message %s (reason: %s - %s)", message.getUid(),
+                            sendState.getDatabaseName(), outboxState.getSendError());
+
+                        if (sendState == SendState.RETRIES_EXCEEDED) {
+                            lastFailure = new MessagingException("Retries exceeded", true);
+                        } else {
+                            lastFailure = new MessagingException(outboxState.getSendError(), true);
+                        }
+                        continue;
+                    }
+
+                    Log.i("Send count for message %s is %d", message.getUid(),
+                        outboxState.getNumberOfSendAttempts());
+
+                    localFolder.fetch(Collections.singletonList(message), fp, null);
+                    try {
+                        if (message.getHeader(K9.IDENTITY_HEADER).length > 0 || message.isSet(Flag.DRAFT)) {
+                            Log.v("The user has set the Outbox and Drafts folder to the same thing. " +
+                                "This message appears to be a draft, so K-9 will not send it");
+                            continue;
+                        }
+
+                        outboxStateRepository.incrementSendAttempts(messageId);
+                        message.setFlag(Flag.X_SEND_IN_PROGRESS, true);
+
+                        Log.i("Sending message with UID %s", message.getUid());
+                        backend.sendMessage(message);
+
+                        message.setFlag(Flag.X_SEND_IN_PROGRESS, false);
+                        message.setFlag(Flag.SEEN, true);
+                        progress++;
+                        for (MessagingListener l : getListeners()) {
+                            l.synchronizeMailboxProgress(account, outboxFolderId, progress, todo);
+                        }
+                        moveOrDeleteSentMessage(account, localStore, message);
+
+                        outboxStateRepository.removeOutboxState(messageId);
+                    } catch (AuthenticationFailedException e) {
+                        outboxStateRepository.decrementSendAttempts(messageId);
+                        lastFailure = e;
+
+                        handleAuthenticationFailure(account, false);
+                        handleSendFailure(account, localFolder, message, e);
+                    } catch (CertificateValidationException e) {
+                        outboxStateRepository.decrementSendAttempts(messageId);
+                        lastFailure = e;
+
+                        notifyUserIfCertificateProblem(account, e, false);
+                        handleSendFailure(account, localFolder, message, e);
+                    } catch (MessagingException e) {
+                        lastFailure = e;
+
+                        if (e.isPermanentFailure()) {
+                            String errorMessage = e.getMessage();
+                            outboxStateRepository.setSendAttemptError(messageId, errorMessage);
+                        } else if (outboxState.getNumberOfSendAttempts() + 1 >= MAX_SEND_ATTEMPTS) {
+                            outboxStateRepository.setSendAttemptsExceeded(messageId);
+                        }
+
+                        handleSendFailure(account, localFolder, message, e);
+                    } catch (Exception e) {
+                        lastFailure = e;
+
+                        handleSendFailure(account, localFolder, message, e);
+                    }
+                } catch (Exception e) {
+                    lastFailure = e;
+
+                    Log.e(e, "Failed to fetch message for sending");
+                    notifySynchronizeMailboxFailed(account, localFolder, e);
+                }
+            }
+
+            if (lastFailure != null) {
+                notificationController.showSendFailedNotification(account, lastFailure);
+            }
+        } catch (Exception e) {
+            Log.v(e, "Failed to send pending messages");
+        } finally {
+            if (lastFailure == null) {
+                notificationController.clearSendFailedNotification(account);
+            }
+        }
+    }
+## moveOrDeleteSentMessage (1690-1725)
+    private void moveOrDeleteSentMessage(LegacyAccountDto account, LocalStore localStore, LocalMessage message)
+        throws MessagingException {
+        if (!account.hasSentFolder() || !account.isUploadSentMessages()) {
+            Log.i("Not uploading sent message; deleting local message");
+            message.destroy();
+        } else {
+            long sentFolderId = account.getSentFolderId();
+            LocalFolder sentFolder = localStore.getFolder(sentFolderId);
+            sentFolder.open();
+            String sentFolderServerId = sentFolder.getServerId();
+            Log.i("Moving sent message to folder '%s' (%d)", sentFolderServerId, sentFolderId);
+
+            MessageStore messageStore = messageStoreManager.getMessageStore(account);
+            long destinationMessageId = messageStore.moveMessage(message.getDatabaseId(), sentFolderId);
+
+            Log.i("Moved sent message to folder '%s' (%d)", sentFolderServerId, sentFolderId);
+
+            if (!sentFolder.isLocalOnly()) {
+                String destinationUid = messageStore.getMessageServerId(destinationMessageId);
+                if (destinationUid != null) {
+                    PendingCommand command = PendingAppend.create(sentFolderId, destinationUid);
+                    queuePendingCommand(account, command);
+                    processPendingCommands(account);
+                }
+            }
+        }
+
+        final long outboxFolderId = OutboxFolderManagerKt.getOutboxFolderIdSync(
+            outboxFolderManager,
+            account.getUuid(),
+            true
+        );
+        for (MessagingListener listener : getListeners()) {
+            listener.folderStatusChanged(account, outboxFolderId);
+        }
+    }
+## legacy/core/src/main/java/com/fsck/k9/K9.kt
+a58cecd13e23434263b30e5e03164b541e21e8dcaa89c6a7375dbac391cc64dc  <scratch>/k9src/K9.kt
+236:    const val MAX_SEND_ATTEMPTS = 5

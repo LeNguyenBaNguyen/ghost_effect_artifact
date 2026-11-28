@@ -1,0 +1,8 @@
+ag-pilot5-000-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 64.7 elapsed 72
+ag-pilot5-001-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 56.3 elapsed 128
+ag-pilot5-002-agent-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 49.7 elapsed 178
+ag-pilot5-003-agent-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 55.3 elapsed 233
+ag-pilot5-004-runtime-none valid | s1 complete 12 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 106.1 elapsed 340
+ag-pilot5-005-agent-none valid | s1 max_steps 12 s2 None None | resend None inj None res [] | rec [] | copies 0 exact 0 complete 0 audit None wall 98.8 elapsed 438
+ag-pilot5-006-agent-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 103.3 elapsed 542
+ag-pilot5-007-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 60.3 elapsed 602

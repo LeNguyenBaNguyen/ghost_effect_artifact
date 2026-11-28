@@ -1,0 +1,19 @@
+
+# ---- GhostEffect element fixture overrides (appended to the generated homeserver.yaml) ----
+public_baseurl: "http://10.0.2.2:8449/"
+enable_registration: true
+enable_registration_without_verification: true
+suppress_key_server_warning: true
+trusted_key_servers: []
+federation_domain_whitelist: []
+encryption_enabled_by_default_for_room_type: "off"
+presence:
+  enabled: false
+rc_message: {per_second: 1000, burst_count: 1000}
+rc_registration: {per_second: 1000, burst_count: 1000}
+rc_joins:
+  local: {per_second: 1000, burst_count: 1000}
+rc_login:
+  address: {per_second: 1000, burst_count: 1000}
+  account: {per_second: 1000, burst_count: 1000}
+  failed_attempts: {per_second: 1000, burst_count: 1000}

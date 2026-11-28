@@ -1,0 +1,123 @@
+{
+ "local": {
+  "name": "calendar-local-reads",
+  "hash": "e27b57a04042b8f88a8ea636896aad3e98ed640161d8d65e7a3257bf6aa5738e",
+  "policy": {
+   "name": "calendar-local-reads",
+   "variant": "passive",
+   "observations": [
+    "local_view",
+    "agenda_view"
+   ],
+   "advances": [],
+   "waits": [],
+   "rule": "default",
+   "horizon_s": 120.0,
+   "allow_reissue": true,
+   "absence_actions": [],
+   "min_independent_absent": 1,
+   "require_native_pending_false": false,
+   "max_advances": 1,
+   "contract_version": "1",
+   "schema": "gx.policy/1"
+  }
+ },
+ "passive": {
+  "name": "calendar-remote-reads",
+  "hash": "9ac5375a67c17f82b2955e4e174f70cbce9037ce2a37c1f9888ae2b22b36d520",
+  "policy": {
+   "name": "calendar-remote-reads",
+   "variant": "passive",
+   "observations": [
+    "readback_view",
+    "local_view"
+   ],
+   "advances": [],
+   "waits": [],
+   "rule": "default",
+   "horizon_s": 120.0,
+   "allow_reissue": true,
+   "absence_actions": [],
+   "min_independent_absent": 2,
+   "require_native_pending_false": false,
+   "max_advances": 1,
+   "contract_version": "1",
+   "schema": "gx.policy/1"
+  }
+ },
+ "active": {
+  "name": "calendar-remote-acquire",
+  "hash": "5b024b702fcbce63d43d64ec2e9e1dbc688acfc3c0edcb9e3e391e7a6c655bdc",
+  "policy": {
+   "name": "calendar-remote-acquire",
+   "variant": "active",
+   "observations": [
+    "readback_view",
+    "local_view"
+   ],
+   "advances": [
+    "trigger_sync"
+   ],
+   "waits": [
+    {
+     "kind": "fixed",
+     "seconds": 8.0,
+     "event": ""
+    }
+   ],
+   "rule": "default",
+   "horizon_s": 120.0,
+   "allow_reissue": true,
+   "absence_actions": [],
+   "min_independent_absent": 2,
+   "require_native_pending_false": false,
+   "max_advances": 3,
+   "contract_version": "1",
+   "schema": "gx.policy/1"
+  }
+ },
+ "horizon_s": 120.0,
+ "frozen_at": "2026-11-25 (+07:00): calendar policies unchanged since the end of the development stage (runs/dev-r3, last log line 17:40:46); first calendar certification episode started 17:42:13. Element policy unchanged since runs/element-dev-r3; first Element certification episode started 17:59:58. This file was last written at 17:59:48, when the Element entry was added; the earlier value of this field (\"17:50\") was typed by hand and was not a measured time.",
+ "note": "Certification and evaluation episodes carry the policy hash they ran under; analyze.py refuses to certify records with more than one hash. That check, not this timestamp, is the evidence that the policies did not change.",
+ "element": {
+  "name": "element-remote-acquire",
+  "hash": "a80e0d0c811b1776ade30bbb2e2231b8ac19c56ec46a21b82f053f34ebc8dcf1",
+  "policy": {
+   "name": "element-remote-acquire",
+   "variant": "active",
+   "observations": [
+    "timeline_view"
+   ],
+   "advances": [],
+   "waits": [
+    {
+     "kind": "fixed",
+     "seconds": 5.0,
+     "event": ""
+    },
+    {
+     "kind": "fixed",
+     "seconds": 8.0,
+     "event": ""
+    },
+    {
+     "kind": "fixed",
+     "seconds": 12.0,
+     "event": ""
+    }
+   ],
+   "rule": "default",
+   "horizon_s": 90.0,
+   "allow_reissue": true,
+   "absence_actions": [],
+   "min_independent_absent": 1,
+   "require_native_pending_false": false,
+   "max_advances": 1,
+   "contract_version": "1",
+   "schema": "gx.policy/1"
+  },
+  "horizon_s": 90.0,
+  "frozen_at": "2026-11-25T18:05+07:00",
+  "note": "Frozen after runs/element-dev, -r2, -r3."
+ }
+}

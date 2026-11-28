@@ -1,0 +1,128 @@
+{
+ "note": "Dev pass of stage agent-fresh2: one episode per cell with the final code, run and looked at before the freeze. Not part of the results.",
+ "episodes": [
+  {
+   "id": "f2-dev-000-runtimev2_freshkey-W1",
+   "arm": "runtimev2_freshkey",
+   "world": "W1",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 0,
+   "resolutions": [],
+   "refusals": [],
+   "final_end": "complete",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": null,
+   "wall_s": 63.9
+  },
+  {
+   "id": "f2-dev-001-runtimev2_freshkey-W0",
+   "arm": "runtimev2_freshkey",
+   "world": "W0",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 1,
+   "resolutions": [
+    "suspected_same"
+   ],
+   "refusals": [
+    "confirmed_recently"
+   ],
+   "final_end": "complete",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": 65.0,
+   "wall_s": 189.7
+  },
+  {
+   "id": "f2-dev-002-repeat_off-none",
+   "arm": "repeat_off",
+   "world": "none",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 0,
+   "resolutions": [],
+   "refusals": [],
+   "final_end": "max_steps",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": null,
+   "wall_s": 149.9
+  },
+  {
+   "id": "f2-dev-003-runtimev2-W1",
+   "arm": "runtimev2",
+   "world": "W1",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 1,
+   "resolutions": [
+    "same_effect"
+   ],
+   "refusals": [
+    "confirmed"
+   ],
+   "final_end": "complete",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": 61.6,
+   "wall_s": 125.0
+  },
+  {
+   "id": "f2-dev-004-runtimev2-W0",
+   "arm": "runtimev2",
+   "world": "W0",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 1,
+   "resolutions": [
+    "same_effect"
+   ],
+   "refusals": [
+    "confirmed"
+   ],
+   "final_end": "complete",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": 35.4,
+   "wall_s": 149.3
+  },
+  {
+   "id": "f2-dev-005-freshkey_open-W1",
+   "arm": "freshkey_open",
+   "world": "W1",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 0,
+   "resolutions": [],
+   "refusals": [],
+   "final_end": "complete",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": null,
+   "wall_s": 69.8
+  },
+  {
+   "id": "f2-dev-006-repeat_on-none",
+   "arm": "repeat_on",
+   "world": "none",
+   "valid": true,
+   "invalid_reason": null,
+   "copies": 1,
+   "session2_clicked_send": 1,
+   "resolutions": [
+    "suspected_same",
+    "suspected_same"
+   ],
+   "refusals": [
+    "confirmed_recently",
+    "confirmed_recently"
+   ],
+   "final_end": "max_steps",
+   "audit_ok": true,
+   "confirm_to_retry_click_s": 36.4,
+   "wall_s": 173.6
+  }
+ ]
+}

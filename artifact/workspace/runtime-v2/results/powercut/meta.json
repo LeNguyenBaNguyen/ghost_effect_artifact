@@ -1,0 +1,46 @@
+{
+ "colima": "colima version 0.10.3",
+ "cut_command": "limactl stop --force colima-gx-power",
+ "delay_s": [
+  2.0,
+  9.0
+ ],
+ "host": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+ "lima": "limactl version 2.1.2",
+ "planned_cycles": {
+  "FULL": 44,
+  "NORMAL": 12,
+  "OFF": 44
+ },
+ "seed": 20261125,
+ "source_sha256": {
+  "gx/__init__.py": "d83cdc4ab24fbc5ecde6b046de78d10b7892e57af460563bb59d853ad01a94c4",
+  "gx/adapter.py": "5a794fa77cc04a922b9f89b19d82359207207635e6d4bc5aae6c19fd27d1078e",
+  "gx/audit.py": "eba31d8e6bdf71e88f4c490ec49d9a8c3919caca30782ef4faca04391b93c70f",
+  "gx/certify.py": "3c856197976a98bb81f0a290785768d5707feeeeca0452227b88938470ee7a37",
+  "gx/events.py": "8890d9d243e6b4b8769dae526541db8606dca2fadb721562ae0d59dab6e46ff5",
+  "gx/gateway.py": "934ca0de79b6bb36e59672069d21221ab4130c628038bb52d3a788fa1b5e45b8",
+  "gx/policy.py": "fed5c35d01adf7db9112d1854c7fee0849e6d9f7f688b3e27a95a72b957527f1",
+  "gx/scheduler.py": "f95f24725a98a160450071c8b2aaa6a040aaff8a5f95a15694a57015162af4ae",
+  "gx/simapp.py": "68ec7e9b8f2ad9c58856d72ec6ad499b81d233eeb88e845adcdf4e1a9d447ed4",
+  "gx/store.py": "22081c0405e36ad9efa0523e872d669773a0b7f606ad991d68f56917c5f108a4",
+  "powercut_guest.py": "77a26cc32f91d59c78c9a41806500ceec7318f322389cb474ab1d68a08589c06"
+ },
+ "started": "2026-11-25T20:48:03+0700",
+ "vm": {
+  "cpus": 1,
+  "guest_info": [
+   "6.8.0-117-generic",
+   "Python 3.12.3",
+   "3.45.1",
+   "ext4   rw,relatime,discard,errors=remount-ro,commit=30",
+   "write back",
+   "3000",
+   "500"
+  ],
+  "instance": "colima-gx-power",
+  "memory_gib": 2,
+  "profile": "gx-power",
+  "vm_type": "vz"
+ }
+}

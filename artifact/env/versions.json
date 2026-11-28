@@ -1,0 +1,45 @@
+{
+  "host": {
+    "machine": "one Apple-silicon Mac (arm64, 18 CPU cores, 64 GB RAM)",
+    "os": "macOS 26.5.2 (arm64)",
+    "python": "3.15.2 (standard library only for the runtime, harness and analysis)",
+    "sqlite": "3.54.1 (the Python sqlite3 module of the runs, see runtime*/results/*.json 'environment')",
+    "java": "OpenJDK 21 (Homebrew openjdk@21), for the Android command-line tools"
+  },
+  "android": {
+    "api_level": 33,
+    "android_version": "13",
+    "abi": "arm64-v8a",
+    "system_image": "system-images;android-33;google_apis;arm64-v8a revision 17 (https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-33_r17.zip)",
+    "emulator": "37.3.10 (emulator-darwin_aarch64-16970787.zip, sha1 in sdk-lock.json)",
+    "platform_tools": "37.0.3 (adb)",
+    "cmdline_tools": "23.0 (commandlinetools-mac_arm64-16111833)",
+    "platform": "android-33, build-tools 33.0.2",
+    "avd": "five AVDs GX_reframe_A..E, device profile pixel_6, 4 GB RAM, 4 cores; configuration in avd/config.ini; started with -no-snapshot -no-boot-anim -no-window -gpu swiftshader_indirect -no-audio",
+    "acceleration": "Apple Hypervisor.framework (default on Apple silicon)"
+  },
+  "apps": {
+    "etar": {"version": "1.0.57", "package": "ws.xsoh.etar", "apk": "ws.xsoh.etar_57.apk", "url": "https://f-droid.org/repo/ws.xsoh.etar_57.apk", "sha256": "dae01d93c8920aa63845868db2190bcc4aa6ff8410b1289de1ce27b1bb89c599", "bytes": 9226697, "license": "GPL-3.0 (upstream)"},
+    "davx5": {"version": "4.5.21-ose", "package": "at.bitfire.davdroid", "apk": "at.bitfire.davdroid_405210002.apk", "url": "https://f-droid.org/repo/at.bitfire.davdroid_405210002.apk", "sha256": "41cf9832d97c31e3fc694e5c66b38990dec3312936cc336141714db07259081b", "bytes": 17917704, "license": "GPL-3.0 (upstream)"},
+    "element": {"version": "1.6.62 (Element Classic, F-Droid arm64 build, versionCode 40106622)", "package": "im.vector.app", "apk": "im.vector.app_40106622.apk", "url": "https://f-droid.org/repo/im.vector.app_40106622.apk", "sha256": "ff73751599211c709c1e691d1a2b7412df0bab979ffbe8ff0d4b7f31c6a444c9", "bytes": 72422482, "license": "AGPL-3.0 (upstream element-hq/element-android; check the F-Droid metadata)"}
+  },
+  "servers": {
+    "radicale": "3.9.0 in a Python virtual environment (radicale/requirements.txt), one instance per calendar rig, authentication off, synthetic user alice",
+    "synapse": "matrixdotorg/synapse:v1.119.0, digest sha256:a18c25d7c80a226905943483840d143c7d1f7fc6c95d5911d41a5e6567971e7c, server name gx.test, overrides in synapse/overrides.yaml, run in Docker inside a Colima VM",
+    "fault_proxies": "workspace/legacy/testbed/faultproxy.py (calendar, via workspace/calendar/backend3.py) and workspace/element/faultproxy.py (Element)"
+  },
+  "models": {
+    "server": "Ollama: 0.30.8 for the first agent study (local, http://127.0.0.1:11434); 0.40.18 on a remote GPU machine for the four-model and calendar studies (reached as http://127.0.0.1:11435 through an SSH tunnel)",
+    "first_agent_study_and_rule2c": "qwen2.5:14b (Q4_K_M, digest 7cdf5a01...), temperature 0, seed 20261125, num_ctx 8192, num_predict 256 (models/model-first-agent-study.json)",
+    "four_model_study": "qwen2.5:14b-instruct-q4_K_M, qwen2.5:32b, gemma3:27b, gpt-oss:20b at temperature 0.7, one seed per session (models/MODELS-agent-models.json, with digests)",
+    "calendar_agent_study": "qwen2.5:14b-instruct-q4_K_M and gemma3:27b (choice rule: workspace/runs/agent-cal-MODEL-CHOICE.json)",
+    "api_keys": "none; all models are open-weight models served by Ollama"
+  },
+  "earlier_measurements_appendix_c": {
+    "note": "Archived results only (prior/results). The rig that produced them is not part of this artifact.",
+    "element": "1.6.62 against Synapse 1.164.2",
+    "k9": "K-9 Mail 24.0 against GreenMail 2.1.2",
+    "calendar": "Etar with DAVx5 against Radicale",
+    "agent": "AndroidWorld M3A and T3A with Qwen2.5-VL-7B-Instruct"
+  }
+}

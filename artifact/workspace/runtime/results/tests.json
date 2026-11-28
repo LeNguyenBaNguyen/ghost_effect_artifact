@@ -1,0 +1,9 @@
+{
+ "command": "python3 -m unittest discover -s tests -v",
+ "ok": true,
+ "ran": 118,
+ "returncode": 0,
+ "tail": "OK",
+ "unittest_seconds": 2.413,
+ "wall_seconds": 2.47
+}

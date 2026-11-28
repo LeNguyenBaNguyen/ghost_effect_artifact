@@ -1,0 +1,11 @@
+one interruption: 1095 trials, 0 with a violation (22s)
+second interruption: 9867 trials, 0 with a violation (287s)
+lifecycle scripts, one interruption: 2504 trials, 0 with a violation (339s)
+lifecycle scripts, second interruption (sample of 63755 pairs): 10000 trials, 0 with a violation (642s)
+SIGKILL at a hook (488 killed): 488 trials, 0 with a violation (689s)
+SIGKILL with a lifecycle script (382 killed): 382 trials, 0 with a violation (726s)
+SIGKILL twice with a lifecycle script (56 killed twice): 56 trials, 0 with a violation (736s)
+SIGKILL twice (130 killed twice): 130 trials, 0 with a violation (757s)
+SIGKILL at a random time, dispatch-only workload (55 killed): 60 trials, 0 with a violation (772s)
+SIGKILL at a random time, mixed workload (1566 kills landed in 400 chains): 400 trials, 0 with a violation (1092s)
+{"all_kill_trials": {"trials": 26148, "trials_with_violation": 0, "at_hooks_in_process": 23466, "at_hooks_sigkill": 1056, "random_time_sigkill": 1626, "max_taps_per_permit": 1}, "mixed_by_phase": {"open": {"kills": 22, "with_violation": 0}, "recover": {"kills": 268, "with_violation": 0}, "dispatch": {"kills": 466, "with_violation": 0}, "policy": {"kills": 600, "with_violation": 0}, "scheduler": {"kills": 166, "with_violation": 0}, "user": {"kills": 18, "with_violation": 0}, "done": {"kills": 26, "with_violation": 0}}, "wall_seconds": 1093.0}

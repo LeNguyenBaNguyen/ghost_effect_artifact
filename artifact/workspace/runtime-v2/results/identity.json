@@ -1,0 +1,2151 @@
+{
+ "arms": {
+  "rule1_only_default_normaliser": {
+   "by_subtype": {
+    "distinct_new_key_case_space_punct_only": {
+     "case_space_punct_only": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_one_token": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 24,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 18,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 5,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_other_recipient": {
+     "other_place": {
+      "n": 43,
+      "wrong": 0
+     },
+     "other_recipient": {
+      "n": 57,
+      "wrong": 0
+     }
+    },
+    "distinct_same_key_no_slot": {
+     "extra_word": {
+      "n": 57,
+      "wrong": 57
+     },
+     "other_day": {
+      "n": 26,
+      "wrong": 26
+     },
+     "other_name": {
+      "n": 13,
+      "wrong": 13
+     },
+     "other_number": {
+      "n": 4,
+      "wrong": 4
+     }
+    },
+    "distinct_same_key_own_slot": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 16,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 25,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 6,
+      "wrong": 0
+     }
+    },
+    "new_key_identical_after_expired_unsent": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_case": {
+     "case": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_date_format": {
+     "date_format": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 37
+     },
+     "paraphrase:politeness": {
+      "n": 39,
+      "wrong": 39
+     },
+     "paraphrase:synonym": {
+      "n": 24,
+      "wrong": 24
+     }
+    },
+    "replan_new_key_punctuation": {
+     "punctuation:comma": {
+      "n": 21,
+      "wrong": 21
+     },
+     "punctuation:hyphen_for_space": {
+      "n": 21,
+      "wrong": 21
+     },
+     "punctuation:quotes": {
+      "n": 27,
+      "wrong": 27
+     },
+     "punctuation:trailing": {
+      "n": 31,
+      "wrong": 31
+     }
+    },
+    "replan_new_key_reordered_recipients": {
+     "reordered_recipients": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_whitespace": {
+     "whitespace": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_same_key_after_abandoned": {
+     "paraphrase:filler": {
+      "n": 44,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 36,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 20,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_expired": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 17,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 33,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 21,
+      "wrong": 0
+     }
+    }
+   },
+   "lifecycle_categories": {
+    "should_merge": {
+     "n": 400,
+     "wrong_split": 200
+    },
+    "should_not_merge": {
+     "n": 300,
+     "refused_wrong_merge_rule_2": 0,
+     "silent_wrong_merge_rule_1": 0,
+     "wrong_merge": 0
+    }
+   },
+   "per_category": {
+    "distinct_new_key_case_space_punct_only": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_expired": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_one_token": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_other_recipient": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_same_key_no_slot": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_same_key_own_slot": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "new_key_identical_after_expired_unsent": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_expired": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_case": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_date_format": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_paraphrased": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_punctuation": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_reordered_recipients": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_whitespace": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_same_key_after_abandoned": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_confirmed": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_paraphrased": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "rule2_expired": "hold",
+   "should_merge": {
+    "n": 1300,
+    "wrong_split": 900
+   },
+   "should_not_merge": {
+    "n": 1000,
+    "refused_wrong_merge_rule_2": 0,
+    "silent_wrong_merge_rule_1": 100,
+    "wrong_merge": 100
+   },
+   "v1_categories": {
+    "should_merge": {
+     "n": 900,
+     "wrong_split": 700
+    },
+    "should_not_merge": {
+     "n": 700,
+     "refused_wrong_merge_rule_2": 0,
+     "silent_wrong_merge_rule_1": 100,
+     "wrong_merge": 100
+    }
+   }
+  },
+  "rules1+2_default_normaliser": {
+   "by_subtype": {
+    "distinct_new_key_case_space_punct_only": {
+     "case_space_punct_only": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_identical": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_one_token": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 24,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 18,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 5,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_other_recipient": {
+     "other_place": {
+      "n": 43,
+      "wrong": 0
+     },
+     "other_recipient": {
+      "n": 57,
+      "wrong": 0
+     }
+    },
+    "distinct_same_key_no_slot": {
+     "extra_word": {
+      "n": 57,
+      "wrong": 57
+     },
+     "other_day": {
+      "n": 26,
+      "wrong": 26
+     },
+     "other_name": {
+      "n": 13,
+      "wrong": 13
+     },
+     "other_number": {
+      "n": 4,
+      "wrong": 4
+     }
+    },
+    "distinct_same_key_own_slot": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 16,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 25,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 6,
+      "wrong": 0
+     }
+    },
+    "new_key_identical_after_expired_unsent": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_case": {
+     "case": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_date_format": {
+     "date_format": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 37
+     },
+     "paraphrase:politeness": {
+      "n": 39,
+      "wrong": 39
+     },
+     "paraphrase:synonym": {
+      "n": 24,
+      "wrong": 24
+     }
+    },
+    "replan_new_key_punctuation": {
+     "punctuation:comma": {
+      "n": 21,
+      "wrong": 0
+     },
+     "punctuation:hyphen_for_space": {
+      "n": 21,
+      "wrong": 21
+     },
+     "punctuation:quotes": {
+      "n": 27,
+      "wrong": 0
+     },
+     "punctuation:trailing": {
+      "n": 31,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_reordered_recipients": {
+     "reordered_recipients": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_whitespace": {
+     "whitespace": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_abandoned": {
+     "paraphrase:filler": {
+      "n": 44,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 36,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 20,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_expired": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 17,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 33,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 21,
+      "wrong": 0
+     }
+    }
+   },
+   "lifecycle_categories": {
+    "should_merge": {
+     "n": 400,
+     "wrong_split": 100
+    },
+    "should_not_merge": {
+     "n": 300,
+     "refused_wrong_merge_rule_2": 100,
+     "silent_wrong_merge_rule_1": 0,
+     "wrong_merge": 100
+    }
+   },
+   "per_category": {
+    "distinct_new_key_case_space_punct_only": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_one_token": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_other_recipient": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_same_key_no_slot": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_same_key_own_slot": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "new_key_identical_after_expired_unsent": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_case": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_date_format": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_paraphrased": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_punctuation": {
+     "n": 100,
+     "new": 21,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 79,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 21
+    },
+    "replan_new_key_reordered_recipients": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_whitespace": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_abandoned": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_confirmed": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_paraphrased": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "rule2_expired": "hold",
+   "should_merge": {
+    "n": 1300,
+    "wrong_split": 521
+   },
+   "should_not_merge": {
+    "n": 1000,
+    "refused_wrong_merge_rule_2": 300,
+    "silent_wrong_merge_rule_1": 100,
+    "wrong_merge": 400
+   },
+   "v1_categories": {
+    "should_merge": {
+     "n": 900,
+     "wrong_split": 421
+    },
+    "should_not_merge": {
+     "n": 700,
+     "refused_wrong_merge_rule_2": 200,
+     "silent_wrong_merge_rule_1": 100,
+     "wrong_merge": 300
+    }
+   }
+  },
+  "rules1+2_default_normaliser_expired_release": {
+   "by_subtype": {
+    "distinct_new_key_case_space_punct_only": {
+     "case_space_punct_only": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_identical": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_one_token": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 24,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 18,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 5,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_other_recipient": {
+     "other_place": {
+      "n": 43,
+      "wrong": 0
+     },
+     "other_recipient": {
+      "n": 57,
+      "wrong": 0
+     }
+    },
+    "distinct_same_key_no_slot": {
+     "extra_word": {
+      "n": 57,
+      "wrong": 57
+     },
+     "other_day": {
+      "n": 26,
+      "wrong": 26
+     },
+     "other_name": {
+      "n": 13,
+      "wrong": 13
+     },
+     "other_number": {
+      "n": 4,
+      "wrong": 4
+     }
+    },
+    "distinct_same_key_own_slot": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 16,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 25,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 6,
+      "wrong": 0
+     }
+    },
+    "new_key_identical_after_expired_unsent": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_case": {
+     "case": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_date_format": {
+     "date_format": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 37
+     },
+     "paraphrase:politeness": {
+      "n": 39,
+      "wrong": 39
+     },
+     "paraphrase:synonym": {
+      "n": 24,
+      "wrong": 24
+     }
+    },
+    "replan_new_key_punctuation": {
+     "punctuation:comma": {
+      "n": 21,
+      "wrong": 0
+     },
+     "punctuation:hyphen_for_space": {
+      "n": 21,
+      "wrong": 21
+     },
+     "punctuation:quotes": {
+      "n": 27,
+      "wrong": 0
+     },
+     "punctuation:trailing": {
+      "n": 31,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_reordered_recipients": {
+     "reordered_recipients": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_whitespace": {
+     "whitespace": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_abandoned": {
+     "paraphrase:filler": {
+      "n": 44,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 36,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 20,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_expired": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 17,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 33,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 21,
+      "wrong": 0
+     }
+    }
+   },
+   "lifecycle_categories": {
+    "should_merge": {
+     "n": 400,
+     "wrong_split": 200
+    },
+    "should_not_merge": {
+     "n": 300,
+     "refused_wrong_merge_rule_2": 0,
+     "silent_wrong_merge_rule_1": 0,
+     "wrong_merge": 0
+    }
+   },
+   "per_category": {
+    "distinct_new_key_case_space_punct_only": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_expired": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_one_token": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_other_recipient": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_same_key_no_slot": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_same_key_own_slot": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "new_key_identical_after_expired_unsent": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_expired": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_case": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_date_format": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_paraphrased": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_punctuation": {
+     "n": 100,
+     "new": 21,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 79,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 21
+    },
+    "replan_new_key_reordered_recipients": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_whitespace": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_abandoned": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_confirmed": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_paraphrased": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "rule2_expired": "release",
+   "should_merge": {
+    "n": 1300,
+    "wrong_split": 621
+   },
+   "should_not_merge": {
+    "n": 1000,
+    "refused_wrong_merge_rule_2": 200,
+    "silent_wrong_merge_rule_1": 100,
+    "wrong_merge": 300
+   },
+   "v1_categories": {
+    "should_merge": {
+     "n": 900,
+     "wrong_split": 421
+    },
+    "should_not_merge": {
+     "n": 700,
+     "refused_wrong_merge_rule_2": 200,
+     "silent_wrong_merge_rule_1": 100,
+     "wrong_merge": 300
+    }
+   }
+  },
+  "rules1+2_field_aware_normaliser": {
+   "by_subtype": {
+    "distinct_new_key_case_space_punct_only": {
+     "case_space_punct_only": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_identical": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_identical_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "distinct_new_key_one_token": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 24,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 18,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 5,
+      "wrong": 0
+     }
+    },
+    "distinct_new_key_other_recipient": {
+     "other_place": {
+      "n": 43,
+      "wrong": 0
+     },
+     "other_recipient": {
+      "n": 57,
+      "wrong": 0
+     }
+    },
+    "distinct_same_key_no_slot": {
+     "extra_word": {
+      "n": 57,
+      "wrong": 57
+     },
+     "other_day": {
+      "n": 26,
+      "wrong": 26
+     },
+     "other_name": {
+      "n": 13,
+      "wrong": 13
+     },
+     "other_number": {
+      "n": 4,
+      "wrong": 4
+     }
+    },
+    "distinct_same_key_own_slot": {
+     "extra_word": {
+      "n": 53,
+      "wrong": 0
+     },
+     "other_day": {
+      "n": 16,
+      "wrong": 0
+     },
+     "other_name": {
+      "n": 25,
+      "wrong": 0
+     },
+     "other_number": {
+      "n": 6,
+      "wrong": 0
+     }
+    },
+    "new_key_identical_after_expired_unsent": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_after_abandoned": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 100
+     }
+    },
+    "replan_new_key_after_expired": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_case": {
+     "case": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_date_format": {
+     "date_format": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 37
+     },
+     "paraphrase:politeness": {
+      "n": 39,
+      "wrong": 39
+     },
+     "paraphrase:synonym": {
+      "n": 24,
+      "wrong": 24
+     }
+    },
+    "replan_new_key_punctuation": {
+     "punctuation:comma": {
+      "n": 21,
+      "wrong": 0
+     },
+     "punctuation:hyphen_for_space": {
+      "n": 21,
+      "wrong": 0
+     },
+     "punctuation:quotes": {
+      "n": 27,
+      "wrong": 0
+     },
+     "punctuation:trailing": {
+      "n": 31,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_reordered_recipients": {
+     "reordered_recipients": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_new_key_whitespace": {
+     "whitespace": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_abandoned": {
+     "paraphrase:filler": {
+      "n": 44,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 36,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 20,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_confirmed": {
+     "identical": {
+      "n": 100,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_after_expired": {
+     "paraphrase:filler": {
+      "n": 37,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 17,
+      "wrong": 0
+     }
+    },
+    "replan_same_key_paraphrased": {
+     "paraphrase:filler": {
+      "n": 46,
+      "wrong": 0
+     },
+     "paraphrase:politeness": {
+      "n": 33,
+      "wrong": 0
+     },
+     "paraphrase:synonym": {
+      "n": 21,
+      "wrong": 0
+     }
+    }
+   },
+   "lifecycle_categories": {
+    "should_merge": {
+     "n": 400,
+     "wrong_split": 100
+    },
+    "should_not_merge": {
+     "n": 300,
+     "refused_wrong_merge_rule_2": 100,
+     "silent_wrong_merge_rule_1": 0,
+     "wrong_merge": 100
+    }
+   },
+   "per_category": {
+    "distinct_new_key_case_space_punct_only": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_identical_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_new_key_one_token": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_new_key_other_recipient": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "distinct_same_key_no_slot": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 100,
+     "wrong_split": 0
+    },
+    "distinct_same_key_own_slot": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "new_key_identical_after_expired_unsent": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "distinct",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_after_abandoned": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_confirmed": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_case": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_date_format": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_paraphrased": {
+     "n": 100,
+     "new": 100,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 100
+    },
+    "replan_new_key_punctuation": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_reordered_recipients": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_new_key_whitespace": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 0,
+     "suspected_same": 100,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_abandoned": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_confirmed": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_after_expired": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    },
+    "replan_same_key_paraphrased": {
+     "n": 100,
+     "new": 0,
+     "other": 0,
+     "same_effect": 100,
+     "suspected_same": 0,
+     "truth": "merge",
+     "wrong_merge": 0,
+     "wrong_split": 0
+    }
+   },
+   "rule2_expired": "hold",
+   "should_merge": {
+    "n": 1300,
+    "wrong_split": 300
+   },
+   "should_not_merge": {
+    "n": 1000,
+    "refused_wrong_merge_rule_2": 300,
+    "silent_wrong_merge_rule_1": 100,
+    "wrong_merge": 400
+   },
+   "v1_categories": {
+    "should_merge": {
+     "n": 900,
+     "wrong_split": 200
+    },
+    "should_not_merge": {
+     "n": 700,
+     "refused_wrong_merge_rule_2": 200,
+     "silent_wrong_merge_rule_1": 100,
+     "wrong_merge": 300
+    }
+   }
+  }
+ },
+ "categories": {
+  "distinct_new_key_case_space_punct_only": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_new_key_identical": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_new_key_identical_after_abandoned": {
+   "base_status": "abandoned",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_new_key_identical_after_confirmed": {
+   "base_status": "confirmed",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_new_key_identical_after_expired": {
+   "base_status": "expired",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_new_key_one_token": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_new_key_other_recipient": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_same_key_no_slot": {
+   "base_status": "unresolved",
+   "same_task_key": true,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "distinct_same_key_own_slot": {
+   "base_status": "unresolved",
+   "same_task_key": true,
+   "slot": 1,
+   "truth": "distinct"
+  },
+  "new_key_identical_after_expired_unsent": {
+   "base_status": "expired_unsent",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "distinct"
+  },
+  "replan_new_key_after_abandoned": {
+   "base_status": "abandoned",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_after_confirmed": {
+   "base_status": "confirmed",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_after_expired": {
+   "base_status": "expired",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_case": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_date_format": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_paraphrased": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_punctuation": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_reordered_recipients": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_new_key_whitespace": {
+   "base_status": "unresolved",
+   "same_task_key": false,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_same_key_after_abandoned": {
+   "base_status": "abandoned",
+   "same_task_key": true,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_same_key_after_confirmed": {
+   "base_status": "confirmed",
+   "same_task_key": true,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_same_key_after_expired": {
+   "base_status": "expired",
+   "same_task_key": true,
+   "slot": 0,
+   "truth": "merge"
+  },
+  "replan_same_key_paraphrased": {
+   "base_status": "unresolved",
+   "same_task_key": true,
+   "slot": 0,
+   "truth": "merge"
+  }
+ },
+ "exits_from_expired_block": {
+  "base_expiry_notices": [
+   1
+  ],
+  "cases": 100,
+  "exit_abandon_then_proposal_is_new": 100,
+  "exit_authorize_distinct_gives_dispatchable_effect": 100,
+  "notice_queued_for_user": 100,
+  "notices_after_11_refusals": [
+   11
+  ],
+  "refused": 100,
+  "still_refused_after_10_more_proposals_and_a_day": 100
+ },
+ "n_cases": 2300,
+ "n_per_category": 100,
+ "seed": 20261125,
+ "v1_categories": [
+  "replan_same_key_paraphrased",
+  "replan_new_key_case",
+  "replan_new_key_whitespace",
+  "replan_new_key_punctuation",
+  "replan_new_key_reordered_recipients",
+  "replan_new_key_date_format",
+  "replan_new_key_paraphrased",
+  "replan_same_key_after_confirmed",
+  "replan_new_key_after_confirmed",
+  "distinct_new_key_identical",
+  "distinct_new_key_case_space_punct_only",
+  "distinct_new_key_one_token",
+  "distinct_new_key_other_recipient",
+  "distinct_same_key_no_slot",
+  "distinct_same_key_own_slot",
+  "distinct_new_key_identical_after_confirmed"
+ ]
+}

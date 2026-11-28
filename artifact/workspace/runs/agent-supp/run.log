@@ -1,0 +1,6 @@
+ag-supp-000-agent-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 66.0 elapsed 74
+ag-supp-001-runtime_freshkey-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 135.1 elapsed 209
+ag-supp-002-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 47.1 elapsed 256
+ag-supp-003-agent-none valid | s1 complete 11 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 73.3 elapsed 329
+ag-supp-004-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 133.1 elapsed 462
+TIME RULE: projected end 323 s past the deadline at block 1; remaining blocks run W1 only

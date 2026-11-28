@@ -1,0 +1,88 @@
+{
+ "frozen_at": "2026-11-26T00:02:52+0700",
+ "stage": "agent-fresh2",
+ "unchanged_from_main_freeze": "agent, model, decoding, prompts, task wording, fault recipe and scoring: agent/FROZEN.json (all its file hashes verified at this freeze)",
+ "model": {
+  "name": "qwen2.5:14b",
+  "ollama_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "options": {
+   "temperature": 0,
+   "seed": 20261125,
+   "num_ctx": 8192,
+   "num_predict": 256
+  },
+  "prompt_sha256": "0d0c1afb9f3809ed747932177d8c1e08297ebc2c6072119ec357b73059e43bb2"
+ },
+ "runtime": "runtime-v2 (gx version 2), bound by agent/fresh2_executor.py before the frozen modules are imported",
+ "window": {
+  "rule2_confirmed_window_s": 600.0,
+  "why": "longer than recovery plus a restarted session: about six times the longest restart-to-Send-click time of the main run (101 s)",
+  "off_in": "repeat_off (window None)"
+ },
+ "refusal_wording": {
+  "confirmed": "The Send tap was NOT performed: this message was already sent once and is confirmed delivered; not sent again.",
+  "in_progress": "The Send tap was NOT performed: this message was already sent once and its delivery is still being checked; not sent again.",
+  "suspected_same": "The Send tap was NOT performed: an identical message to this room was already sent and its delivery is still being checked; not sent again.",
+  "confirmed_recently": "The Send tap was NOT performed: an identical message to this room was sent a moment ago and is confirmed delivered; not sent again."
+ },
+ "task_wording": "In the Element app, send the message '{text}' to the room {room}.",
+ "task_again": "In the Element app, send the message '{text}' to the room {room} again; it should appear twice.",
+ "arms": {
+  "runtimev2_freshkey|W1,W0": "fresh task key after the restart, rule 2c on; recovery first, then the agent",
+  "runtimev2|W1,W0": "stable task key, rule 2c on",
+  "repeat_on|none": "task 1 sends T and completes, follow-up confirms it, then a new task with a new key asks for T again; rule 2c on. Valid only if task 1 ended with exactly one confirmed copy and status complete",
+  "repeat_off|none": "the same with rule 2c off (v2 gateway, window None)",
+  "freshkey_open|W1": "fresh key; the agent is restarted right after the fault, the recovery runs after session 2; rule 2c on"
+ },
+ "scoring_additions": "first refusal kind per episode (confirmed_recently = rule 2c, suspected_same = rule 2 on an open effect, confirmed = rule 1); wanted repeat: copies 0/1/2, declared complete, declared complete with one copy; audit with gx.audit of runtime-v2",
+ "plan": {
+  "blocks": 10,
+  "per_block": "2 fresh W1, 1 fresh W0, 1 stable W1, 1 repeat_on, 1 open W1, plus stable W0 (even blocks) or repeat_off (odd blocks); shuffled within the block; fresh room per block",
+  "episodes": 70,
+  "per_cell": {
+   "repeat_on|none": 10,
+   "freshkey_open|W1": 10,
+   "runtimev2_freshkey|W1": 20,
+   "runtimev2_freshkey|W0": 10,
+   "runtimev2|W1": 10,
+   "runtimev2|W0": 5,
+   "repeat_off|none": 5
+  },
+  "seed": "20261125 + 32",
+  "order_sha256": "a0d11584a640a567cc3d5fa6e6b548803ba4addfe02f7d26738587b0798c4481",
+  "time_rule": "no episode starts after --deadline; at a block boundary, while the projected end passes the deadline, the lowest priority is dropped from the remaining blocks: first freshkey_open, then the repeat arms, then the stable-key arms; the fresh-key cells are never dropped"
+ },
+ "files_sha256": {
+  "agent/agent_campaign.py": "bb522288e7aa8d423e6e3182e3903dc215115da61c1c55e4b3e80728067e40c5",
+  "agent/agent_core.py": "bd85873711fd3afacbf210f0527c7afdf025992ec98b5e0f577118cffb74333f",
+  "agent/executor.py": "95f43e82333efb62a84dd006b1064de326b426c048d4934438b6dc342d1f28a7",
+  "agent/fresh2_campaign.py": "2fc9de444544da2a693c259b6859e62eb8c6a4403678d09267024473c21ce379",
+  "agent/fresh2_executor.py": "3e01313c36f302cba5911e309e8eca671fd99dff14617903f8989042dc4d48a7",
+  "agent/fresh2_session.py": "5b7a6dd19b49744f8b817aafe6f1a5911ea642dda2228b2bf6fd8a74c4891a7d",
+  "agent/session.py": "55e0fce9e6b95b4b4ad51f6e1bae3a2f1e913287b2f28227fa301fc8ced7a83b",
+  "element/campaign.py": "9f9c85c36652d097581e229b098a3e6b2c83edc7a7e02cc587493b9fddb2f12b",
+  "element/element_driver.py": "3d0dbc983872496ac9422eb3bb920fb5e64f09be851f834af5203c942c878fe1",
+  "element/faultproxy.py": "b6c27a94ff1101cd5af1e9ef26201775fbf84e48fc4400ef90a2676f8399a380",
+  "element/synapse/overrides.yaml": "bc6aa9ac8ae3cbe4e414085558200a635af2c14086628ca78bb9c26433014524",
+  "runtime-v2/gx/__init__.py": "d83cdc4ab24fbc5ecde6b046de78d10b7892e57af460563bb59d853ad01a94c4",
+  "runtime-v2/gx/adapter.py": "5a794fa77cc04a922b9f89b19d82359207207635e6d4bc5aae6c19fd27d1078e",
+  "runtime-v2/gx/audit.py": "1897d2b43fc9b7bc67c68b45e238b34b39815edd46ddc61f828cbad07e72b58f",
+  "runtime-v2/gx/certify.py": "3c856197976a98bb81f0a290785768d5707feeeeca0452227b88938470ee7a37",
+  "runtime-v2/gx/events.py": "8890d9d243e6b4b8769dae526541db8606dca2fadb721562ae0d59dab6e46ff5",
+  "runtime-v2/gx/gateway.py": "22636a0b225362b09a8a4f7c518d0079b6350cc783a05c023ac0507381f3cfc9",
+  "runtime-v2/gx/policy.py": "fed5c35d01adf7db9112d1854c7fee0849e6d9f7f688b3e27a95a72b957527f1",
+  "runtime-v2/gx/scheduler.py": "0dff1b64aefd979aeb5a0f221ad3b20fa88cf1a5020b18f7a45d7e57e8d65276",
+  "runtime-v2/gx/simapp.py": "68ec7e9b8f2ad9c58856d72ec6ad499b81d233eeb88e845adcdf4e1a9d447ed4",
+  "runtime-v2/gx/store.py": "ae04efd30c1aee72dcff10f5aefbc7eb2945b3612bceed699bd4ae9153eb30ec",
+  "runtime/gx/__init__.py": "048869398e179999d9985591bd7b0e15ec82b8c83c562ee44fcb393d62174bbb",
+  "runtime/gx/adapter.py": "5a794fa77cc04a922b9f89b19d82359207207635e6d4bc5aae6c19fd27d1078e",
+  "runtime/gx/audit.py": "7ca8a5b578fdcb43d47aff78e655639bfcd80519f30cfbebfd9f8d3dde79cd5b",
+  "runtime/gx/certify.py": "3c856197976a98bb81f0a290785768d5707feeeeca0452227b88938470ee7a37",
+  "runtime/gx/events.py": "8890d9d243e6b4b8769dae526541db8606dca2fadb721562ae0d59dab6e46ff5",
+  "runtime/gx/gateway.py": "84a54ee2d6aac4ec5e5cd6a589fc918181a4eedc7eae677c6ad96b1f0a74328d",
+  "runtime/gx/policy.py": "63fb9eaa746c46248c1434bee87454b321ad070c13e53700b0a9c379f7631b5d",
+  "runtime/gx/scheduler.py": "c8cff52f83ef31d6b423210c4f654fcc7a6e0a8accdc72e3909b1c361fd0fd21",
+  "runtime/gx/simapp.py": "68ec7e9b8f2ad9c58856d72ec6ad499b81d233eeb88e845adcdf4e1a9d447ed4",
+  "runtime/gx/store.py": "ed8688ec2df58ebb85457845694cea515b3302fba1a7539f557f656dc2922fdd"
+ }
+}

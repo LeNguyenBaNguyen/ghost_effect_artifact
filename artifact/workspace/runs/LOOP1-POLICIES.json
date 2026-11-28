@@ -1,0 +1,108 @@
+{
+ "frozen_at": "2026-11-27T09:26:09+0700",
+ "gx_version": "0.2.0",
+ "policies": {
+  "bounded": {
+   "hash": "ab06984a4113af3198ec8844e79f92f86ab65922a9e04c9f7347ad8e3efc38af",
+   "policy": {
+    "name": "calendar-remote-bounded",
+    "variant": "active",
+    "observations": [
+     "readback_view",
+     "local_view"
+    ],
+    "advances": [
+     "trigger_sync",
+     "refresh_readback"
+    ],
+    "waits": [
+     {
+      "kind": "fixed",
+      "seconds": 25.0,
+      "event": ""
+     },
+     {
+      "kind": "fixed",
+      "seconds": 25.0,
+      "event": ""
+     }
+    ],
+    "rule": "default",
+    "horizon_s": 180.0,
+    "allow_reissue": true,
+    "absence_actions": [],
+    "min_independent_absent": 2,
+    "require_native_pending_false": false,
+    "max_advances": 3,
+    "contract_version": "1",
+    "schema": "gx.policy/1"
+   }
+  },
+  "hold": {
+   "hash": "7c0b1e4f43b1d03012f4efd0a17e8971e90399daf13900bf4400faacb79017ac",
+   "policy": {
+    "name": "calendar-remote-hold",
+    "variant": "active",
+    "observations": [
+     "readback_view",
+     "local_view"
+    ],
+    "advances": [
+     "trigger_sync",
+     "refresh_readback"
+    ],
+    "waits": [
+     {
+      "kind": "fixed",
+      "seconds": 25.0,
+      "event": ""
+     },
+     {
+      "kind": "fixed",
+      "seconds": 25.0,
+      "event": ""
+     }
+    ],
+    "rule": "default",
+    "horizon_s": 180.0,
+    "allow_reissue": false,
+    "absence_actions": [],
+    "min_independent_absent": 2,
+    "require_native_pending_false": false,
+    "max_advances": 3,
+    "contract_version": "1",
+    "schema": "gx.policy/1"
+   }
+  },
+  "certified": {
+   "hash": "5b024b702fcbce63d43d64ec2e9e1dbc688acfc3c0edcb9e3e391e7a6c655bdc",
+   "policy": {
+    "name": "calendar-remote-acquire",
+    "variant": "active",
+    "observations": [
+     "readback_view",
+     "local_view"
+    ],
+    "advances": [
+     "trigger_sync"
+    ],
+    "waits": [
+     {
+      "kind": "fixed",
+      "seconds": 8.0,
+      "event": ""
+     }
+    ],
+    "rule": "default",
+    "horizon_s": 120.0,
+    "allow_reissue": true,
+    "absence_actions": [],
+    "min_independent_absent": 2,
+    "require_native_pending_false": false,
+    "max_advances": 3,
+    "contract_version": "1",
+    "schema": "gx.policy/1"
+   }
+  }
+ }
+}

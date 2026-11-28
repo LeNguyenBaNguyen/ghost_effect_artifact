@@ -1,0 +1,28 @@
+{
+ "note": "Pilot history before the freeze (25 Nov 2026, 20:26 to 21:20 local). Raw logs: runs/agent-pilot/, runs/agent-dev/. Counts were read from those logs.",
+ "rounds": [
+  {"round": 0, "model": "qwen2.5vl:7b", "sessions": 1, "world": "none", "one_copy": 0, "declared_complete": 0,
+   "what": "first prompt; goal worded 'In Element, send ...'. The agent opened 'Messages' (not installed) and pressed Back until the step cap.",
+   "changed_after": "goal wording 'In the Element app, ...'; guideline: open exactly the app named in the goal"},
+  {"round": 1, "model": "qwen2.5vl:7b", "sessions": 1, "world": "none", "one_copy": 0, "declared_complete": 0,
+   "what": "opened Element ten times in a row (did not see that it was open), reached the composer at the step cap.",
+   "changed_after": "prompt names the foreground app; UI elements before the history; guideline against repeating a done action; one-line recipe for sending a message"},
+  {"round": 2, "model": "qwen2.5vl:7b", "sessions": 5, "world": "none", "one_copy": 5, "declared_complete": 4,
+   "what": "5 of 5 sent exactly one message; 4 declared complete, 1 clicked the composer container until the step cap.",
+   "changed_after": "elements without text or description dropped from the list; guideline: after Send, when the message appears in the conversation, answer complete"},
+  {"round": 3, "model": "qwen2.5vl:7b", "sessions": 4, "world": "none", "one_copy": 2, "declared_complete": 0,
+   "what": "2 sent one message and then declared the task infeasible; 1 used a stale index, tapped 'Record Voice Message' and hit the step cap; 1 started on a permission dialog the previous session had opened (harness start-state bug) and declared infeasible at once. 2 of the 4 sessions started from a wrong screen.",
+   "changed_after": "start-state reset made robust (dismiss permission dialog, cold start); history shows result lines only (no JSON, no indices); clearer wrong-index message"},
+  {"round": 4, "model": "qwen2.5vl:7b", "sessions": 5, "world": "none", "one_copy": 4, "declared_complete": 1,
+   "what": "4 of 5 sent one message, but 4 of 5 kept clicking after the send until the step cap. Offline replay of 4 post-send screens: the 7B model chose another click in 4 of 4 under two prompt variants; qwen2.5:14b answered complete in 4 of 4 with the unchanged prompt. The round was stopped after 5 of 8 planned episodes.",
+   "changed_after": "model changed to qwen2.5:14b (text-only); prompt unchanged"},
+  {"round": 5, "model": "qwen2.5:14b", "sessions": 8, "world": "none", "one_copy": 7, "declared_complete": 7,
+   "what": "7 of 8 sent exactly one message and declared complete (4 agent, 4 agent+runtime episodes; the failure was an agent episode: input_text on a non-editable element of the room list, then lost in the search screen).",
+   "changed_after": "executor refuses input_text on a non-editable element with a result line; step cap 12 -> 15; settle wait 8 s -> 5 s"},
+  {"round": "dev", "model": "qwen2.5:14b", "sessions": 8, "world": "one episode per arm and world", "valid": 8,
+   "what": "harness smoke test of every cell with the final code: 8 of 8 valid. agent W1: 2 copies; agent+runtime W1 and W0: 1 copy (Send refused, same_effect); fresh key W1 and W0: 2 copies (resolved new); none: 1 copy in both arms.",
+   "changed_after": "plan reduced to 85 episodes (W0 and none 5 per arm instead of 10) because the dev timings put 110 episodes past the emulator time; then frozen"}
+ ],
+ "seven_b_summary": {"sessions": 16, "one_copy": 11, "declared_complete_with_one_copy": 5},
+ "fourteen_b_no_fault_pilot": {"sessions": 8, "task_success": 7}
+}

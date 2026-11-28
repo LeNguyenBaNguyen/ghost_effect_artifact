@@ -1,0 +1,118 @@
+{
+ "boot_id": "af80d6b6-6e81-44dd-a033-8eed739238f8",
+ "counts": {
+  "integrity": 1,
+  "lost_PERMIT": 17,
+  "lost_PROPOSED": 19,
+  "lost_STATUS": 18,
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": 16
+ },
+ "cycle": 2,
+ "effects_acked": 3418,
+ "effects_in_store": 3399,
+ "effects_in_store_not_acked": 0,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 5455872,
+  "shm": 3,
+  "wal": 4206552
+ },
+ "first_lost_line": 12917,
+ "gx_audit": {
+  "examples": [
+   "tap on fx-05a200c326144079aa37 attempt 1, which has no permit",
+   "tap on fx-08e703b0d50948d3b4b0 attempt 1, which has no permit",
+   "tap on fx-09ded63369264adcbff3 attempt 1, which has no permit",
+   "tap on fx-1759607c7a91423197bf attempt 1, which has no permit",
+   "tap on fx-193d6ab64f5b457db2cc attempt 1, which has no permit"
+  ],
+  "max_taps_per_permit": 1,
+  "ok": false,
+  "violations": {
+   "EX": 0,
+   "I1": 32,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 19,
+   "SM": 0
+  }
+ },
+ "journal_by_kind": {
+  "PERMIT": 3076,
+  "PROPOSED": 3418,
+  "READY": 1,
+  "STATUS": 3417,
+  "TAP": 3075
+ },
+ "journal_lines": 12987,
+ "last_journal_kind": "PERMIT",
+ "pending_after_restart": 680,
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": [
+   "ok"
+  ],
+  "lost_PERMIT": [
+   12918,
+   12922,
+   12926,
+   12930,
+   12934,
+   12940,
+   12944,
+   12948,
+   12952,
+   12956
+  ],
+  "lost_PROPOSED": [
+   12917,
+   12921,
+   12925,
+   12929,
+   12933,
+   12937,
+   12939,
+   12943,
+   12947,
+   12951
+  ],
+  "lost_STATUS": [
+   12920,
+   12924,
+   12928,
+   12932,
+   12936,
+   12938,
+   12942,
+   12946,
+   12950,
+   12954
+  ],
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": [
+   12919,
+   12923,
+   12927,
+   12931,
+   12935,
+   12941,
+   12945,
+   12949,
+   12953,
+   12957
+  ]
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "statuses": {
+  "ABANDONED": 679,
+  "CONFIRMED": 2040,
+  "UNRESOLVED": 680
+ },
+ "store": "/var/tmp/gxpower/c002/store.db",
+ "usable": true
+}

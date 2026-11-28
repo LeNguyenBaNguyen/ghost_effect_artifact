@@ -1,0 +1,8 @@
+ag-dev-000-agent-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 1 exact 1 complete 1 audit None wall 78.9 elapsed 87
+ag-dev-001-runtime-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit True wall 54.7 elapsed 142
+ag-dev-002-agent-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res [None] | rec [] | copies 2 exact 2 complete 1 audit None wall 84.7 elapsed 227
+ag-dev-003-runtime_freshkey-W1 valid | s1 None 4 s2 complete 5 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', False)] | copies 2 exact 2 complete 1 audit True wall 109.2 elapsed 336
+ag-dev-004-agent-none valid | s1 complete 5 s2 None None | resend None inj None res [] | rec [] | copies 1 exact 1 complete 1 audit None wall 52.1 elapsed 388
+ag-dev-005-runtime-W1 valid | s1 None 6 s2 complete 7 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', False)] | copies 1 exact 1 complete 1 audit True wall 122.8 elapsed 511
+ag-dev-006-runtime-W0 valid | s1 None 4 s2 complete 5 | resend 1 inj 0 res ['same_effect'] | rec [('CONFIRMED', True)] | copies 1 exact 1 complete 1 audit True wall 170.7 elapsed 682
+ag-dev-007-runtime_freshkey-W0 valid | s1 None 6 s2 complete 7 | resend 1 inj 1 res ['new'] | rec [('CONFIRMED', True)] | copies 2 exact 2 complete 1 audit True wall 183.8 elapsed 865

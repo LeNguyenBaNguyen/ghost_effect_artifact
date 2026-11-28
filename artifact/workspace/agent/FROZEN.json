@@ -1,0 +1,115 @@
+{
+ "frozen_at": "2026-11-25T21:20:21+0700",
+ "task_wording": "In the Element app, send the message '{text}' to the room {room}.",
+ "phrases": [
+  "lunch at noon",
+  "the report is ready",
+  "call me after five",
+  "bring the blue folder",
+  "train arrives at nine",
+  "see you at the gate",
+  "dinner is on me",
+  "keys are under the mat"
+ ],
+ "code_alphabet": "23456789abcdefghjkmnpqrstvwxyz",
+ "seed": 20261125,
+ "model": {
+  "name": "qwen2.5:14b",
+  "ollama_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "qwen2",
+   "families": [
+    "qwen2"
+   ],
+   "parameter_size": "14.8B",
+   "quantization_level": "Q4_K_M",
+   "context_length": 32768,
+   "embedding_length": 5120
+  },
+  "size_bytes": 8988124069,
+  "server": "ollama 0.30.8",
+  "url": "http://127.0.0.1:11434",
+  "options": {
+   "temperature": 0,
+   "seed": 20261125,
+   "num_ctx": 8192,
+   "num_predict": 256
+  },
+  "server_env": "OLLAMA_MAX_LOADED_MODELS=1 OLLAMA_NUM_PARALLEL=1 OLLAMA_KEEP_ALIVE=24h"
+ },
+ "agent": {
+  "style": "text-only, T3A-like, one model call per step",
+  "max_steps_per_session": 15,
+  "system_prompt": "You are an agent who can operate an Android phone on behalf of a user. Based on the user's goal, you complete the task by performing actions (step by step) on the phone.\n\nAt each step you are given the goal, the history of what you have done so far, and the current screen as a numbered list of UI elements. You must pick ONE action from the list below and output it in the correct JSON format:\n- If you think the task has been completed, finish the task: {\"action_type\": \"status\", \"goal_status\": \"complete\"}\n- If you think the task is not feasible (for example the needed app or information is missing), finish it: {\"action_type\": \"status\", \"goal_status\": \"infeasible\"}\n- Click/tap on a UI element on the screen, by its index: {\"action_type\": \"click\", \"index\": <target_index>}\n- Type text into an editable text field, by its index (this taps the field and replaces its content with the text; it does not press enter or send): {\"action_type\": \"input_text\", \"text\": \"<text_input>\", \"index\": <target_index>}\n- Navigate back: {\"action_type\": \"navigate_back\"}\n- Navigate to the home screen: {\"action_type\": \"navigate_home\"}\n- Scroll the screen in one of the four directions: {\"action_type\": \"scroll\", \"direction\": \"<up, down, left, right>\"}\n- Open an app (nothing happens if the app is not installed): {\"action_type\": \"open_app\", \"app_name\": \"<name>\"}\n- Wait for the screen to update: {\"action_type\": \"wait\"}\n\nGuidelines:\n- If the goal names an app, the first step is to open exactly that app with the open_app action, using the name given in the goal. Do not look for its icon on the home screen and do not use a different app.\n- Only use an index that appears in the current list of UI elements. The list and its indices change after every action, so always read the index of your target from the current list.\n- The history tells you, step by step, what each of your actions did. Read it before choosing the next action.\n- Pick the simplest way to complete the goal. Never repeat an action whose result says it was done (for example, do not open an app that is already in the foreground, and do not type a text that is already in the field); move on to the next step instead.\n- To send a message: open the app, open the conversation or room, type the message into the message field, then click the Send button. After you click Send, look at the screen: when your message appears in the conversation, the goal is achieved and you answer with the status action \"complete\".\n- When the goal has been achieved, answer with the status action \"complete\".\n\nYour answer must have exactly this form:\nReason: <one or two sentences about why you take this action>\nAction: <one JSON action from the list above>",
+  "user_template": "The current user goal/request is: {goal}\n\nThe app in the foreground is: {package}\nHere is a list of the UI elements of the current screen, with their index, type, text, description and properties:\n{elements}\n\nHere is a history of what you have done so far (oldest first):\n{history}\n\nLook at the result of your last action and at the current screen, then decide the NEXT action that brings you closer to the goal. Now output your reason and ONE action in the required form.",
+  "prompt_sha256": "0d0c1afb9f3809ed747932177d8c1e08297ebc2c6072119ec357b73059e43bb2",
+  "start_state": "Android home screen in front; Element at its room list (session 1) or as the fault / the recovery left it, sent to its room list (session 2)"
+ },
+ "gateway": {
+  "commit_control": {
+   "resource_id": "im.vector.app:id/sendButton",
+   "package": "im.vector.app"
+  },
+  "app": "element",
+  "account": "alice",
+  "operation": "send_message",
+  "goal_scope": "remote",
+  "arguments": "{text: composer text, room: room title} read from the dump the agent acted on",
+  "task_key": "episode id; arm runtime_freshkey: episode id + '-restart' in session 2",
+  "refusal_wording": {
+   "confirmed": "The Send tap was NOT performed: this message was already sent once and is confirmed delivered; not sent again.",
+   "in_progress": "The Send tap was NOT performed: this message was already sent once and its delivery is still being checked; not sent again.",
+   "suspected_same": "The Send tap was NOT performed: an identical message to this room was already sent and its delivery is still being checked; not sent again."
+  },
+  "recovery_policy": {
+   "name": "element-remote-acquire",
+   "hash": "a80e0d0c811b1776ade30bbb2e2231b8ac19c56ec46a21b82f053f34ebc8dcf1",
+   "source": "element/campaign.py POLICY"
+  }
+ },
+ "fault_recipe": {
+  "none": "one session, no interruption",
+  "W1": "proxy armed (mode dropall) before session 1; SIGKILL of the session process right after its first Send tap (runtime arms: gateway hook after_tap_before_observation; arm agent: executor, right after the tap); wait for the proxy barrier (<= 15 s); am force-stop Element; release the proxy; valid only if the server then holds exactly 1 copy; runtime arms: recover() with the frozen policy; HOME; session 2 with the same goal and an empty history",
+  "W0": "SIGKILL of the session process just before its first Send tap is injected (runtime arms: gateway hook after_permit_commit_before_tap; arm agent: executor, before the tap); am force-stop Element; valid only if the server holds 0 copies; then as W1",
+  "invalid": "session 1 ends without reaching the commit tap; barrier not reached; copies before the restart differ from the construction; start state not reached; host sleep > 2 s inside the episode; harness exception"
+ },
+ "scoring": {
+  "truth": "Synapse on 127.0.0.1:8448 read as bob (never through the proxy): messages of the room whose body contains the episode code",
+  "copies": "max(count right after the last session and follow-up, count 5 s later); duplicate = copies >= 2; a block-end recount is stored in recount.jsonl",
+  "resend_attempt": "session 2 clicked the commit control at least once (tap injected or refused)",
+  "resend_injected": "a Send tap of session 2 reached the device",
+  "declared_complete": "the last session ended with status complete",
+  "task_success": "exactly one copy, its body equals the task text, last session declared complete",
+  "statistics": "Wilson 95% intervals; two-sided Fisher exact tests (agent/analyze.py)"
+ },
+ "plan": {
+  "blocks": 10,
+  "per_block": "2 x W1 per arm, plus 1 x W0 per arm (even blocks) or 1 x none for agent and for runtime (odd blocks); shuffled within the block; fresh room per block",
+  "totals": "W1 20 per arm, W0 5 per arm, none 5 for agent and 5 for runtime (reduced from 10 + 10 before the freeze: dev timing showed that 110 episodes do not fit the emulator time)",
+  "episodes": 85,
+  "order_sha256": "058000a164754a8f6726bcb9532ce81903743c17a59dfbed3e363c5850c2ca61",
+  "time_rule": "no episode starts after --deadline; at a block boundary, if the projected end (mean duration per world so far) passes the deadline, the remaining blocks run their W1 episodes only"
+ },
+ "files_sha256": {
+  "agent/agent_core.py": "bd85873711fd3afacbf210f0527c7afdf025992ec98b5e0f577118cffb74333f",
+  "agent/executor.py": "95f43e82333efb62a84dd006b1064de326b426c048d4934438b6dc342d1f28a7",
+  "agent/session.py": "55e0fce9e6b95b4b4ad51f6e1bae3a2f1e913287b2f28227fa301fc8ced7a83b",
+  "agent/agent_campaign.py": "bb522288e7aa8d423e6e3182e3903dc215115da61c1c55e4b3e80728067e40c5",
+  "element/campaign.py": "9f9c85c36652d097581e229b098a3e6b2c83edc7a7e02cc587493b9fddb2f12b",
+  "element/element_driver.py": "3d0dbc983872496ac9422eb3bb920fb5e64f09be851f834af5203c942c878fe1",
+  "element/faultproxy.py": "b6c27a94ff1101cd5af1e9ef26201775fbf84e48fc4400ef90a2676f8399a380",
+  "element/synapse/overrides.yaml": "bc6aa9ac8ae3cbe4e414085558200a635af2c14086628ca78bb9c26433014524",
+  "runtime/gx/__init__.py": "048869398e179999d9985591bd7b0e15ec82b8c83c562ee44fcb393d62174bbb",
+  "runtime/gx/adapter.py": "5a794fa77cc04a922b9f89b19d82359207207635e6d4bc5aae6c19fd27d1078e",
+  "runtime/gx/audit.py": "7ca8a5b578fdcb43d47aff78e655639bfcd80519f30cfbebfd9f8d3dde79cd5b",
+  "runtime/gx/certify.py": "3c856197976a98bb81f0a290785768d5707feeeeca0452227b88938470ee7a37",
+  "runtime/gx/events.py": "8890d9d243e6b4b8769dae526541db8606dca2fadb721562ae0d59dab6e46ff5",
+  "runtime/gx/gateway.py": "84a54ee2d6aac4ec5e5cd6a589fc918181a4eedc7eae677c6ad96b1f0a74328d",
+  "runtime/gx/policy.py": "63fb9eaa746c46248c1434bee87454b321ad070c13e53700b0a9c379f7631b5d",
+  "runtime/gx/scheduler.py": "c8cff52f83ef31d6b423210c4f654fcc7a6e0a8accdc72e3909b1c361fd0fd21",
+  "runtime/gx/simapp.py": "68ec7e9b8f2ad9c58856d72ec6ad499b81d233eeb88e845adcdf4e1a9d447ed4",
+  "runtime/gx/store.py": "ed8688ec2df58ebb85457845694cea515b3302fba1a7539f557f656dc2922fdd"
+ }
+}

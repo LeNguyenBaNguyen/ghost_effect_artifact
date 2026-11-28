@@ -1,0 +1,119 @@
+{
+ "boot_id": "b40cae9f-a827-4506-809d-4200680ad184",
+ "counts": {
+  "integrity": 1,
+  "lost_PERMIT": 14,
+  "lost_PROPOSED": 15,
+  "lost_STATUS": 16,
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": 14
+ },
+ "cycle": 53,
+ "effects_acked": 2176,
+ "effects_in_store": 2161,
+ "effects_in_store_not_acked": 0,
+ "ext4_recovery_lines": "3",
+ "files": {
+  "db": 3534848,
+  "shm": 3,
+  "wal": 4194192
+ },
+ "first_lost_line": 8210,
+ "gx_audit": {
+  "examples": [
+   "tap on fx-02f756b6330840759162 attempt 1, which has no permit",
+   "tap on fx-2837251f8e3c477fa033 attempt 1, which has no permit",
+   "tap on fx-2f28c516a93b4239a84f attempt 1 before its permit was consumed",
+   "tap on fx-364e4619355647f8be1a attempt 1, which has no permit",
+   "tap on fx-3a06a4f1c2654810a9ea attempt 1, which has no permit"
+  ],
+  "max_taps_per_permit": 1,
+  "ok": false,
+  "violations": {
+   "EX": 0,
+   "I1": 28,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 15,
+   "SM": 0
+  }
+ },
+ "journal_by_kind": {
+  "PERMIT": 1958,
+  "PROPOSED": 2176,
+  "READY": 1,
+  "STATUS": 2176,
+  "TAP": 1958
+ },
+ "journal_lines": 8269,
+ "last_journal_kind": "STATUS",
+ "pending_after_restart": 433,
+ "previous_boot_orderly_shutdown": "0",
+ "problems": {
+  "integrity": [
+   "ok"
+  ],
+  "lost_PERMIT": [
+   8210,
+   8214,
+   8218,
+   8222,
+   8228,
+   8232,
+   8236,
+   8240,
+   8244,
+   8248
+  ],
+  "lost_PROPOSED": [
+   8213,
+   8217,
+   8221,
+   8225,
+   8227,
+   8231,
+   8235,
+   8239,
+   8243,
+   8247
+  ],
+  "lost_STATUS": [
+   8212,
+   8216,
+   8220,
+   8224,
+   8226,
+   8230,
+   8234,
+   8238,
+   8242,
+   8246
+  ],
+  "open_failed": null,
+  "store_missing": 0,
+  "tap_without_committed_permit": [
+   8211,
+   8215,
+   8219,
+   8223,
+   8229,
+   8233,
+   8237,
+   8241,
+   8245,
+   8249
+  ]
+ },
+ "python": "3.12.3",
+ "sqlite": "3.45.1",
+ "statuses": {
+  "ABANDONED": 432,
+  "CONFIRMED": 1296,
+  "PREPARED": 1,
+  "UNRESOLVED": 432
+ },
+ "store": "/var/tmp/gxpower/c053/store.db",
+ "usable": true
+}

@@ -1,0 +1,556 @@
+# GhostEffect artifact
+
+Reproducibility artifact for the MobiSys 2027 paper **GhostEffect: Persistent Action State for Recovering Mobile GUI
+Agents**.
+
+GhostEffect is a host-side runtime that keeps the intended GUI action of a mobile agent as a durable *logical effect*.
+A gateway issues at most one tap per durable permit, so a restarted agent cannot blindly repeat a send or a save.
+After a crash, app-specific adapters gather screen evidence under frozen policies with separately reported conformance and risk bounds to confirm the effect,
+let the app resume it, reissue it once, or leave it open for the user.
+
+This folder holds the runtime, the device harness, every episode record of the paper, the analysis scripts and the
+number generators. It does not hold the manuscript.
+
+## Contents
+
+1. [What can be reproduced, and how long it takes](#1-what-can-be-reproduced-and-how-long-it-takes)
+2. [Quick check (offline, about one minute)](#2-quick-check-offline-about-one-minute)
+3. [Claims-to-experiments map](#3-claims-to-experiments-map)
+4. [Requirements](#4-requirements)
+5. [Setup, step by step](#5-setup-step-by-step)
+6. [Full reproduction](#6-full-reproduction)
+7. [Earlier measurements (Appendix C)](#7-earlier-measurements-appendix-c)
+8. [Directory layout](#8-directory-layout)
+9. [Expected values and `check_values.py`](#9-expected-values-and-check_valuespy)
+10. [`MANIFEST.sha256`](#10-manifestsha256)
+11. [Differences from the original workspace](#11-differences-from-the-original-workspace)
+12. [Known limitations](#12-known-limitations)
+13. [What is not included, and why](#13-what-is-not-included-and-why)
+14. [Licenses](#14-licenses)
+
+## 1. What can be reproduced, and how long it takes
+
+| Level | What it does | Needs | Time |
+|---|---|---|---|
+| Quick check | Recomputes all 740 paper numbers and 19 generated table bodies from the included records and compares them with `expected/` | Python 3.10 or later, nothing else | about 1 minute |
+| Simulation | Reruns the runtime unit tests, the crash enumeration on the simulated app, identity tests, audit mutants and overhead | Python; the power-cut test also needs a Linux VM | 15 seconds (tests) to about 1.5 hours (all) |
+| Device stages | Reruns the emulator campaigns (calendar and Element) with scripted agents | Apple-silicon Mac, Android emulator, Radicale, Docker for Synapse | roughly 30 to 35 hours of wall time with 5 emulators |
+| LLM-agent stages | Reruns the agent studies | the above plus an Ollama server with 14 to 32 billion parameter open models | about 8 hours of model-server time |
+| Appendix C | Re-renders the 29 numbers of the earlier app measurements from archived CSVs | Python | seconds |
+
+The rig of the earlier measurements (Appendix C) is not part of this artifact. Those numbers can be re-rendered from
+the archived results, not re-measured.
+
+## 2. Quick check (offline, about one minute)
+
+```sh
+cd artifact
+python3 check_values.py            # add --tests to also run the 118 + 166 runtime unit tests (about 12 s more)
+```
+
+The script copies `workspace/` to `output/work/` (without screen dumps and SQLite stores, which no analysis reads),
+reruns the analysis scripts there, runs the generator `workspace/paper/gen_macros.py` and the Appendix C generator
+`prior/scripts/render.py`, and compares every value. It never writes into `workspace/`, `prior/` or `expected/`.
+
+Expected output (verified on 28 November 2026 with Python 3.10, 3.13 and 3.15 on macOS):
+
+```
+4. Comparison
+  reframe   699 of  699 match
+  prior      29 of   29 match
+  figure     12 of   12 match
+  table      19 of   19 match
+  all generated reframe macros (secondary): 6351 of 6351 match
+Total: 759 of 759 paper values match; every step succeeded: True
+```
+
+Results are in `output/check_report.json` and `output/check_report.csv`; the regenerated macro files and table
+bodies are in `output/generated-reframe/` and `output/generated-prior/`; the log of every step is in `output/logs/`.
+The script sets `TZ=Asia/Ho_Chi_Minh` because two generated fields are local dates (stage start dates in Table
+`tab:versions` and one clock time in Appendix A). The experiments ran in UTC+7.
+
+## 3. Claims-to-experiments map
+
+All paths are relative to `workspace/`. "Generator" means `paper/gen_macros.py`, which calls `paper/gen_loop1.py`;
+both are run by `check_values.py`. Macro keys are the names used in `expected/paper_values.json`. "Device run" lists
+the command that produced the records; Section 6 gives the setup and order.
+
+### Main text
+
+| Paper element | Claim | Data | Analysis | Device or simulation run | Expected (macro = value) |
+|---|---|---|---|---|---|
+| Section 6, prototype size and tests | Runtime size, unit tests | `runtime/gx/*.py`, `runtime/results/tests.json`, `runtime-v2/results/tests.json` | Generator (line counts) | `python3 make_results.py --run-tests` in `runtime/`, `runtime-v2/` | `loc-runtime` = 2,321, `tests-n` = 118, `v2-tests-run` = 166 |
+| Section 6, dispatch overhead | Two pre-tap transactions | `runtime/results/overhead.json` | Generator | `cd runtime && python3 overhead.py` | `ovh-pre-med` = 0.25 ms (host dependent) |
+| Table `tab:rt-e0`, RQ1 simulated kills, abstract | No permit carried a second tap | `runtime-v2/results/e0.json`, `e0_trials.jsonl.gz`, `summary_v2.json` | `runtime-v2/make_results.py`, generator | `cd runtime-v2 && python3 e0_crash_points.py --lifecycle-double 10000 --chains 400` | `v2-e0-all-kill-trials` = 26,177, 0 violations, at most 1 tap |
+| Table `tab:rt-e0`, emulator rows | Hook kills on the calendar rig | `runs/e0-device/`, `runs/e0-device-v2/` | Generator | `calendar/e0_device.py`, `calendar/e0_device_v2.py` | `e0d-ok` = 23 of `e0d-n` = 24; `e0d2-ok` = 36 of 36 |
+| RQ1, audit sensitivity | Audit flags injected faults | `runtime-v2/results/mutants.json` | as above | `cd runtime-v2 && python3 mutants_eval.py` | 9,075 of 9,133 executed-fault trials flagged |
+| RQ1, power loss | Store survives VM power cuts | `runtime-v2/results/powercut.json`, `powercut_final.json`, `powercut/` | as above | `cd runtime-v2 && python3 powercut.py` (Linux VM) | 44 cuts with full sync, 0 acknowledged commits lost |
+| RQ1, expiry and decisions | One notice, no tap after expiry | `runs/userpath/` | `calendar/analyze3.py` | `calendar/userpath.py run --rig E --stage userpath` | `up-all-n` = 30 |
+| RQ1, replanned proposals and identity | Rule 1 and 2 errors; new key after confirmation | `runtime-v2/results/e0.json`, `runtime/results/identity.json`, `runs/eval/`, `runs/twin/` | Generator | `runtime/identity_eval.py`; stages `eval`, `twin` | `id-n` = 1,600; `v2s-newkey-dup`, `tw-bd-noown` in `expected/` |
+| Table `tab:rt-agent`, RQ2 | LLM agent restarted at Send | `runs/agent-main/`, `runs/agent-supp/`, `runs/agent-fresh2/` | `agent/analyze.py --stage main`, `agent/fresh2_analyze.py` | `agent/agent_campaign.py run --stage main`, `agent/fresh2_campaign.py run --stage main` | 15 of 20 resends alone; 0 of 20 duplicates behind the gateway |
+| Table `tab:rt-models`, RQ2 | Four models, look-first prompt, calendar transfer | `runs/agent-models/`, `runs/agent-cal/` | Generator | `agent/models_campaign.py run --stage main`, `agent/cal_campaign.py next ...` | `am-all-p0-dup` = 26 of 38; `am-all-p1-dup` = 2 of 34; gateway 0 of 15 |
+| RQ2, scripted redo | Redo duplicates when the first attempt left the controller | `runs/eval/`, `runs/element-eval/` | `calendar/analyze.py`, `element/analyze.py` (run by the generator) | `calendar/campaign.py run --stage eval`, `element/campaign.py run --stage eval` | Redo 15 of 15 in W1 and W2; runtime 0 duplicates |
+| Table `tab:rt-cmp`, RQ2 | Runtime against look-then-redo and a same-view log | `runs/cmp/` | Generator | `calendar/campaign4.py next --stages cmp` | see `cm-*` keys |
+| RQ2, matched comparison within the bound | Waiting avoids the log's duplicates | `runs/cmphb/`, `runs/el-cmp/` | Generator | `calendar/campaign4.py next --stages cmphb`; `element/campaign2.py run --stage cmp` | `ch-bd-lost-dup` = 0 of 10 vs `ch-ls-lost-dup` = 7 of 9 |
+| Figure 3 (`fig:recovery-results`) | (a) duplicates of four models, (b) time to confirmation, (c) no-fault closure | (a) `runs/agent-models/`, (b) `runs/acq/`, (c) `runs/nofault/`, `runs/el-nofault/` | Generator (`fig_acq_data.tex`); panel (a) and (c) literals checked against macros | as for those stages | 26/38, 2/34, 0/15; 50 s (n = 20), 4.3 s (n = 15) |
+| RQ3, acquisition | Active policy resolves more by 120 s | `runs/eval/`, `runs/acq/` | Generator | stages `eval`, `acq` (`calendar/campaign2.py`) | 34 of 45 passive, 45 of 45 active; `aq-tdiff-pas-act` = 38.9 s |
+| RQ3, fixed-condition acceptance tests | Per-condition certificates | `runs/cert/`, `cert2/`, `cert3/`, `element-cert/`, `element-cert2/`, `element-cert3/`, `runs/summary3.json` | `calendar/analyze3.py`, `element-cert2/cert2_analyze.py` | stages `cert`, `cert2`, `cert3`, `element-cert*` | 1,476 trajectories, 0 failures, bound at most 4.9% |
+| Table `tab:rt-haz`, RQ3 | Bounded wait and hold under delayed commits | `runs/haz/` | Generator | `calendar/campaign4.py next --stages haz` | 71 of 71 and 67 of 71 confirmed, 4 open, bounds 5.1% and 7.5% |
+| RQ3, freshness and timing | Late commits defeat the stale policy | `runs/late/`, `runs/late2/`, `runtime-v2/results/e0_trials.jsonl.gz` | `calendar/analyze3.py`, generator | `calendar/campaign3.py next --stages late,late2` | 30 of 30 duplicates; 1,380 of 2,397 simulated late-commit trials |
+| RQ3, operational cost | Closing an effect costs a median 50 s | `runs/nofault/`, `runs/el-nofault/` | Generator | `campaign4.py` stage `nofault`; `element/campaign2.py run --stage nofault` | `nf-rt-t-med` = 50 s; `el2-nf-rt-t-med` = 4.3 s |
+| Section 2 (two numbers) | Benchmark agent duplicated mail | `prior/results/real/agent/` | `prior/scripts/render.py` | not reproducible here (Section 7) | `AgentDupN` = 17 of `AgentValidN` = 18 |
+
+### Appendices
+
+| Paper element | Data | Analysis | Notes |
+|---|---|---|---|
+| Table `tab:rt-hyp` | H1 to H4 survive only in the excluded workspace summary | none | Retrospective planning account. The shipped plan files do not contain these hypotheses. |
+| Table `tab:rt-full` (all first-stage device episodes) | `runs/{cert,eval,element-cert,element-eval}/` | `calendar/analyze.py`, `element/analyze.py` | `tab_full.tex` |
+| Table `tab:rt-identity` | `runtime/results/identity.json` | Generator | `tab_identity.tex` |
+| Table `tab:rt-cert2` (per-world conformance) | `runs/summary3.json` | `calendar/analyze3.py` | `tab_cert3.tex` |
+| Table `tab:rt-late` | `runs/late/`, `runs/late2/` | `calendar/analyze3.py` | `tab_late.tex`; side finding in `runs/late/CARRYOVER.md` |
+| Table `tab:rt-cert` | `runs/cert/`, `runs/element-cert/` | `calendar/analyze.py --certify`, `element/analyze.py --certify` | `tab_cert.tex` |
+| Table `tab:rt-base` | `runs/base/`, `runs/cert2/` | `calendar/analyze2.py` | `tab_base.tex` |
+| Tables `tab:rt-cal`, `tab:rt-el` | `runs/eval/`, `runs/element-eval/` | as above | `tab_cal.tex`, `tab_element.tex` |
+| Figure `fig:rt-acq` | `runs/acq/` | Generator | `fig_acq_data.tex` |
+| Table `tab:versions` | every `runs/<stage>/episodes*.jsonl` | Generator | dates need `TZ=Asia/Ho_Chi_Minh` |
+| Table `tab:haz-rig` | `runs/haz/` | Generator | `tab_haz_rig.tex` |
+| Table `tab:rt-idsuite` | `runtime-v2/results/identity_suite.json` | Generator | rerun: `cd runtime-v2 && python3 identity_suite.py` (2 s) |
+| Table `tab:rt-user` | `runs/userpath/` | `calendar/analyze3.py` | `tab_user.tex` |
+| Frozen policy hashes (Appendix A) | `runs/FROZEN-POLICIES.json`, `runs/LOOP1-POLICIES.json` | Generator | copied unmodified |
+| Tables `tab:ag-full`, `tab:ag-identity`, `tab:ag-follow` | `runs/agent-main/`, `runs/agent-fresh2/` | `agent/analyze.py`, `agent/fresh2_analyze.py` | all cells are macros |
+| Table `tab:ag-pilot` (pilot rounds) | `runs/agent-pilot/`, `runs/agent-dev/`, `agent/AGENT.dev.md` | none | Typed into the manuscript from these records; `check_values.py` does not check it |
+| Appendix B, four models | `runs/agent-models/`, `runs/agent-models-dev/`, `env/models/` | Generator | plan in `runs/LOOP1-PLAN.md` |
+| Appendix B, development before the freeze | `runs/dev*`, `runs/element-dev*`, `element/pilot*.jsonl` | none | text only |
+| Appendix C (29 numbers) | `prior/results/` | `prior/scripts/render.py` | archived results only |
+
+Tables `tab:authority`, `tab:classes`, `tab:if-who`, `tab:if-adapter`, `tab:position` and Figures 1 and 2 describe the
+design or related work and contain no measured number.
+
+## 4. Requirements
+
+**Quick check and simulations.** Any machine with Python 3.10 or later. The runtime, harness and analysis use only the
+standard library. No GPU, network or API key. About 1.5 GB of free disk for the scratch copy.
+
+**Device stages (what the experiments used).**
+
+- Host: one Apple-silicon Mac (arm64, 18 CPU cores, 64 GB RAM), macOS 26.5.2. Five emulators ran at once. A host
+  with 32 GB RAM should run two to three emulators; reduce the number of calendar rigs accordingly.
+- Emulator acceleration: Apple Hypervisor.framework (the default on Apple silicon). The system image is ARM64, so an
+  x86-64 host would need a different image and has not been tested.
+- Android SDK: emulator 37.3.10, platform-tools 37.0.3, command-line tools 23.0, system image Android 13 (API 33)
+  Google APIs `arm64-v8a` revision 17, OpenJDK 21. Exact URLs and checksums: `env/sdk-lock.json`, `env/versions.json`.
+- Docker (the experiments used Docker inside a Colima VM) for Synapse `matrixdotorg/synapse:v1.119.0`.
+- Python 3 for Radicale 3.9.0 (`env/radicale/requirements.txt`).
+- `caffeinate` (macOS) or an equivalent to keep the host awake. Device stages invalidate more than 1 s of host sleep. The initial agent protocol uses a 2 s threshold.
+- About 20 GB of free disk for five AVDs.
+
+**LLM-agent stages.** An Ollama server reachable from the host. The first agent study ran `qwen2.5:14b` locally on
+the Mac (Ollama 0.30.8). The four-model and calendar studies ran Ollama 0.40.18 on a remote machine with one GPU,
+reached through an SSH tunnel. The largest model (`qwen2.5:32b`, 4-bit) needs about 20 GB of GPU memory; a GPU with
+at least 24 GB is a safe choice. All models are open weights. No commercial API was used and no API key is needed.
+
+## 5. Setup, step by step
+
+Run all commands from `artifact/` unless stated otherwise. Work in a copy of `workspace/` if you intend to rerun device
+stages (Section 6.0).
+
+### 5.1 Python only (quick check, simulations)
+
+Nothing to install. Run `python3 check_values.py`.
+
+### 5.2 Android SDK and the five virtual devices
+
+```sh
+# 1. Install the Android command-line tools and OpenJDK 21, then set the paths in workspace/env.sh
+#    (ANDROID_SDK_ROOT, JAVA_HOME). env.sh also sets a private adb server port (5047) and ANDROID_AVD_HOME.
+cd workspace && . ./env.sh && cd ..
+# 2. Install the packages and create GX_reframe_A..E (A, C, D, E: calendar rigs; B: Element rig)
+sh env/avd/create_avds.sh
+```
+
+`sdkmanager` installs the newest revision of the API 33 image. The experiments used revision 17
+(`env/versions.json` gives its download URL). Compare the created `config.ini` files with `env/avd/config.ini`.
+The rigs run headless: `emulator -avd GX_reframe_A -port 5590 -no-snapshot -no-boot-anim -no-window -gpu swiftshader_indirect -no-audio`.
+Ports: A 5590, B 5592, C 5594, D 5596, E 5598.
+
+### 5.3 Apps
+
+```sh
+sh env/fetch_apks.sh            # Etar 1.0.57, DAVx5 4.5.21-ose, Element 1.6.62 from F-Droid, SHA-256 checked
+```
+
+Install Etar and DAVx5 on A, C, D and E, and Element on B, with `adb -s <serial> install -r <apk>`.
+
+### 5.4 Calendar backends and rigs
+
+Each calendar rig has its own Radicale server and fault proxy on private ports
+(A: Radicale 5332, proxy 5333, control 19126; C: 5342, 5343, 19136; D: 5352, 5353, 19146; E: 5362, 5363, 19156).
+
+```sh
+sh env/radicale/setup_radicale.sh   # creates workspace/legacy/runtime/radicale-venv (Radicale 3.9.0)
+cd workspace && ./start_rigs3.sh    # starts the four emulators and backends, installs the NAT redirect, wakes the devices
+```
+
+`calendar/backend3.py` starts Radicale and the fault proxy of `legacy/testbed/faultproxy.py`, and creates the
+synthetic calendar `alice/cal`. The apps on the emulator always talk to `10.0.2.2:5233`; `Rig.redirect()` (needs
+`adb root`, available on Google APIs images) redirects that address to the rig's proxy.
+
+One-time provisioning of each calendar rig, done through the GUI in the experiments and not scripted:
+
+1. Etar: grant the calendar and contacts permissions.
+2. DAVx5: finish onboarding, dismiss the contribution reminder, grant calendar permission and exempt DAVx5 from
+   battery optimisation.
+3. DAVx5: add the account **`alice`** with base URL `http://10.0.2.2:5233/alice/` and user `alice` (Radicale runs
+   without authentication; the harness sends the synthetic password `alicepass`). Sync the calendar `cal`.
+4. DAVx5: add a second account named **`mirror`** on the same URL and set its copy of `cal` to read-only. This is the
+   read-back subscription of the paper: an event can only reach it from the server.
+5. Etar: make the `alice` calendar the default calendar for new events.
+6. Check the rig: `python3 calendar/sanity.py emulator-5590 backend-A` creates, syncs and deletes one event and
+   should print `readback 1` and `server 1`.
+
+### 5.5 Element rig
+
+Follow `workspace/element/setup.md`; it records every command and GUI step used. In short:
+
+```sh
+# Synapse v1.119.0 in Docker. The frozen driver element/element_driver.py uses the Docker context
+# "colima-r5g-claude-ran". Either start a Colima profile of that name, or create a context with that name
+# that points at your Docker daemon:
+colima start r5g-claude-ran --activate=false
+#   or: docker context create colima-r5g-claude-ran --docker "host=unix:///var/run/docker.sock"
+cd workspace && . ./env.sh
+emulator -avd GX_reframe_B -port 5592 -no-snapshot -no-boot-anim -no-window -gpu swiftshader_indirect -no-audio &
+adb -s emulator-5592 install -r ../env/apks/im.vector.app_40106622.apk
+python3 element/element_driver.py ensure_backend   # Synapse container, synthetic users alice and bob, a room, the proxy
+python3 element/element_driver.py login_once       # one-time Element onboarding through the GUI
+```
+
+The Synapse overrides are in `env/synapse/overrides.yaml` (also `workspace/element/synapse/overrides.yaml`). The
+users `alice` and `bob` and their passwords in `element_driver.py` are synthetic and exist only on this local server.
+
+### 5.6 Model endpoint (LLM-agent stages only)
+
+The harness calls an Ollama-compatible HTTP API on fixed local ports, as frozen in the agent code:
+
+- `http://127.0.0.1:11434` for the first agent study and the rule-2c follow-up (`agent/agent_core.py`);
+- `http://127.0.0.1:11435` for the four-model and calendar studies (`agent/models_campaign.py`, `agent/cal_campaign.py`).
+
+The agent files are hashed in `agent/FROZEN.json` and `agent/FROZEN-fresh2.json`, so the URLs were not turned into
+code-level settings. Point the ports at your server with environment variables instead:
+
+```sh
+# Option 1: a local Ollama on each port
+OLLAMA_HOST=127.0.0.1:11434 OLLAMA_NUM_PARALLEL=1 OLLAMA_MAX_LOADED_MODELS=1 ollama serve &
+OLLAMA_HOST=127.0.0.1:11435 OLLAMA_NUM_PARALLEL=1 OLLAMA_MAX_LOADED_MODELS=1 ollama serve &
+# Option 2: a remote GPU machine through an SSH tunnel (workspace/tunnel.sh)
+export GX_MODEL_SSH=user@model-host          # placeholder
+export GX_MODEL_SSH_KEY=~/.ssh/id_model       # optional placeholder
+cd workspace && nohup ./tunnel.sh >/dev/null 2>&1 &
+curl -s http://127.0.0.1:11435/api/tags       # check
+```
+
+Pull the models: `qwen2.5:14b` (same digest as `qwen2.5:14b-instruct-q4_K_M`), `qwen2.5:32b`, `gemma3:27b`,
+`gpt-oss:20b`. The digests used are in `env/models/MODELS-agent-models.json` and `env/models/model-*.json`. Other
+Ollama versions or model builds can change outputs even at temperature 0.
+
+## 6. Full reproduction
+
+### 6.0 Before any device stage
+
+- Work in a fresh copy: `cp -R workspace ~/ge-run && cd ~/ge-run && . ./env.sh`.
+- Move the shipped records of the stage aside (`mv runs/<stage> runs/<stage>.paper`). The campaign scripts skip
+  episodes that are already recorded or claimed in `runs/<stage>/`. Keep `runs/FROZEN-POLICIES.json`,
+  `runs/LOOP1-POLICIES.json`, `runs/CERT3-PLAN.md` and `runs/LOOP1-PLAN.md`: the scripts check policy hashes against
+  the frozen files before the first episode.
+- Stages run by `campaign3.py` (except `cert3`) and `campaign4.py` start only when released:
+  `mkdir -p runs/<stage> && touch runs/<stage>/READY`.
+- Keep the host awake (`caffeinate -i -s -t 43200 &`). Schedules are seeded; print one with
+  `python3 calendar/campaign4.py schedule --stage haz` (likewise for the other campaign scripts).
+- After the stage, regenerate the numbers into a folder of your choice and compare with `expected/`:
+  `python3 paper/gen_macros.py --out ../my-generated` (and the analysis scripts of the stage, listed below).
+  Device outcomes depend on timing, so expect counts close to, not identical with, the paper's.
+
+Times below are the observed spans from the first to the last episode start of each stage (four calendar rigs or one
+Element rig in parallel), from the records. No stage has a monetary cost: all servers are local and the models are
+open weights.
+
+### 6.1 Runtime tests and simulated crash enumeration (RQ1), offline
+
+```sh
+cd workspace/runtime-v2
+python3 -m unittest discover -s tests -v                      # 166 tests, about 12 s
+python3 e0_crash_points.py --lifecycle-double 10000 --chains 400   # 26,177 kill trials, about 23 min on 2 cores
+python3 mutants_eval.py                                       # 20 mutants, about 33 min
+python3 identity_eval.py && python3 identity_suite.py         # identity errors and the no-fault suite, seconds
+python3 overhead.py                                           # dispatch overhead (host dependent)
+python3 make_results.py && python3 make_results.py --check    # RESULTS.md and results/summary_v2.json
+cd ../runtime && python3 -m unittest discover -s tests && python3 e0_crash_points.py   # version 1: 4,004 kill trials, about 1 min
+```
+
+The scripts write into their own `results/` folder, so run them in a copy. Expected: 0 trials with an invariant
+violation and at most one tap per permit in every part. Counts of hook kills are deterministic. Kills at random
+times land differently in each run, so the totals that include them differ slightly (the paper's rerun found the
+same; `runtime-v2/RESULTS.md`). `runtime-v2/RESULTS.md` documents each part, the rule-2c reruns
+(`e0_rule2c.py`, `rule2c_results.py`) and their exact arguments.
+
+**Power cut (RQ1).** `python3 powercut.py` and
+`python3 powercut.py --tag final --modes FULL:12,OFF:4 --seed 20261126` cut power to a Linux VM that runs the store.
+They need Colima (profile `gx-power`: `colima start gx-power --cpu 1 --memory 2 --disk 10 --activate=false`).
+Expected: no acknowledged commit lost with full synchronous commits (44 cuts), loss in some cuts with synchronous
+commits off.
+
+### 6.2 Calendar, first certification, evaluation and hook kills (RQ1 to RQ3)
+
+```sh
+./run_all_stages.sh     # runs: ./run_stage.sh cert; ./run_stage.sh eval; calendar/e0_device.py on 4 rigs
+```
+
+| Stage | Script | Episodes | Time | Expected outcome |
+|---|---|---:|---|---|
+| `cert` | `calendar/campaign.py run --stage cert` | 120 | 0.7 h | Both policies pass at 10% budgets, 0 failures in 60 each |
+| `eval` | `calendar/campaign.py run --stage eval` | 225 | 1.5 h | Redo duplicates in W1 and W2; passive 34 of 45, active 45 of 45 |
+| `e0-device` | `calendar/e0_device.py --rig A --part 0 --parts 4 --reps 2` (one per rig) | 24 | minutes (records carry no start times) | 23 of 24 with one event, clean audit, confirmed |
+
+### 6.3 Calendar, acquisition, baselines and per-world certification
+
+```sh
+./run_all_stages2.sh    # ./run_stage2.sh acq; base; cert2  (calendar/campaign2.py)
+```
+
+| Stage | Episodes | Time | Expected outcome |
+|---|---:|---|---|
+| `acq` (300 s horizon) | 135 | 1.3 h | All but 1 of 45 passive effects confirmed by 300 s; Figure 3b |
+| `base` | 140 | 1.7 h | Look-then-redo 0 duplicates in 50; ledger-then-ask leaves 30 of 30 to the user |
+| `cert2` | 574 | 5.1 h | 0 failures in all worlds |
+
+### 6.4 Calendar extension, late commits and expiry
+
+```sh
+for r in A C D E; do nohup ./worker3.sh $r late,late2,cert3 >/dev/null 2>&1 & done   # calendar/campaign3.py
+python3 calendar/userpath.py run --rig E --stage userpath                            # expiry, scripted decisions
+python3 calendar/analyze3.py                                                          # writes runs/summary3.json
+```
+
+| Stage | Episodes | Time | Expected outcome |
+|---|---:|---|---|
+| `cert3` | 614 | 8.2 h | 0 failures; pooled with `cert2`, bounds 4.9% |
+| `late` | 186 | 2.3 h | Copy lost (W8): 30 of 30 duplicates for the certified remote policy |
+| `late2` | 45 | 0.7 h | 15 of 15 at 15 s for the certified policy; refresh policy 0 of 15 at 15 s, 15 of 15 at 190 s |
+| `userpath` | 30 | 0.7 h | One notice per expired effect; no tap after abandon; one tap after retry |
+
+### 6.5 Calendar, stages of 27 November (runtime version 2)
+
+```sh
+# campaign4.py checks every policy hash against runs/LOOP1-POLICIES.json before an episode (its `freeze` command refuses to overwrite)
+for s in haz cmp nofault; do mkdir -p runs/$s && touch runs/$s/READY; done
+for r in A C D E; do nohup ./worker4.sh $r haz,cmp,nofault >/dev/null 2>&1 & done
+i=0; for r in A C D E; do nohup python3 calendar/e0_device_v2.py --rig $r --part $i --parts 4 --reps 2 > logs/e0v2-$r.log 2>&1 & i=$((i+1)); done
+# then twin (pilot dev6 first) and cmphb, released the same way
+```
+
+| Stage | Episodes | Time | Expected outcome |
+|---|---:|---|---|
+| `haz` | 144 (72 + 72) | 7.3 h span, including a pause of several hours | Table `tab:rt-haz` |
+| `cmp` | 142 | 2.3 h | Table `tab:rt-cmp` |
+| `nofault` | 40 | 0.3 h | Median closure 50 s |
+| `e0-device-v2` | 36 | about 15 min | 36 of 36 with one event, clean audit, confirmed |
+| `twin` | 20 | 0.3 h | Confirmed without an own instance in 10 of 10 episodes of each arm |
+| `cmphb` | 40 | 0.6 h | Bounded wait 0 of 10, same-view log 7 of 9 duplicates with the copy lost |
+
+Note: `calendar/campaign4.py` also defines stages `logwait`, `mix` and `dev7`, and `calendar/backend3.py` a proxy mode
+`vanish`. They were added for a later round that was stopped before its first episode. They are not in the paper. The
+additions are separate code paths: the schedules, seeds and policies of the reported stages are unchanged.
+
+### 6.6 Element stages
+
+```sh
+python3 element/campaign.py run --stage cert          # element-cert, 60 episodes, 0.9 h
+python3 element/campaign.py run --stage eval          # element-eval, 60 episodes, 0.9 h
+python3 element-cert2/cert2_campaign.py --per-world 51 && python3 element-cert2/cert2_analyze.py   # 153 episodes, 2.3 h
+python3 element-cert3/cert3_campaign.py --per-world 45    # 135 episodes, 2.1 h
+python3 element/campaign2.py run --stage cmp           # el-cmp, 48 episodes, 1.5 h
+python3 element/campaign2.py run --stage nofault       # el-nofault, 30 episodes, a few minutes
+```
+
+Expected: Redo duplicates in 20 of 30 evaluation episodes (all W1 and W1d); the runtime has 0 duplicates and
+0 false completions in every Element stage; no-fault closure takes a median 4.3 s.
+
+### 6.7 LLM-agent stages (Ollama required)
+
+| Stage | Command | Episodes | Time | Expected outcome |
+|---|---|---:|---|---|
+| `agent-main` (+ `agent-supp`) | `python3 agent/agent_campaign.py run --stage main`, `python3 agent/supplement.py --deadline <epoch>`; then `python3 agent/analyze.py --stage main` | 85 main + 5 supplement executed (20 further planned episodes not started) | 2.2 h | Alone 15 of 20 resend; with the gateway 0 of 20 duplicates; new key 16 of 19 |
+| `agent-fresh2` (rule 2c) | `python3 agent/fresh2_campaign.py run --stage main`, `python3 agent/fresh2_open_late.py --deadline <epoch>`; then `python3 agent/fresh2_analyze.py` | 70 first-pass + 9 late repeats | 2.4 h | 29 of 29 new-key resends refused, 0 duplicates in 30 |
+| `agent-models` | `python3 agent/models_campaign.py run --stage dev`, then `--stage main --models "qwen2.5:14b-instruct-q4_K_M,qwen2.5:32b,gemma3:27b,gpt-oss:20b"` (`chain_agent.sh` applies the model rule) | 8 + 104 | about 3.6 h net (2.1 min per episode; 8.3 h span with a pause) | 26 of 38 duplicates (original prompt), 2 of 34 (look first), 0 of 15 with the gateway |
+| `agent-cal` | `./worker_ac.sh <rig> "qwen2.5:14b-instruct-q4_K_M,gemma3:27b" mainr` on each calendar rig (`chain_late.sh` applies the model rule) | 30 | 0.2 h span on four rigs | All 6 gateway episodes end with one event |
+
+The first study used greedy decoding (temperature 0, seed 20261125); the later ones temperature 0.7 with a seed per
+session. Model calls in the first study: 825. The plans, the prompt hashes and the stopping rules are in
+`agent/AGENT.md`, `agent/AGENT-fresh2.md` and `runs/LOOP1-PLAN.md`.
+
+### 6.8 Order used in the paper
+
+The stage map with dates and runtime versions is Table `tab:versions` (regenerated as
+`output/generated-reframe/tab_versions.tex`). The `chain_*.sh` scripts record how stages were chained on 25 to 27
+November 2026. Read them before use: they wait for named processes and contain fixed stop times of those days.
+
+## 7. Earlier measurements (Appendix C)
+
+`prior/` contains the generator and archived result files of the earlier app measurements, taken from the original
+GhostEffect code repository (commit `ec1b4fc`): `prior/scripts/render.py` (with `render_real.py`, `render_agent.py`,
+`render_guarantee.py`, `render_realsim.py`) and `prior/results/`. `check_values.py` re-renders the 29 numbers that the
+paper prints (Section 2 and Appendix C):
+
+```sh
+python3 -I prior/scripts/render.py --output-dir output/generated-prior
+```
+
+The renderer also writes about 1,200 other macros of the earlier paper version (planner simulations, proofs); the
+current paper uses none of them. The emulator, phone and AndroidWorld rig that produced `prior/results/real/` is not
+included and was not rerun for this paper. Versions: Element 1.6.62 against Synapse 1.164.2, K-9 Mail 24.0 against
+GreenMail 2.1.2, Etar with DAVx5 against Radicale, AndroidWorld M3A and T3A with Qwen2.5-VL-7B-Instruct.
+
+## 8. Directory layout
+
+```
+artifact/
+  README.md                this file
+  check_values.py          quick check (Section 2)
+  MANIFEST.sha256          SHA-256 of every file (Section 10)
+  expected/
+    paper_values.json      740 values the paper prints: key, value, source, generator, where used
+    paper_values.csv       the same as a table
+    all_reframe_macros.csv all 6,351 generated macros (secondary check)
+    tables.json            the 19 generated table and figure-data bodies the paper includes
+  env/
+    versions.json          host, Android, app, server and model versions
+    sdk-lock.json          Android SDK archives with checksums
+    avd/config.ini         AVD configuration (identical for all five devices); create_avds.sh
+    fetch_apks.sh          downloads and checks the three APKs
+    radicale/              requirements.txt and setup_radicale.sh (Radicale 3.9.0)
+    synapse/overrides.yaml Synapse configuration overrides
+    models/                model names, digests and decoding options
+  prior/                   Appendix C: renderer and archived results (Section 7)
+  workspace/               the experiment workspace; the generators treat this folder as their root
+    runtime/               runtime version 1 (package gx): store, gateway, policy, scheduler, certifier, audit;
+                           unit tests; simulated-app experiments and results/
+    runtime-v2/            runtime version 2 (abandon, expiry, 14 crash hooks, rule 2c); mutants, power cut,
+                           identity suite; results/
+    calendar/              calendar adapter, device rig, backend, campaign scripts 1 to 4, hook-kill and
+                           user-path campaigns, analysis scripts analyze.py, analyze2.py, analyze3.py
+    element/               Element adapter and campaigns, GUI driver, fault proxy, Synapse overrides, pilot
+                           records, setup.md, example screens
+    element-cert2/, element-cert3/   per-world Element certification campaigns and analysis
+    agent/                 LLM-agent harness, campaigns, analysis, freezes (FROZEN*.json) and protocols (AGENT*.md)
+    runs/                  every episode record: episodes*.jsonl, per-episode SQLite stores, screen dumps,
+                           summaries; FROZEN-POLICIES.json, LOOP1-POLICIES.json, CERT3-PLAN.md, LOOP1-PLAN.md
+    backend-A/, backend-C/, backend-D/, backend-E/   per-rig Radicale stores, logs and fault-proxy journals
+    legacy/testbed/faultproxy.py   fault proxy reused by calendar/backend*.py
+    paper/                 gen_macros.py and gen_loop1.py (number and table generators)
+    *.sh, ui.py            rig start, worker, stage and chain scripts; env.sh and tunnel.sh are templates
+  output/                  created by check_values.py (not in the manifest)
+```
+
+## 9. Expected values and `check_values.py`
+
+`expected/paper_values.json` lists every number macro that the paper prints, with the value in the submitted
+manuscript (28 November 2026):
+
+- 699 macros `\Gx{key}` of the reframed experiments (group `reframe`), each with the record file it comes from;
+- 29 macros of the earlier measurements (group `prior`);
+- 12 numbers typed into Figure 3 (group `figure`), each with the macro expression it must equal.
+
+`expected/tables.json` holds the 19 generated table and figure-data bodies that the paper includes. For tables,
+`check_values.py` compares every number of every row. Row labels are not compared, because two tables were relabelled
+by hand in the manuscript (`tab_agent.tex`: W1 and W0 became Reply and Pre-tap, and "New key, rule 2c" became "Recent
+match"; `tab_haz.tex`: "Bounded, HB" and "Hold, HU" became "Wait, 5--60 s" and "Hold, 5--300 s"). The numbers in both
+are identical. `expected/all_reframe_macros.csv` lists all 6,351 generated macros; the paper uses 699 of them.
+
+The expected values were extracted from the manuscript's generated files. They were not edited to match.
+
+## 10. `MANIFEST.sha256`
+
+Every file of the artifact except the manifest itself and `output/` is listed with its SHA-256. Verify with:
+
+```sh
+cd artifact && shasum -a 256 -c MANIFEST.sha256 | grep -v ': OK$'    # prints nothing when all files are intact
+```
+
+## 11. Differences from the original workspace
+
+The workspace is a copy of the experiment folder, with these changes only:
+
+- Absolute paths of the authors' host were replaced by `$GXW` (the workspace) and `$GXOLD` (the earlier testbed) in
+  four episode-record files (`runs/dev/episodes-A.jsonl`, `runs/dev3/episodes-E.jsonl`,
+  `runs/e0-device/episodes-A.jsonl`, `runs/userpath-dev.try1/episodes-E.jsonl`), the Element pilot records,
+  `element/setup.md`, the Radicale configuration files and logs. No analysis reads these fields. The local user and
+  group names in the Radicale logs were replaced by `USER` and `GROUP`.
+- `calendar/backend.py` and `calendar/backend3.py`: the default of `GXOLD` is now `workspace/legacy` instead of an
+  absolute path (one line each). `element-cert2/run_after_fresh2.sh` and `element-cert3/run_when_server_up.sh`
+  change to their parent folder instead of an absolute path.
+- `env.sh` and `tunnel.sh` are rewritten as templates. The originals contained host paths, a private server address,
+  a user name and a key path.
+- Removed: `element/state.json` (cached access token of the local Synapse server; recreated by `ensure_backend`),
+  emulator and Ollama logs, `__pycache__`, `*.before-*` backups and `STOP*` control files.
+- `legacy/testbed/faultproxy.py` is copied unchanged from the earlier testbed; `calendar/backend*.py` import it.
+
+No other file was edited. Files counted in Section 6 (lines of code) and files hashed in the agent freezes were not
+touched. `runs/FROZEN-POLICIES.json` and `runs/LOOP1-POLICIES.json` are byte-identical to the originals.
+
+## 12. Known limitations
+
+- **Automated grading.** One pipeline constructs faults, grades truth and produces the tables. No person outside that
+  pipeline has re-graded or spot-checked the episodes (the paper states this in its discussion). The raw records,
+  SQLite stores and screen dumps are included so that decisions can be inspected.
+- **Emulators only.** All device stages ran on Android 13 emulators on one host. No physical phone, energy or
+  on-device execution was measured in these stages. Screen reads take about 2 s on this host and inflate latencies.
+- **Device results are timing dependent.** Rerunning a device or agent stage gives counts close to, not identical
+  with, the paper's. Only the quick check and the hook-kill part of the simulations reproduce numbers exactly.
+- **Manual provisioning.** The calendar accounts (`alice`, read-back `mirror`) and the Element login were set up once
+  through the GUI. The 16 GB of configured AVD images are not included. Section 5 lists the steps.
+- **Driver version for the agent studies.** `element/element_driver.py` was last saved on 27 November 2026 at 16:50,
+  after the freezes of the first agent study and the rule-2c study. Its SHA-256 differs from the one recorded in
+  `agent/FROZEN.json` and `agent/FROZEN-fresh2.json`; every other hashed file matches. The earlier version was not
+  retained.
+- **Fixed ports and context names.** The frozen code uses fixed ports (adb 5047, emulators 5590 to 5598, Synapse
+  8448, models 11434 and 11435) and the Docker context `colima-r5g-claude-ran`.
+- **Hand-typed parts of the manuscript.** Table `tab:ag-pilot` and the Figure 3 literals were typed into the
+  manuscript. The Figure 3 literals are checked against the macros; `tab:ag-pilot` is not checked.
+- **Appendix C cannot be re-measured.** Its rig, phones and benchmark harness are not part of this artifact.
+- **Unrun round-3 code.** `calendar/campaign4.py` and `calendar/backend3.py` contain stages and a proxy mode that never
+  ran (Section 6.5).
+- **No user study.** The paper reports scripted user decisions only.
+
+## 13. What is not included, and why
+
+- Manuscript, LaTeX sources, figures, PDFs and build folders (`github-manuscript/`, `build/`, `source*`, source zips,
+  the LaTeX copies and build folders under the workspace's `paper/`). Only the generators were taken from `paper/`.
+- Review, audit, response, checkpoint and coordination files (`review/`, `review.md`, `suggestions.md`,
+  `reframe*.md`, `COORDINATION.md`, `CHECKPOINT-*.md`, human-polish notes, the response template) and the workspace's
+  `RESULTS.md`, an intermediate summary that mixes results with review responses.
+- `avd/` (16 GB of emulator images) and `logs/` (run logs; no analysis reads them).
+- `user-study-kit/`: no participant study was run and the paper reports none. The kit contains a blank protocol, a
+  consent placeholder and a self-test with scripted input, and no data about real people. It is not needed for any
+  result, so it is left out.
+- `phone-kit/`: a plan for a physical-phone run that was never executed.
+- `gpu.sh`, the original `tunnel.sh` and `env.sh`: they contain a private server address, a user name and a key path.
+  Templates replace the last two (Section 5.6).
+- The earlier experiment workspace `revision-20261124/` (an Etar emulator study and a planner simulation) and
+  `fresh-revision-evidence.zip` (its run records): the current paper cites none of their results. Only
+  `testbed/faultproxy.py` (needed by the calendar backend) and the SDK and APK checksums (in `env/`) were taken.
+- From `github-repository.zip` only the Appendix C renderer and its archived results were taken. Its planner
+  simulations, manuscript, team logs and review files are not used by this paper.
+- OpenMoji icons (figure assets, CC BY-SA 4.0) are not included.
+- The three APKs (9 to 72 MB) are not included; `env/fetch_apks.sh` downloads them with checksums.
+
+## 14. Licenses
+
+- Artifact code and data: **TODO for the authors.** No license file existed in the experiment workspace or the
+  original code repository. Choose a license before release.
+- Upstream components (not included, downloaded by the setup scripts): Etar (GPL-3.0), DAVx5 (GPL-3.0), Element
+  Android (AGPL-3.0), Radicale (GPL-3.0), Synapse (AGPL-3.0), Ollama (MIT), Android SDK (Android SDK license terms).
+  Model weights carry their own licenses (Qwen2.5, Gemma 3, gpt-oss). Check each upstream before redistribution.
+- `workspace/legacy/testbed/faultproxy.py` and `workspace/element/faultproxy.py` come from the authors' earlier
+  testbed and fall under the artifact license.
+

@@ -1,0 +1,319 @@
+{
+ "colima": "colima version 0.10.3",
+ "cut_command": "limactl stop --force colima-gx-power",
+ "delay_s": [
+  2.0,
+  9.0
+ ],
+ "finished": "2026-11-25T21:32:22+0700",
+ "host": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+ "lima": "limactl version 2.1.2",
+ "modes": {
+  "FULL": {
+   "acknowledged_commits_total": 235349,
+   "cut_landed_while_workload_alive": 44,
+   "cycles": 44,
+   "cycles_audited": 44,
+   "cycles_where_the_store_clock_went_backwards": 0,
+   "cycles_with_gx_audit_violation": 1,
+   "cycles_with_lost_acknowledged_commit": 0,
+   "cycles_with_tap_without_committed_permit": 0,
+   "docker_context_changed": 0,
+   "effects_in_store_not_acked_total": 7,
+   "effects_in_store_total": 81176,
+   "errors": 0,
+   "guest_ext4_recovery_seen": 44,
+   "guest_previous_boot_orderly_shutdown": 0,
+   "gx_audit_abandon_order_contradicted_by_host_journal": 1,
+   "gx_audit_abandon_order_messages": 1,
+   "gx_audit_examples": [
+    "permit of fx-74ac9210f9c4494b982f#1 consumed after the effect was abandoned"
+   ],
+   "gx_audit_messages_total": 1,
+   "gx_audit_violation_cycles": [
+    14
+   ],
+   "gx_audit_violations": {
+    "EX": 0,
+    "I1": 1,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   },
+   "host_slept_cycles": 0,
+   "journal_lines_total": 308425,
+   "largest_backward_step_s": 0,
+   "last_journal_line_before_cut": {
+    "PERMIT": 7,
+    "PROPOSED": 13,
+    "STATUS": 16,
+    "TAP": 8
+   },
+   "last_line_age_at_cut_ms_max": -32.7,
+   "last_line_age_at_cut_ms_min": -417.3,
+   "lost_acknowledged_commits": 0,
+   "lost_by_kind": {
+    "PERMIT": 0,
+    "PROPOSED": 0,
+    "STATUS": 0
+   },
+   "max_taps_per_permit": 1,
+   "sigkill_logged": 44,
+   "smallest_failing_cycle": 14,
+   "store_unusable": 0,
+   "store_unusable_examples": [],
+   "taps_total": 73032,
+   "taps_without_committed_permit": 0,
+   "vm_restart_s_median": 17.2,
+   "workload_s_min_max": [
+    2.07,
+    8.895
+   ]
+  },
+  "NORMAL": {
+   "acknowledged_commits_total": 77400,
+   "cut_landed_while_workload_alive": 12,
+   "cycles": 12,
+   "cycles_audited": 12,
+   "cycles_where_the_store_clock_went_backwards": 0,
+   "cycles_with_gx_audit_violation": 10,
+   "cycles_with_lost_acknowledged_commit": 10,
+   "cycles_with_tap_without_committed_permit": 10,
+   "docker_context_changed": 0,
+   "effects_in_store_not_acked_total": 1,
+   "effects_in_store_total": 26583,
+   "errors": 0,
+   "guest_ext4_recovery_seen": 12,
+   "guest_previous_boot_orderly_shutdown": 0,
+   "gx_audit_abandon_order_contradicted_by_host_journal": null,
+   "gx_audit_abandon_order_messages": null,
+   "gx_audit_examples": [
+    "tap on fx-05a200c326144079aa37 attempt 1, which has no permit",
+    "tap on fx-08e703b0d50948d3b4b0 attempt 1, which has no permit",
+    "tap on fx-059193abf8db4953a0a1 attempt 1, which has no permit",
+    "tap on fx-1001154570bf41658e72 attempt 1, which has no permit",
+    "tap on fx-a284c8a91b784f0593e8 attempt 1 before its permit was consumed",
+    "fx-a284c8a91b784f0593e8: 1 taps for 0 consumed permits"
+   ],
+   "gx_audit_messages_total": 311,
+   "gx_audit_violation_cycles": [
+    2,
+    18,
+    20,
+    33,
+    36,
+    53,
+    58,
+    68,
+    73,
+    88
+   ],
+   "gx_audit_violations": {
+    "EX": 0,
+    "I1": 200,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 111,
+    "SM": 0
+   },
+   "host_slept_cycles": 0,
+   "journal_lines_total": 101431,
+   "largest_backward_step_s": 0,
+   "last_journal_line_before_cut": {
+    "PERMIT": 2,
+    "PROPOSED": 2,
+    "STATUS": 5,
+    "TAP": 3
+   },
+   "last_line_age_at_cut_ms_max": 100.5,
+   "last_line_age_at_cut_ms_min": -324.29999999999995,
+   "lost_acknowledged_commits": 325,
+   "lost_by_kind": {
+    "PERMIT": 102,
+    "PROPOSED": 111,
+    "STATUS": 112
+   },
+   "max_taps_per_permit": 1,
+   "sigkill_logged": 12,
+   "smallest_failing_cycle": 2,
+   "store_unusable": 0,
+   "store_unusable_examples": [],
+   "taps_total": 24019,
+   "taps_without_committed_permit": 100,
+   "vm_restart_s_median": 19.0,
+   "workload_s_min_max": [
+    2.177,
+    8.451
+   ]
+  },
+  "OFF": {
+   "acknowledged_commits_total": 399399,
+   "cut_landed_while_workload_alive": 44,
+   "cycles": 44,
+   "cycles_audited": 44,
+   "cycles_where_the_store_clock_went_backwards": 0,
+   "cycles_with_gx_audit_violation": 33,
+   "cycles_with_lost_acknowledged_commit": 33,
+   "cycles_with_tap_without_committed_permit": 33,
+   "docker_context_changed": 0,
+   "effects_in_store_not_acked_total": 0,
+   "effects_in_store_total": 0,
+   "errors": 0,
+   "guest_ext4_recovery_seen": 44,
+   "guest_previous_boot_orderly_shutdown": 0,
+   "gx_audit_abandon_order_contradicted_by_host_journal": null,
+   "gx_audit_abandon_order_messages": null,
+   "gx_audit_examples": [
+    "tap on fx-0006d68a01474967b42f attempt 1, which has no permit",
+    "tap on fx-0026e69ef65345dfaaf0 attempt 1, which has no permit",
+    "tap on fx-00008945f2b547d19d65 attempt 1, which has no permit",
+    "tap on fx-000cbecfa6284dbfb17d attempt 1, which has no permit",
+    "tap on fx-001d1d40825540c09241 attempt 1, which has no permit",
+    "tap on fx-0024a539bdfb472c8e52 attempt 1, which has no permit"
+   ],
+   "gx_audit_messages_total": 208611,
+   "gx_audit_violation_cycles": [
+    1,
+    4,
+    12,
+    16,
+    23,
+    24,
+    30,
+    38,
+    39,
+    40,
+    43,
+    45,
+    47,
+    51,
+    54,
+    55,
+    56,
+    59,
+    61,
+    63
+   ],
+   "gx_audit_violations": {
+    "EX": 0,
+    "I1": 134094,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 74517,
+    "SM": 0
+   },
+   "host_slept_cycles": 0,
+   "journal_lines_total": 523383,
+   "largest_backward_step_s": 0,
+   "last_journal_line_before_cut": {
+    "PERMIT": 14,
+    "PROPOSED": 11,
+    "STATUS": 13,
+    "TAP": 6
+   },
+   "last_line_age_at_cut_ms_max": 114.4,
+   "last_line_age_at_cut_ms_min": -2471.7,
+   "lost_acknowledged_commits": 216070,
+   "lost_by_kind": {
+    "PERMIT": 67057,
+    "PROPOSED": 74517,
+    "STATUS": 74496
+   },
+   "max_taps_per_permit": 1,
+   "sigkill_logged": 44,
+   "smallest_failing_cycle": 0,
+   "store_unusable": 11,
+   "store_unusable_examples": [
+    {
+     "cycle": 0,
+     "problems": {
+      "integrity": null,
+      "lost_PERMIT": [],
+      "lost_PROPOSED": [],
+      "lost_STATUS": [],
+      "open_failed": "DatabaseError: database disk image is malformed",
+      "store_missing": 0,
+      "tap_without_committed_permit": []
+     }
+    },
+    {
+     "cycle": 25,
+     "problems": {
+      "integrity": null,
+      "lost_PERMIT": [],
+      "lost_PROPOSED": [],
+      "lost_STATUS": [],
+      "open_failed": "DatabaseError: database disk image is malformed",
+      "store_missing": 0,
+      "tap_without_committed_permit": []
+     }
+    },
+    {
+     "cycle": 26,
+     "problems": {
+      "integrity": null,
+      "lost_PERMIT": [],
+      "lost_PROPOSED": [],
+      "lost_STATUS": [],
+      "open_failed": "DatabaseError: database disk image is malformed",
+      "store_missing": 0,
+      "tap_without_committed_permit": []
+     }
+    }
+   ],
+   "taps_total": 123940,
+   "taps_without_committed_permit": 67047,
+   "vm_restart_s_median": 18.7,
+   "workload_s_min_max": [
+    2.04,
+    8.999
+   ]
+  }
+ },
+ "planned_cycles": {
+  "FULL": 44,
+  "NORMAL": 12,
+  "OFF": 44
+ },
+ "seed": 20261125,
+ "source_files_changed_since_snapshot": [
+  "gx/audit.py",
+  "gx/scheduler.py",
+  "gx/store.py",
+  "powercut_guest.py"
+ ],
+ "source_sha256": {
+  "gx/__init__.py": "d83cdc4ab24fbc5ecde6b046de78d10b7892e57af460563bb59d853ad01a94c4",
+  "gx/adapter.py": "5a794fa77cc04a922b9f89b19d82359207207635e6d4bc5aae6c19fd27d1078e",
+  "gx/audit.py": "eba31d8e6bdf71e88f4c490ec49d9a8c3919caca30782ef4faca04391b93c70f",
+  "gx/certify.py": "3c856197976a98bb81f0a290785768d5707feeeeca0452227b88938470ee7a37",
+  "gx/events.py": "8890d9d243e6b4b8769dae526541db8606dca2fadb721562ae0d59dab6e46ff5",
+  "gx/gateway.py": "934ca0de79b6bb36e59672069d21221ab4130c628038bb52d3a788fa1b5e45b8",
+  "gx/policy.py": "fed5c35d01adf7db9112d1854c7fee0849e6d9f7f688b3e27a95a72b957527f1",
+  "gx/scheduler.py": "f95f24725a98a160450071c8b2aaa6a040aaff8a5f95a15694a57015162af4ae",
+  "gx/simapp.py": "68ec7e9b8f2ad9c58856d72ec6ad499b81d233eeb88e845adcdf4e1a9d447ed4",
+  "gx/store.py": "22081c0405e36ad9efa0523e872d669773a0b7f606ad991d68f56917c5f108a4",
+  "powercut_guest.py": "77a26cc32f91d59c78c9a41806500ceec7318f322389cb474ab1d68a08589c06"
+ },
+ "started": "2026-11-25T20:48:03+0700",
+ "vm": {
+  "cpus": 1,
+  "guest_info": [
+   "6.8.0-117-generic",
+   "Python 3.12.3",
+   "3.45.1",
+   "ext4   rw,relatime,discard,errors=remount-ro,commit=30",
+   "write back",
+   "3000",
+   "500"
+  ],
+  "instance": "colima-gx-power",
+  "memory_gib": 2,
+  "profile": "gx-power",
+  "vm_type": "vz"
+ }
+}

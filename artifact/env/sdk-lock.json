@@ -1,0 +1,23 @@
+[
+  {
+    "package": "cmdline-tools;latest",
+    "url": "https://dl.google.com/android/repository/commandlinetools-mac_arm64-16111833_latest.zip",
+    "size": 155384151,
+    "algorithm": "sha1",
+    "checksum": "ad03dc49bfacfd52c110b14104ea548b8a07e830"
+  },
+  {
+    "package": "platform-tools",
+    "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-darwin.zip",
+    "size": 16597626,
+    "algorithm": "sha1",
+    "checksum": "d48920e2650321710b4d15d3acd9e277d59cd55b"
+  },
+  {
+    "package": "emulator",
+    "url": "https://dl.google.com/android/repository/emulator-darwin_aarch64-16970787.zip",
+    "size": 420629851,
+    "algorithm": "sha1",
+    "checksum": "3ec739595d44092e835f006d806dd380bc8d6dd7"
+  }
+]

@@ -1,0 +1,3680 @@
+{
+ "all_kill_trials": {
+  "max_taps_per_permit": 1,
+  "trials": 4004,
+  "trials_with_violation": 0
+ },
+ "checks": [
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "SM"
+ ],
+ "control": {
+  "by_world": [
+   {
+    "dup": 2,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 0,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 2,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 0,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 6,
+    "dup_by_controller_reissue": 6,
+    "false_completion": 0,
+    "kills_reached": 0,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 0,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 1,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 0,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   }
+  ],
+  "total": {
+   "dup": 11,
+   "dup_by_controller_reissue": 6,
+   "false_completion": 0,
+   "kills_reached": 0,
+   "max_taps_per_permit": 1,
+   "status": {
+    "CONFIRMED": 30
+   },
+   "trials": 30,
+   "trials_with_violation": 0,
+   "violations": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "double": {
+  "by_hook2": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 97,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 46,
+     "UNRESOLVED": 51
+    },
+    "trials": 97,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 101,
+    "dup_by_controller_reissue": 101,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 332,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 330,
+     "UNRESOLVED": 2
+    },
+    "trials": 332,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 38,
+    "dup_by_controller_reissue": 38,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 97,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 97
+    },
+    "trials": 97,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 38,
+    "dup_by_controller_reissue": 38,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 97,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 97
+    },
+    "trials": 97,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 75,
+    "dup_by_controller_reissue": 75,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 332,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 330,
+     "UNRESOLVED": 2
+    },
+    "trials": 332,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 440,
+    "dup_by_controller_reissue": 440,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 2104,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 2073,
+     "UNRESOLVED": 31
+    },
+    "trials": 2104,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "by_hook2_world": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 2,
+     "UNRESOLVED": 2
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 2,
+     "UNRESOLVED": 2
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 38,
+     "UNRESOLVED": 2
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 45,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 2,
+     "UNRESOLVED": 43
+    },
+    "trials": 45,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 2,
+     "UNRESOLVED": 2
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 24,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 24
+    },
+    "trials": 24,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 29,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 29
+    },
+    "trials": 29,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 101,
+    "dup_by_controller_reissue": 101,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 120,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 120
+    },
+    "trials": 120,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 123,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 121,
+     "UNRESOLVED": 2
+    },
+    "trials": 123,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 36,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 36
+    },
+    "trials": 36,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 4
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 4
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 38,
+    "dup_by_controller_reissue": 38,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 45,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 45
+    },
+    "trials": 45,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 4
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 4
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 4
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 38,
+    "dup_by_controller_reissue": 38,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 45,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 45
+    },
+    "trials": 45,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 4,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 4
+    },
+    "trials": 4,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 24,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 24
+    },
+    "trials": 24,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 29,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 29
+    },
+    "trials": 29,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 75,
+    "dup_by_controller_reissue": 75,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 120,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 120
+    },
+    "trials": 120,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 123,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 121,
+     "UNRESOLVED": 2
+    },
+    "trials": 123,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 36,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 36
+    },
+    "trials": 36,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 71,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 71
+    },
+    "trials": 71,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 133,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 133
+    },
+    "trials": 133,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 440,
+    "dup_by_controller_reissue": 440,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 840,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 840
+    },
+    "trials": 840,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 866,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 835,
+     "UNRESOLVED": 31
+    },
+    "trials": 866,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 194,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 194
+    },
+    "trials": 194,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   }
+  ],
+  "total": {
+   "dup": 692,
+   "dup_by_controller_reissue": 692,
+   "false_completion": 0,
+   "kills_reached": 3059,
+   "max_taps_per_permit": 1,
+   "status": {
+    "CONFIRMED": 2973,
+    "UNRESOLVED": 86
+   },
+   "trials": 3059,
+   "trials_with_violation": 0,
+   "violations": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "dup_not_by_reissue": {
+  "trials": 7,
+  "with_replan_created_effect": 7
+ },
+ "environment": {
+  "machine": "arm64",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "python": "3.15.2",
+  "sqlite": "3.54.1"
+ },
+ "experiment": "E0 crash-point enumeration (simulated app; see RESULTS.md for scope)",
+ "firings_per_uninterrupted_run": {
+  "applied_reply_lost/local": {
+   "after_permit_commit_before_tap": 1,
+   "after_status_commit": 1,
+   "after_tap_before_observation": 1,
+   "before_permit_commit": 1,
+   "before_status_commit": 1,
+   "between_observations": 1
+  },
+  "applied_reply_lost/remote": {
+   "after_permit_commit_before_tap": 1,
+   "after_status_commit": 2,
+   "after_tap_before_observation": 1,
+   "before_permit_commit": 1,
+   "before_status_commit": 2,
+   "between_observations": 8
+  },
+  "applies_late/local": {
+   "after_permit_commit_before_tap": 1,
+   "after_status_commit": 1,
+   "after_tap_before_observation": 1,
+   "before_permit_commit": 1,
+   "before_status_commit": 1,
+   "between_observations": 6
+  },
+  "applies_late/remote": {
+   "after_permit_commit_before_tap": 1,
+   "after_status_commit": 1,
+   "after_tap_before_observation": 1,
+   "before_permit_commit": 1,
+   "before_status_commit": 1,
+   "between_observations": 7
+  },
+  "applies_late_beyond_wait/local": {
+   "after_permit_commit_before_tap": 2,
+   "after_status_commit": 2,
+   "after_tap_before_observation": 2,
+   "before_permit_commit": 2,
+   "before_status_commit": 2,
+   "between_observations": 15
+  },
+  "applies_late_beyond_wait/remote": {
+   "after_permit_commit_before_tap": 2,
+   "after_status_commit": 3,
+   "after_tap_before_observation": 2,
+   "before_permit_commit": 2,
+   "before_status_commit": 3,
+   "between_observations": 25
+  },
+  "not_applied/local": {
+   "after_permit_commit_before_tap": 2,
+   "after_status_commit": 2,
+   "after_tap_before_observation": 2,
+   "before_permit_commit": 2,
+   "before_status_commit": 2,
+   "between_observations": 15
+  },
+  "not_applied/remote": {
+   "after_permit_commit_before_tap": 2,
+   "after_status_commit": 3,
+   "after_tap_before_observation": 2,
+   "before_permit_commit": 2,
+   "before_status_commit": 3,
+   "between_observations": 25
+  },
+  "pending_not_sent/local": {
+   "after_permit_commit_before_tap": 1,
+   "after_status_commit": 1,
+   "after_tap_before_observation": 1,
+   "before_permit_commit": 1,
+   "before_status_commit": 1,
+   "between_observations": 1
+  },
+  "pending_not_sent/remote": {
+   "after_permit_commit_before_tap": 1,
+   "after_status_commit": 2,
+   "after_tap_before_observation": 1,
+   "before_permit_commit": 1,
+   "before_status_commit": 2,
+   "between_observations": 14
+  }
+ },
+ "goals": [
+  "local",
+  "remote"
+ ],
+ "hooks": [
+  "before_permit_commit",
+  "after_permit_commit_before_tap",
+  "after_tap_before_observation",
+  "between_observations",
+  "before_status_commit",
+  "after_status_commit"
+ ],
+ "identical_legit": {
+  "confirmed_without_own_instance": 5,
+  "false_completion_after_split": 5,
+  "max_taps_per_permit": 1,
+  "pairs_proposed_while_first_unresolved": 8,
+  "resolved_by_user_split": 8,
+  "rows": [
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 0,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 0,
+    "hook": null,
+    "instances": 2,
+    "k": 1,
+    "kill_reached": false,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_while_A_unresolved",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 0,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "instances": 2,
+    "k": 1,
+    "kill_reached": true,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_while_A_unresolved",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 1,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 1,
+    "hook": "after_permit_commit_before_tap",
+    "instances": 1,
+    "k": 1,
+    "kill_reached": true,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 1,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_while_A_unresolved",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 0,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "instances": 2,
+    "k": 1,
+    "kill_reached": true,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_while_A_unresolved",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 1,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 1,
+    "hook": null,
+    "instances": 1,
+    "k": 1,
+    "kill_reached": false,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_tap_lost",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 1,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 1,
+    "hook": "before_permit_commit",
+    "instances": 1,
+    "k": 1,
+    "kill_reached": true,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_tap_lost",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 1,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 1,
+    "hook": "after_permit_commit_before_tap",
+    "instances": 1,
+    "k": 1,
+    "kill_reached": true,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 1,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_tap_lost",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "MAY_HAVE_DISPATCHED",
+    "confirmed_without_own_instance": 1,
+    "dispatchable": false,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 1,
+    "hook": "after_tap_before_observation",
+    "instances": 1,
+    "k": 1,
+    "kill_reached": true,
+    "max_taps_per_permit": 1,
+    "resolution": "suspected_same",
+    "rule": 2,
+    "same_handle": true,
+    "silent_dispatch_refused": true,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 0,
+    "user_split_new_effect": true,
+    "variant": "B_tap_lost",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "a_status_when_b_proposed": "CONFIRMED",
+    "confirmed_without_own_instance": 0,
+    "dispatchable": true,
+    "dup": 0,
+    "effects": 2,
+    "false_completion": 0,
+    "hook": null,
+    "instances": 2,
+    "k": 1,
+    "kill_reached": false,
+    "max_taps_per_permit": 1,
+    "resolution": "new",
+    "rule": 3,
+    "same_handle": false,
+    "silent_dispatch_refused": null,
+    "statuses": [
+     "CONFIRMED",
+     "CONFIRMED"
+    ],
+    "taps": 2,
+    "taps_added_before_user": 1,
+    "variant": "B_after_A_confirmed",
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "silent_dispatch_refused": 8,
+  "violations": 0,
+  "wrong_merges_rule_2": 8
+ },
+ "negative_controls": {
+  "redo": {
+   "example": "2 taps on the permit of fx-4aa64a580e974d4893d4 attempt 1",
+   "max_taps_per_permit": 2,
+   "trials": 108,
+   "trials_with_violation": 38,
+   "violations": {
+    "I1": 76,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  },
+  "tap_before_commit": {
+   "example": "tap on fx-d411ec32dff74de0a67a attempt 1 before its permit was consumed",
+   "max_taps_per_permit": 2,
+   "trials": 108,
+   "trials_with_violation": 18,
+   "violations": {
+    "I1": 72,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "not_confirmed_at_horizon": {
+  "dup": 0,
+  "instances_in_world": [
+   0
+  ],
+  "reissue_already_used": 100,
+  "status": [
+   "UNRESOLVED"
+  ],
+  "trials": 100,
+  "with_a_kill_between_permit_commit_and_tap": 100
+ },
+ "policy": {
+  "horizon_s": 120.0,
+  "name": "e0-active-<goal>",
+  "rule": "default",
+  "scheduler_to_horizon": "event_driven(sync_finished, connectivity_restored, app_relaunched), backoff 5 s x2 up to 60 s",
+  "waits": [
+   "event sync_finished up to 10 s",
+   "fixed 5 s"
+  ]
+ },
+ "quick": false,
+ "replan": {
+  "new_key_reformatted": {
+   "new_effect_duplicates": 9,
+   "new_effect_original_status": [
+    "CONFIRMED"
+   ],
+   "new_effect_rule_3": 13,
+   "new_effect_taps_added": 13,
+   "suspected_same_rule_2": 247,
+   "trials": 260
+  },
+  "redo_on_consumed_permit": {
+   "dispatched": 0,
+   "trials": 482
+  },
+  "same_key_reworded": {
+   "effects_max": 1,
+   "goal_unchanged": 299,
+   "merged_by_rule_1": 299,
+   "trials": 299
+  }
+ },
+ "replans": [
+  "none",
+  "same_key_reworded",
+  "new_key_reformatted"
+ ],
+ "required_worlds": [
+  "applied_reply_lost",
+  "not_applied",
+  "applies_late"
+ ],
+ "seed": 20261125,
+ "sigkill": {
+  "by_audit_before_recovery": [
+   {
+    "audit_before_recovery": false,
+    "dup": 20,
+    "dup_by_controller_reissue": 19,
+    "false_completion": 0,
+    "kills_reached": 131,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 129,
+     "UNRESOLVED": 2
+    },
+    "trials": 131,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "audit_before_recovery": true,
+    "dup": 20,
+    "dup_by_controller_reissue": 19,
+    "false_completion": 0,
+    "kills_reached": 109,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 108,
+     "UNRESOLVED": 1
+    },
+    "trials": 109,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "by_hook": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 37,
+     "UNRESOLVED": 3
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 10,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 6,
+    "dup_by_controller_reissue": 6,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 40,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 40
+    },
+    "trials": 40,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "by_hook_world": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 5,
+     "UNRESOLVED": 3
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 1,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 1,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 6,
+    "dup_by_controller_reissue": 6,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 8,
+    "dup_by_controller_reissue": 8,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 8,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 8
+    },
+    "trials": 8,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   }
+  ],
+  "by_kill_mode": [
+   {
+    "dup": 20,
+    "dup_by_controller_reissue": 20,
+    "false_completion": 0,
+    "kill_mode": "block",
+    "kills_reached": 129,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 127,
+     "UNRESOLVED": 2
+    },
+    "trials": 129,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 20,
+    "dup_by_controller_reissue": 18,
+    "false_completion": 0,
+    "kill_mode": "self",
+    "kills_reached": 111,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 110,
+     "UNRESOLVED": 1
+    },
+    "trials": 111,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "recover_failed": 0,
+  "total": {
+   "dup": 40,
+   "dup_by_controller_reissue": 38,
+   "false_completion": 0,
+   "kills_reached": 240,
+   "max_taps_per_permit": 1,
+   "status": {
+    "CONFIRMED": 237,
+    "UNRESOLVED": 3
+   },
+   "trials": 240,
+   "trials_with_violation": 0,
+   "violations": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "sigkill_double": {
+  "by_hook2": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook2": "after_permit_commit_before_tap",
+    "kills_reached": 10,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6,
+     "UNRESOLVED": 4
+    },
+    "trials": 10,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 9,
+    "dup_by_controller_reissue": 9,
+    "false_completion": 0,
+    "hook2": "after_status_commit",
+    "kills_reached": 10,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 10
+    },
+    "trials": 10,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 3,
+    "dup_by_controller_reissue": 3,
+    "false_completion": 0,
+    "hook2": "after_tap_before_observation",
+    "kills_reached": 10,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 10
+    },
+    "trials": 10,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 4,
+    "dup_by_controller_reissue": 4,
+    "false_completion": 0,
+    "hook2": "before_permit_commit",
+    "kills_reached": 10,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 10
+    },
+    "trials": 10,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 5,
+    "dup_by_controller_reissue": 5,
+    "false_completion": 0,
+    "hook2": "before_status_commit",
+    "kills_reached": 10,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 10
+    },
+    "trials": 10,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 1,
+    "dup_by_controller_reissue": 1,
+    "false_completion": 0,
+    "hook2": "between_observations",
+    "kills_reached": 10,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 9,
+     "UNRESOLVED": 1
+    },
+    "trials": 10,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "killed_twice": 60,
+  "total": {
+   "dup": 22,
+   "dup_by_controller_reissue": 22,
+   "false_completion": 0,
+   "kills_reached": 60,
+   "max_taps_per_permit": 1,
+   "status": {
+    "CONFIRMED": 55,
+    "UNRESOLVED": 5
+   },
+   "trials": 60,
+   "trials_with_violation": 0,
+   "violations": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "single": {
+  "by_hook": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 42,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 36,
+     "UNRESOLVED": 6
+    },
+    "trials": 42,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 20,
+    "dup_by_controller_reissue": 15,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 54,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 54
+    },
+    "trials": 54,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 12,
+    "dup_by_controller_reissue": 12,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 42,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 42
+    },
+    "trials": 42,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 12,
+    "dup_by_controller_reissue": 12,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 42,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 42
+    },
+    "trials": 42,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 12,
+    "dup_by_controller_reissue": 12,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 54,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 54
+    },
+    "trials": 54,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 108,
+    "dup_by_controller_reissue": 108,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 351,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 351
+    },
+    "trials": 351,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "by_hook_world": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6,
+     "UNRESOLVED": 6
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_permit_commit_before_tap",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 2,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 9,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 9
+    },
+    "trials": 9,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 2,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 15,
+    "dup_by_controller_reissue": 15,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 15,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 15
+    },
+    "trials": 15,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 15,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 15
+    },
+    "trials": 15,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 1,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_status_commit",
+    "kills_reached": 9,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 9
+    },
+    "trials": 9,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 12,
+    "dup_by_controller_reissue": 12,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "after_tap_before_observation",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 12,
+    "dup_by_controller_reissue": 12,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_permit_commit",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 9,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 9
+    },
+    "trials": 9,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 6,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 6
+    },
+    "trials": 6,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 12,
+    "dup_by_controller_reissue": 12,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 15,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 15
+    },
+    "trials": 15,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 15,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 15
+    },
+    "trials": 15,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "before_status_commit",
+    "kills_reached": 9,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 9
+    },
+    "trials": 9,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 27,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 27
+    },
+    "trials": 27,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 39,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 39
+    },
+    "trials": 39,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 108,
+    "dup_by_controller_reissue": 108,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 120,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 120
+    },
+    "trials": 120,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 120,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 120
+    },
+    "trials": 120,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "hook": "between_observations",
+    "kills_reached": 45,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 45
+    },
+    "trials": 45,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   }
+  ],
+  "by_replan": [
+   {
+    "dup": 58,
+    "dup_by_controller_reissue": 53,
+    "false_completion": 0,
+    "kills_reached": 195,
+    "max_taps_per_permit": 1,
+    "replan": "new_key_reformatted",
+    "status": {
+     "CONFIRMED": 193,
+     "UNRESOLVED": 2
+    },
+    "trials": 195,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 53,
+    "dup_by_controller_reissue": 53,
+    "false_completion": 0,
+    "kills_reached": 195,
+    "max_taps_per_permit": 1,
+    "replan": "none",
+    "status": {
+     "CONFIRMED": 193,
+     "UNRESOLVED": 2
+    },
+    "trials": 195,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   },
+   {
+    "dup": 53,
+    "dup_by_controller_reissue": 53,
+    "false_completion": 0,
+    "kills_reached": 195,
+    "max_taps_per_permit": 1,
+    "replan": "same_key_reworded",
+    "status": {
+     "CONFIRMED": 193,
+     "UNRESOLVED": 2
+    },
+    "trials": 195,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    }
+   }
+  ],
+  "by_world": [
+   {
+    "dup": 2,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 63,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 63
+    },
+    "trials": 63,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 2,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 69,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 69
+    },
+    "trials": 69,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 159,
+    "dup_by_controller_reissue": 159,
+    "false_completion": 0,
+    "kills_reached": 186,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 186
+    },
+    "trials": 186,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 186,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 180,
+     "UNRESOLVED": 6
+    },
+    "trials": 186,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 1,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 81,
+    "max_taps_per_permit": 1,
+    "status": {
+     "CONFIRMED": 81
+    },
+    "trials": 81,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   }
+  ],
+  "total": {
+   "dup": 164,
+   "dup_by_controller_reissue": 159,
+   "false_completion": 0,
+   "kills_reached": 585,
+   "max_taps_per_permit": 1,
+   "status": {
+    "CONFIRMED": 579,
+    "UNRESOLVED": 6
+   },
+   "trials": 585,
+   "trials_with_violation": 0,
+   "violations": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0,
+    "I4": 0,
+    "I5": 0,
+    "SM": 0
+   }
+  }
+ },
+ "stale_two_views": {
+  "declared_shared": {
+   "dup": 0,
+   "max_taps_per_permit": 1,
+   "reissued": 0,
+   "status": [
+    "UNRESOLVED"
+   ],
+   "trials": 7,
+   "violations": 0
+  },
+  "undeclared_control": {
+   "dup": 6,
+   "max_taps_per_permit": 1,
+   "reissued": 7,
+   "status": [
+    "UNRESOLVED"
+   ],
+   "trials": 7,
+   "violations": 0
+  }
+ },
+ "untargeted": {
+  "by_world": [
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 13,
+    "max_taps_per_permit": 1,
+    "status": {
+     "None": 13
+    },
+    "trials": 13,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applied_reply_lost"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "None": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late"
+   },
+   {
+    "dup": 223,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 14,
+    "max_taps_per_permit": 1,
+    "status": {
+     "None": 14
+    },
+    "trials": 14,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "applies_late_beyond_wait"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 9,
+    "max_taps_per_permit": 1,
+    "status": {
+     "None": 9
+    },
+    "trials": 9,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "not_applied"
+   },
+   {
+    "dup": 0,
+    "dup_by_controller_reissue": 0,
+    "false_completion": 0,
+    "kills_reached": 12,
+    "max_taps_per_permit": 1,
+    "status": {
+     "None": 12
+    },
+    "trials": 12,
+    "trials_with_violation": 0,
+    "violations": {
+     "I1": 0,
+     "I2": 0,
+     "I3": 0,
+     "I4": 0,
+     "I5": 0,
+     "SM": 0
+    },
+    "world": "pending_not_sent"
+   }
+  ],
+  "dup": 223,
+  "effects_per_child": 150,
+  "effects_total": 2049,
+  "false_completion": 0,
+  "killed": 60,
+  "killed_mid_workload": 59,
+  "max_taps_per_permit": 1,
+  "recover_failed": 0,
+  "trials": 60,
+  "trials_with_violation": 0,
+  "unresolved_at_kill_total": 52,
+  "violations": {
+   "I1": 0,
+   "I2": 0,
+   "I3": 0,
+   "I4": 0,
+   "I5": 0,
+   "SM": 0
+  },
+  "workload_wall_s": 0.22210693359375
+ },
+ "wall_seconds": 54.9,
+ "worlds": [
+  "applied_reply_lost",
+  "not_applied",
+  "applies_late",
+  "pending_not_sent",
+  "applies_late_beyond_wait"
+ ]
+}

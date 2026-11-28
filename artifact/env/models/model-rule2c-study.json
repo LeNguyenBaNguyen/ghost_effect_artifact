@@ -1,0 +1,14 @@
+{
+ "source": "workspace/agent/FROZEN-fresh2.json",
+ "model": {
+  "name": "qwen2.5:14b",
+  "ollama_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "options": {
+   "temperature": 0,
+   "seed": 20261125,
+   "num_ctx": 8192,
+   "num_predict": 256
+  },
+  "prompt_sha256": "0d0c1afb9f3809ed747932177d8c1e08297ebc2c6072119ec357b73059e43bb2"
+ }
+}
